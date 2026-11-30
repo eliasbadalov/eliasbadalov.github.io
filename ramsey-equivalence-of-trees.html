@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The paper classifies the trees for which adjoining a pendant edge to a clique preserves the asymmetric Ramsey class for all sufficiently large clique orders. For every tree outside the positive families with at least three vertices and every clique order at least three, it constructs a separating host. It also classifies woven trees with at least three vertices.">
+  <meta name="citation_title" content="Asymmetric Ramsey equivalence for trees and cliques">
+  <meta name="citation_author" content="Badalov, Elias">
+  <meta name="citation_publication_date" content="2026/11/29">
+  <meta name="citation_pdf_url" content="https://eliasbadalov.github.io/ramsey-equivalence-of-trees.pdf">
+  <link rel="canonical" href="https://eliasbadalov.github.io/ramsey-equivalence-of-trees.html">
+  <link rel="stylesheet" href="styles.css">
+  <title>Asymmetric Ramsey equivalence for trees and cliques | Elias Badalov</title>
+</head>
+<body>
+  <header class="masthead layout">
+    <a class="brand" href="./">Elias Badalov</a>
+    <nav aria-label="Main navigation">
+      <a href="./#papers">Papers</a>
+      <a href="https://github.com/eliasbadalov/eliasbadalov.github.io">GitHub</a>
+    </nav>
+  </header>
+  <main class="layout">
+    <article>
+      <header class="intro paper-intro">
+        <p class="metadata"><time datetime="2026-11-29">November 29, 2026</time> <span>Preprint</span></p>
+        <h1>Asymmetric Ramsey equivalence for trees and cliques</h1>
+        <p>Elias Badalov · Independent researcher · <a href="mailto:ebadal.research@gmail.com">ebadal.research@gmail.com</a></p>
+        <ul class="links" aria-label="Paper resources">
+          <li><a href="ramsey-equivalence-of-trees.pdf">Read PDF ↗</a></li>
+          <li><a href="ramsey-equivalence-of-trees-source.zip">Source ZIP ↗</a></li>
+        </ul>
+      </header>
+      <div class="details">
+        <section aria-labelledby="results">
+          <h2 id="results">Results</h2>
+          <p>The paper classifies the trees for which adjoining a pendant edge to a clique preserves the asymmetric Ramsey class for all sufficiently large clique orders. For every tree outside the positive families with at least three vertices and every clique order at least three, it constructs a separating host. It also classifies woven trees with at least three vertices.</p>
+          <p>Boyadzhiyska, Clemens, Gupta, and Rollin established the positive cases of stars and suitable caterpillars. This paper supplies the separating construction for the remaining trees.</p>
+          <p><a href="https://doi.org/10.1137/23M1558239">Boyadzhiyska, Clemens, Gupta, and Rollin, Theorem 1.6(b) and Definition 3.1 ↗</a></p>
+        </section>
+        <section aria-labelledby="source">
+          <h2 id="source">Source and verification</h2>
+          <p>The source ZIP contains the LaTeX, Python scripts, and recorded replay output. Extract it and run the following from the extracted folder.</p>
+          <pre><code>python -B anc/verify_tree_templates.py
+python -B anc/verify_tree_templates.py --structural-proof --max-order 14</code></pre>
+          <p>Use Python 3.10 or later. The default replay checks named and stress examples and classifications through order 11. The second command checks 5,421 exact structural templates through order 14. These are finite checks of the proof’s selections. The general result follows from the written proof and the cited Ramsey theorems.</p>
+        </section>
+        <section aria-labelledby="disclosure">
+          <h2 id="disclosure">AI disclosure</h2>
+          <p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p>
+        </section>
+        <section aria-labelledby="citation">
+          <h2 id="citation">Citation</h2>
+          <p>Badalov, Elias. “Asymmetric Ramsey equivalence for trees and cliques.” November 29, 2026.</p>
+        </section>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
