@@ -18,6 +18,43 @@
   },
   "papers": [
     {
+      "id": "gaussian-minima-spherical-zones",
+      "title": "Uniform endpoint comparisons for Gaussian minima and spherical zones",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "The cosine correlation matrix minimizes Gaussian survival at all sufficiently small positive thresholds and all sufficiently large thresholds. On spheres of dimension at least two, the regular pencil maximizes equal-zone coverage at sufficiently small positive half-widths and just below π/(2n). One neighborhood of the pencil gives simultaneous comparisons across the widths and thresholds, including rank-increasing perturbations.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>For three normals with common correlation −1/4 ≤ ρ ≤ 0, the comparisons hold at every width and threshold in an open neighborhood of that segment in the full Gram domain. The unrestricted intermediate regime remains open. The paper credits the October planar comparison and fixed-moment stability. Rosta’s three-zone result concerns full-cover rigidity at the critical width.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Uniform endpoint comparisons for Gaussian minima and spherical zones.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "gaussian-minima-spherical-zones.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "gaussian-minima-spherical-zones-source.zip"
+        }
+      ],
+      "field": "Gaussian and spherical geometry",
+      "subject": "Probability & information",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Kunisky, Conjectures 3.1 and 4.1",
+          "href": "https://arxiv.org/abs/2605.02023v1"
+        },
+        {
+          "label": "October planar and fixed-moment results",
+          "href": "https://zenodo.org/records/23453252"
+        },
+        {
+          "label": "Rosta, 1972, pp. 161–162",
+          "href": "https://real-j.mtak.hu/9371/1/MTA_MatematikaiLapok_1972.pdf#page=167"
+        }
+      ]
+    },
+    {
       "id": "abstract-steiner-distance-coverage",
       "title": "Sharp distance coverage by abstract Steiner trees",
       "date": "2026-12-01",
