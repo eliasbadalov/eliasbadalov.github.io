@@ -18,6 +18,30 @@
   },
   "papers": [
     {
+      "id": "fixed-field-high-rate-unshardability",
+      "title": "Unshardability at high rate over a fixed finite field",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Over a fixed finite field with fixed errorless locality ℓ ≥ 2, the optimal high-rate guarantee on undetermined coordinates is of order 1 + m/log(k/m), where k counts information symbols and m counts redundant symbols. This guarantee applies to every survivor set that fails to determine the whole message. With one redundant symbol and locality two, the exact optimum is two over every finite field for k ≥ 3.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper credits Amireddy and coauthors’ model and shared-base construction, Goldreich’s exposition of the erasure dichotomy, and Dau, Song and Yuen’s three-symbol example. Finer attribution to the 2020 secure-erasure work remains uncertain because its full text was unavailable.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Unshardability at high rate over a fixed finite field.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "fixed-field-high-rate-unshardability.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "fixed-field-high-rate-unshardability-source.zip"
+        }
+      ],
+      "field": "Coding theory",
+      "subject": "Computation & coding",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
       "id": "gaussian-minima-spherical-zones",
       "title": "Uniform endpoint comparisons for Gaussian minima and spherical zones",
       "date": "2026-12-01",
