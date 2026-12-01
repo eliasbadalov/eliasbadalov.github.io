@@ -18,6 +18,72 @@
   },
   "papers": [
     {
+      "id": "two-round-sphere-refinement",
+      "title": "Reconstructing a two-round stellar refinement of a simplicial 3-sphere",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Stellarly subdivide all tetrahedra of a finite simplicial 3-sphere, then all original triangles. Every isomorphism from the resulting facet–ridge graph to that of a simplicial 3-sphere lifts uniquely to a simplicial isomorphism.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The refinement preserves old edges and yields nonshellable examples from a knot on three edges. Separate certificates verify reconstruction of two specific unrefined knotted spheres with 56 and 125 tetrahedra. The catalogue comparison counts collisions in its finite sample. The paper distinguishes Yang’s bistellar modification from the original certificates.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Reconstructing a two-round stellar refinement of a simplicial 3-sphere.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "two-round-sphere-refinement.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "two-round-sphere-refinement-source.zip"
+        }
+      ],
+      "field": "Combinatorial topology",
+      "subject": "Geometry & convexity",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Yang, shellable-sphere reconstruction",
+          "href": "https://arxiv.org/abs/2401.04220"
+        },
+        {
+          "label": "Ceballos and Doolittle, reconstruction of spheres",
+          "href": "https://doi.org/10.1007/s00454-025-00733-6"
+        }
+      ]
+    },
+    {
+      "id": "frankl-bounded-vc-antichains",
+      "title": "Frankl’s bounded-VC antichain conjecture in dimensions four and five",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For d = 4 or 5 and every n ≥ 2d, an antichain on n points of ordinary VC dimension at most d has at most binom(n,d) members. Equality holds only for the complete layers of ranks d and n−d. The bound allows mixed ranks.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper builds on the ballot restriction argument of Ge, Wang, Xu and Zhang. It credits the earlier large-n and uniform results and the full dimension-three result. The two smallest ground sets for each d follow from Sperner’s theorem.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Frankl’s bounded-VC antichain conjecture in dimensions four and five.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "frankl-bounded-vc-antichains.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "frankl-bounded-vc-antichains-source.zip"
+        }
+      ],
+      "field": "Extremal set theory",
+      "subject": "Combinatorics & designs",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Frankl, traces of antichains",
+          "href": "https://doi.org/10.1007/BF01788682"
+        },
+        {
+          "label": "Frankl and Wang, Conjecture 4.8",
+          "href": "https://arxiv.org/abs/2301.05830v1"
+        }
+      ]
+    },
+    {
       "id": "negative-order-renyi-common-information",
       "title": "The exact threshold for negative-order Rényi common information",
       "date": "2026-12-01",
