@@ -18,6 +18,171 @@
   },
   "papers": [
     {
+      "id": "fixed-length-noiseless-feedback",
+      "title": "The exact second-order rate of fixed-length transmission with noiseless feedback",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Determines the second-order rate for fixed-length transmission over finite unconstrained memoryless channels with causal noiseless feedback, under average or maximal error. The result includes the mixed-zero dispersion case.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The transmission converse matches Wagner, Shende and Altuğ’s achievability where it applies. The separate compound-dispersion identification result concerns deterministic encoders and the outer second-kind-error limit. Mross, Deppe and Jorswieck’s prior simple-dispersion and randomized outer-limit results are credited. Fixed-pair error claims are outside this edition.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The exact second-order rate of fixed-length transmission with noiseless feedback.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "fixed-length-noiseless-feedback.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "fixed-length-noiseless-feedback-source.zip"
+        }
+      ],
+      "field": "Information theory",
+      "subject": "Probability & information",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Wagner, Shende and Altuğ",
+          "href": "https://arxiv.org/abs/1908.11428v1"
+        },
+        {
+          "label": "Mross, Deppe and Jorswieck",
+          "href": "https://arxiv.org/abs/2611.41107v1"
+        }
+      ]
+    },
+    {
+      "id": "acute-capillary-blaschke-santalo",
+      "title": "The sharp Blaschke–Santaló inequality for acute capillary bodies",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For smooth strictly convex bodies meeting a flat wall at an acute angle, the volume times the least capillary polar volume is bounded by the squared volume of the unit round cap of that angle. Equality characterizes spherical caps in every ambient dimension at least two, with arbitrary horizontal asymmetry.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Mei, Wang and Weng introduced the polar and established the minimizing wall point. Cabezas-Moreno, Hu and Ivaki proved the sharp comparison with horizontal reflection symmetry. Their unconditional inequality is an input to the acute result.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The sharp Blaschke–Santaló inequality for acute capillary bodies.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "acute-capillary-blaschke-santalo.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "acute-capillary-blaschke-santalo-source.zip"
+        }
+      ],
+      "field": "Convex geometry",
+      "subject": "Geometry & convexity",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Mei, Wang and Weng, Conjecture 2.13",
+          "href": "https://arxiv.org/abs/2506.09840v1"
+        },
+        {
+          "label": "Cabezas-Moreno, Hu and Ivaki",
+          "href": "https://doi.org/10.1112/mtk.70109"
+        }
+      ]
+    },
+    {
+      "id": "labelled-recolouring-diameter",
+      "title": "Exponential diameter in connected graphs of labelled recolourings",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For each fixed k ≥ 4, constructs connected three-chromatic graphs of bounded pathwidth whose full labelled k-colouring graph is connected and has exponential diameter. One specified colouring is exponentially far from every three-colouring, over all choices of three labels.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This concerns the diameter of the ordinary single-vertex recolouring graph on the constructed hosts. The paper credits earlier distance and bounded-width work and leaves the decision-complexity comparison with Suzan’s dissertation open.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Exponential diameter in connected graphs of labelled recolourings.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "labelled-recolouring-diameter.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "labelled-recolouring-diameter-source.zip"
+        }
+      ],
+      "field": "Graph reconfiguration",
+      "subject": "Graphs & Ramsey theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Bonsma and Cereceda",
+          "href": "https://depositonce.tu-berlin.de/items/24035e00-4813-4962-8dc1-4bad592f06ed"
+        },
+        {
+          "label": "Suzan’s dissertation",
+          "href": "https://theses.hal.science/tel-04961455"
+        }
+      ]
+    },
+    {
+      "id": "subcubic-graph-bootstrap-simulation",
+      "title": "Exact simulation of graph bootstrap processes by rules of maximum degree three",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For each finite simple graph rule with an edge, constructs a fixed connected rule of maximum degree three with one leaf that exactly simulates each synchronous round on explicitly encoded starts, with linear host-size overhead.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>A separate construction gives a fixed 279-vertex connected subcubic one-leaf rule with quadratic worst-case stabilization time at every sufficiently large order. The paper credits Fabian’s restricted simulation and the earlier clique time benchmark.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Exact simulation of graph bootstrap processes by rules of maximum degree three.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "subcubic-graph-bootstrap-simulation.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "subcubic-graph-bootstrap-simulation-source.zip"
+        }
+      ],
+      "field": "Graph bootstrap percolation",
+      "subject": "Graphs & Ramsey theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Fabian’s dissertation, §2.8",
+          "href": "https://refubium.fu-berlin.de/handle/fub188/45292"
+        },
+        {
+          "label": "Balogh, Kronenberg, Pokrovskiy and Szabó",
+          "href": "https://doi.org/10.1090/proc/15130"
+        }
+      ]
+    },
+    {
+      "id": "mixed-steklov-dirichlet-shells",
+      "title": "Sharp volume bounds and perimeter instability for mixed Steklov shells",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For a fixed spherical Dirichlet hole and fixed enclosed volume, the concentric Euclidean shell uniquely maximizes the first mixed Steklov–Dirichlet p-eigenvalue for every 1 < p < ∞. The paper also gives the stated hyperbolic and centered-hemisphere versions.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Separately, with fixed Euclidean outer perimeter, the linear eigenvalue increases along smooth uniformly convex perturbations arbitrarily close to the concentric shell. The paper gives the second-order coefficient and a planar example. First attribution for the planar linear subcases is left open.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Sharp volume bounds and perimeter instability for mixed Steklov shells.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "mixed-steklov-dirichlet-shells.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "mixed-steklov-dirichlet-shells-source.zip"
+        }
+      ],
+      "field": "Shape optimization",
+      "subject": "Analysis & spectral theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Gavitone, Paoli, Piscitelli and Sannipoli",
+          "href": "https://doi.org/10.2140/pjm.2022.320.241"
+        },
+        {
+          "label": "Hersch and Payne",
+          "href": "https://doi.org/10.1007/BF01591011"
+        }
+      ]
+    },
+    {
       "id": "two-round-sphere-refinement",
       "title": "Reconstructing a two-round stellar refinement of a simplicial 3-sphere",
       "date": "2026-12-01",
