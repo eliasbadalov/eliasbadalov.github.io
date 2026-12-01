@@ -18,6 +18,134 @@
   },
   "papers": [
     {
+      "id": "spherical-two-distance-eventual-sizes",
+      "title": "Exact eventual sizes of spherical codes with two prescribed inner products",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For a fixed asymmetric pair of inner products −1 ≤ β < 0 < α < −β and finite spectral-radius order k, the eventual maximum code size in dimension d is L or L+1, where L = ⌊k(d−1)/(k−1)⌋. A finite marked-graph test determines when the extra point is possible.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Jiang, Tidor, Yao, Zhang and Zhao established the leading ratio and bounded error. The paper credits Neumaier’s special cases and distinguishes Zhou’s earlier assertion from the graph-specific criterion in v3.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Exact eventual sizes of spherical codes with two prescribed inner products.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "spherical-two-distance-eventual-sizes.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "spherical-two-distance-eventual-sizes-source.zip"
+        }
+      ],
+      "field": "Spherical codes",
+      "subject": "Geometry & convexity",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Jiang, Tidor, Yao, Zhang and Zhao",
+          "href": "https://doi.org/10.1007/s00493-023-00002-1"
+        },
+        {
+          "label": "Zhou, v3",
+          "href": "https://arxiv.org/abs/2402.11787v3"
+        }
+      ]
+    },
+    {
+      "id": "ordinary-e7-gaussian-minimum",
+      "title": "The Gaussian minimum of the ordinary 𝐸7 root lattice at every scale",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "At every positive Gaussian scale, the translated Gaussian sum on the ordinary E₇ root lattice is minimized exactly at its deep holes, which form one coset modulo the lattice.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Bachoc, Moustrou, Vallentin and Zimmermann established the steep regime. Folkerts’s all-scale theorem concerns the dual E₇*. The paper gives two proofs for the ordinary lattice with exact finite checks.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The Gaussian minimum of the ordinary 𝐸7 root lattice at every scale.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "ordinary-e7-gaussian-minimum.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "ordinary-e7-gaussian-minimum-source.zip"
+        }
+      ],
+      "field": "Lattice polarization",
+      "subject": "Geometry & convexity",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Bachoc, Moustrou, Vallentin and Zimmermann",
+          "href": "https://arxiv.org/abs/2502.08819"
+        },
+        {
+          "label": "Folkerts, Theorems 1.1 and 6.2",
+          "href": "https://github.com/caiusdfolkerts/research/blob/9fcbca1143471e6e25c337def9897b58377e0b4c/cold_spots/paper.pdf"
+        }
+      ]
+    },
+    {
+      "id": "minimum-ambient-subgroup-polynomials",
+      "title": "Minimum ambient order for nonunimodal subgroup-counting polynomials",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "The least ambient order for a nonunimodal subgroup-counting polynomial in this abelian p-group problem is p⁸. Exactly two ambient types attain it, both for subgroups of order and index p⁴.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The August 17 ProbXiv example already disproved universal coefficient unimodality. This paper establishes minimality and classifies both exceptions. Attribution to Kumar follows the cited preprint versions, with the journal wording and earlier historical origin unresolved.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Minimum ambient order for nonunimodal subgroup-counting polynomials.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "minimum-ambient-subgroup-polynomials.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "minimum-ambient-subgroup-polynomials-source.zip"
+        }
+      ],
+      "field": "Finite abelian groups",
+      "subject": "Algebra & combinatorics",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Kumar, preprint v2",
+          "href": "https://arxiv.org/pdf/1912.10725v2"
+        },
+        {
+          "label": "ProbXiv, August 17 witness",
+          "href": "https://probxiv.com/problems/a-unimodality-result-in-the-enumeration-of-subgroups-of-a-finite-5"
+        }
+      ]
+    },
+    {
+      "id": "binary-reference-quantum-memory",
+      "title": "A binary classical reference can require a large quantum memory",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For each sufficiently large multiple D of four, constructs two equally likely faithful states such that an encoder retaining a finite classical record and at most r quantum dimensions per outcome loses at least c(1−r/D)² bits of label mutual information, for 1 ≤ r ≤ D and universal c > 0.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This addresses the binary classical-reference question of Wolff, Christandl, Durhuus, Hirche and Winter. A separate corollary lower-bounds compression cost when the reference includes the purification.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A binary classical reference can require a large quantum memory.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "binary-reference-quantum-memory.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "binary-reference-quantum-memory-source.zip"
+        }
+      ],
+      "field": "Quantum information",
+      "subject": "Computation & coding",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Wolff, Christandl, Durhuus, Hirche and Winter",
+          "href": "https://arxiv.org/abs/2611.28361v1"
+        }
+      ]
+    },
+    {
       "id": "fixed-length-noiseless-feedback",
       "title": "The exact second-order rate of fixed-length transmission with noiseless feedback",
       "date": "2026-12-01",
