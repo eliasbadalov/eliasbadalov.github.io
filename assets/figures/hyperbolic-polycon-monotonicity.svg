@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="math-drawing" viewBox="0 0 480 280" width="480" height="280"><title>A slice through the five-dimensional example</title><desc>Setting the last three coordinates to zero leaves the open disk x₁² + x₂² &lt; 1. The first half-space x₁ &gt; 0 selects its right half.</desc><style>.math-drawing {
+  --paper:#f8f7f1; --pen:#264557; --active:#ac461e; --quiet:#718690;
+  --pale:#c7d4d4; --wash:#d7e6e4; --warm:#f4d5b9; --hair:#bdccc9;
+  font-family:system-ui,sans-serif; color:var(--pen); display:block; width:100%; height:auto;
+}
+.math-drawing :is(line,polyline,polygon,circle,rect){stroke-linecap:round;stroke-linejoin:round}
+.math-drawing .edge{stroke:var(--quiet);stroke-width:1.5}
+.math-drawing .guide,.math-drawing .dash{stroke:var(--hair);stroke-width:1}
+.math-drawing .dash{stroke:var(--quiet);stroke-dasharray:3 5}
+.math-drawing .accent,.math-drawing .curve,.math-drawing .ink{fill:none;stroke:var(--active);stroke-width:3}
+.math-drawing .curve{stroke:var(--pen);stroke-width:2.6}
+.math-drawing .point,.math-drawing .solid{fill:var(--pen)}
+.math-drawing .hot{fill:var(--active);stroke:var(--paper);stroke-width:1.5}
+.math-drawing .ghost,.math-drawing .soft{fill:var(--pale)}
+.math-drawing .ghost{stroke:var(--quiet);stroke-width:1}
+.math-drawing .area,.math-drawing .wash,.math-drawing .orb{fill:var(--wash);stroke:var(--pen);stroke-width:1.7}
+.math-drawing .sector{fill:var(--warm);stroke:var(--active);stroke-width:1.7}
+.math-drawing .graticule,.math-drawing .faint{stroke:var(--quiet);stroke-width:1.1;fill:none;opacity:.8}
+.math-drawing .faint{opacity:.45}
+.math-drawing .tile{fill:var(--wash);stroke:var(--hair);stroke-width:1}
+.math-drawing .outline{stroke:var(--quiet);stroke-width:1.6;fill:none}
+.math-drawing .ring,.math-drawing .marker{fill:var(--paper);stroke:var(--active);stroke-width:2.5}
+.math-drawing .marker{fill:none;stroke:var(--pen)}
+.math-drawing text{fill:var(--pen);font-size:16px;font-variant-numeric:tabular-nums}
+.math-drawing .edge-weight{font-size:13px;font-weight:650;paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.math-drawing .tick{font-size:14px}
+.math-drawing .node-text,.math-drawing .cell-text{dominant-baseline:central;font-size:14px;font-weight:600}
+.math-drawing .node-text{fill:var(--paper)}
+@media(prefers-color-scheme:dark){
+  .math-drawing{--paper:#1b2d36;--pen:#dae7e6;--active:#ffb181;--quiet:#8ca1aa;--pale:#5d7580;--wash:#2b464e;--warm:#674b3e;--hair:#526974}
+}
+@media(forced-colors:active){.math-drawing{forced-color-adjust:none}}
+
+.math-drawing .sum-mark{stroke:var(--pen);stroke-width:4;paint-order:stroke}
+
+.math-drawing .sphere-wire{fill:none;stroke:#e5f3ed;opacity:.48;stroke-width:.85}
+.math-drawing .latitude-front,.math-drawing .latitude-back{fill:none;stroke:#ffe0a4;stroke-width:2.7;stroke-linecap:round}
+.math-drawing .latitude-back{stroke-width:1.3;stroke-dasharray:3 5;opacity:.67}
+.math-drawing .latitude-dot{fill:#fff1cf;stroke:#804221;stroke-width:1.5}
+
+.math-drawing .bar-hit{fill:transparent;stroke:none}
+</style><circle class="outline" cx="240" cy="143" r="101"/><polygon class="area" points="240,143 240,244 242.12,243.98 244.23,243.91 246.34,243.8 248.45,243.65 250.56,243.45 252.66,243.2 254.75,242.92 256.84,242.59 258.93,242.21 261,241.79 263.06,241.33 265.12,240.83 267.16,240.28 269.19,239.69 271.21,239.06 273.22,238.38 275.21,237.67 277.18,236.91 279.14,236.11 281.08,235.27 283,234.39 284.91,233.47 286.79,232.51 288.66,231.51 290.5,230.47 292.32,229.39 294.12,228.28 295.89,227.13 297.64,225.94 299.37,224.71 301.06,223.45 302.74,222.15 304.38,220.82 306,219.46 307.58,218.06 309.14,216.63 310.67,215.16 312.16,213.67 313.63,212.14 315.06,210.58 316.46,209 317.82,207.38 319.15,205.74 320.45,204.06 321.71,202.37 322.94,200.64 324.13,198.89 325.28,197.12 326.39,195.32 327.47,193.5 328.51,191.66 329.51,189.79 330.47,187.91 331.39,186 332.27,184.08 333.11,182.14 333.91,180.18 334.67,178.21 335.38,176.22 336.06,174.21 336.69,172.19 337.28,170.16 337.83,168.12 338.33,166.06 338.79,164 339.21,161.93 339.59,159.84 339.92,157.75 340.2,155.66 340.45,153.56 340.65,151.45 340.8,149.34 340.91,147.23 340.98,145.12 341,143 340.98,140.88 340.91,138.77 340.8,136.66 340.65,134.55 340.45,132.44 340.2,130.34 339.92,128.25 339.59,126.16 339.21,124.07 338.79,122 338.33,119.94 337.83,117.88 337.28,115.84 336.69,113.81 336.06,111.79 335.38,109.78 334.67,107.79 333.91,105.82 333.11,103.86 332.27,101.92 331.39,100 330.47,98.09 329.51,96.21 328.51,94.34 327.47,92.5 326.39,90.68 325.28,88.88 324.13,87.11 322.94,85.36 321.71,83.63 320.45,81.94 319.15,80.26 317.82,78.62 316.46,77 315.06,75.42 313.63,73.86 312.16,72.33 310.67,70.84 309.14,69.37 307.58,67.94 306,66.54 304.38,65.18 302.74,63.85 301.06,62.55 299.37,61.29 297.64,60.06 295.89,58.87 294.12,57.72 292.32,56.61 290.5,55.53 288.66,54.49 286.79,53.49 284.91,52.53 283,51.61 281.08,50.73 279.14,49.89 277.18,49.09 275.21,48.33 273.22,47.62 271.21,46.94 269.19,46.31 267.16,45.72 265.12,45.17 263.06,44.67 261,44.21 258.93,43.79 256.84,43.41 254.75,43.08 252.66,42.8 250.56,42.55 248.45,42.35 246.34,42.2 244.23,42.09 242.12,42.02 240,42"/><line class="dash" x1="240" y1="42" x2="240" y2="244"/><line class="accent" x1="240" y1="143" x2="240" y2="244"/></svg>

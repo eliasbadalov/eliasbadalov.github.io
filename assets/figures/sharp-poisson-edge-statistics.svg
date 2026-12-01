@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="math-drawing" viewBox="0 0 480 280" width="480" height="280"><title>Why the matching peaks at two</title><desc>For a Poisson variable of mean 1, the mass at two is 0.1839. The limiting count in the matching example has this law. Its maximum is 2/e² at λ = 2.</desc><style>.math-drawing {
+  --paper:#f8f7f1; --pen:#264557; --active:#ac461e; --quiet:#718690;
+  --pale:#c7d4d4; --wash:#d7e6e4; --warm:#f4d5b9; --hair:#bdccc9;
+  font-family:system-ui,sans-serif; color:var(--pen); display:block; width:100%; height:auto;
+}
+.math-drawing :is(line,polyline,polygon,circle,rect){stroke-linecap:round;stroke-linejoin:round}
+.math-drawing .edge{stroke:var(--quiet);stroke-width:1.5}
+.math-drawing .guide,.math-drawing .dash{stroke:var(--hair);stroke-width:1}
+.math-drawing .dash{stroke:var(--quiet);stroke-dasharray:3 5}
+.math-drawing .accent,.math-drawing .curve,.math-drawing .ink{fill:none;stroke:var(--active);stroke-width:3}
+.math-drawing .curve{stroke:var(--pen);stroke-width:2.6}
+.math-drawing .point,.math-drawing .solid{fill:var(--pen)}
+.math-drawing .hot{fill:var(--active);stroke:var(--paper);stroke-width:1.5}
+.math-drawing .ghost,.math-drawing .soft{fill:var(--pale)}
+.math-drawing .ghost{stroke:var(--quiet);stroke-width:1}
+.math-drawing .area,.math-drawing .wash,.math-drawing .orb{fill:var(--wash);stroke:var(--pen);stroke-width:1.7}
+.math-drawing .sector{fill:var(--warm);stroke:var(--active);stroke-width:1.7}
+.math-drawing .graticule,.math-drawing .faint{stroke:var(--quiet);stroke-width:1.1;fill:none;opacity:.8}
+.math-drawing .faint{opacity:.45}
+.math-drawing .tile{fill:var(--wash);stroke:var(--hair);stroke-width:1}
+.math-drawing .outline{stroke:var(--quiet);stroke-width:1.6;fill:none}
+.math-drawing .ring,.math-drawing .marker{fill:var(--paper);stroke:var(--active);stroke-width:2.5}
+.math-drawing .marker{fill:none;stroke:var(--pen)}
+.math-drawing text{fill:var(--pen);font-size:16px;font-variant-numeric:tabular-nums}
+.math-drawing .edge-weight{font-size:13px;font-weight:650;paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.math-drawing .tick{font-size:14px}
+.math-drawing .node-text,.math-drawing .cell-text{dominant-baseline:central;font-size:14px;font-weight:600}
+.math-drawing .node-text{fill:var(--paper)}
+@media(prefers-color-scheme:dark){
+  .math-drawing{--paper:#1b2d36;--pen:#dae7e6;--active:#ffb181;--quiet:#8ca1aa;--pale:#5d7580;--wash:#2b464e;--warm:#674b3e;--hair:#526974}
+}
+@media(forced-colors:active){.math-drawing{forced-color-adjust:none}}
+
+.math-drawing .sum-mark{stroke:var(--pen);stroke-width:4;paint-order:stroke}
+
+.math-drawing .sphere-wire{fill:none;stroke:#e5f3ed;opacity:.48;stroke-width:.85}
+.math-drawing .latitude-front,.math-drawing .latitude-back{fill:none;stroke:#ffe0a4;stroke-width:2.7;stroke-linecap:round}
+.math-drawing .latitude-back{stroke-width:1.3;stroke-dasharray:3 5;opacity:.67}
+.math-drawing .latitude-dot{fill:#fff1cf;stroke:#804221;stroke-width:1.5}
+
+.math-drawing .bar-hit{fill:transparent;stroke:none}
+</style><text class="tick" x="67" y="22" text-anchor="start">probability of two</text><text class="tick" x="435" y="265" text-anchor="end">mean λ</text><line class="guide" x1="70" y1="220" x2="433" y2="220"/><text class="tick" x="59" y="224" text-anchor="end">0</text><line class="guide" x1="70" y1="131.5" x2="433" y2="131.5"/><text class="tick" x="59" y="135.5" text-anchor="end">0.15</text><line class="guide" x1="70" y1="43" x2="433" y2="43"/><text class="tick" x="59" y="47" text-anchor="end">0.3</text><text class="tick" x="70" y="242" text-anchor="middle">0</text><text class="tick" x="251.5" y="242" text-anchor="middle">3.5</text><text class="tick" x="433" y="242" text-anchor="middle">7</text><polyline class="curve" points="70,220 73.03,219.05 76.05,216.43 79.08,212.42 82.1,207.28 85.12,201.25 88.15,194.53 91.17,187.3 94.2,179.71 97.22,171.9 100.25,163.98 103.28,156.06 106.3,148.22 109.32,140.53 112.35,133.06 115.38,125.85 118.4,118.95 121.43,112.38 124.45,106.19 127.48,100.38 130.5,94.96 133.53,89.96 136.55,85.37 139.57,81.19 142.6,77.42 145.62,74.05 148.65,71.09 151.68,68.52 154.7,66.32 157.73,64.49 160.75,63.01 163.77,61.86 166.8,61.05 169.82,60.53 172.85,60.32 175.88,60.37 178.9,60.69 181.92,61.25 184.95,62.04 187.97,63.05 191,64.25 194.02,65.64 197.05,67.2 200.07,68.91 203.1,70.76 206.12,72.75 209.15,74.85 212.18,77.06 215.2,79.36 218.22,81.74 221.25,84.2 224.28,86.72 227.3,89.29 230.33,91.91 233.35,94.57 236.38,97.25 239.4,99.96 242.43,102.68 245.45,105.41 248.47,108.14 251.5,110.87 254.53,113.6 257.55,116.31 260.57,119 263.6,121.68 266.62,124.33 269.65,126.95 272.67,129.54 275.7,132.1 278.73,134.63 281.75,137.11 284.77,139.56 287.8,141.97 290.83,144.33 293.85,146.65 296.88,148.92 299.9,151.15 302.92,153.33 305.95,155.46 308.98,157.55 312,159.59 315.02,161.58 318.05,163.52 321.08,165.41 324.1,167.26 327.12,169.05 330.15,170.8 333.18,172.5 336.2,174.16 339.22,175.77 342.25,177.33 345.28,178.85 348.3,180.32 351.32,181.76 354.35,183.14 357.38,184.49 360.4,185.79 363.43,187.05 366.45,188.28 369.48,189.46 372.5,190.61 375.53,191.71 378.55,192.79 381.57,193.82 384.6,194.82 387.62,195.79 390.65,196.73 393.68,197.63 396.7,198.5 399.72,199.34 402.75,200.15 405.77,200.93 408.8,201.69 411.82,202.42 414.85,203.12 417.88,203.79 420.9,204.45 423.93,205.07 426.95,205.68 429.97,206.26 433,206.82"/><line class="dash" x1="121.86" y1="220" x2="121.86" y2="111.48"/><circle class="hot" cx="121.86" cy="111.48" r="6"/></svg>

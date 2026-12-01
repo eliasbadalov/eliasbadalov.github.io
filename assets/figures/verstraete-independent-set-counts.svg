@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="math-drawing" viewBox="0 0 480 280" width="480" height="280"><title>The first symplectic graph in the family</title><desc>The 15 vertices are the nonzero vectors of 𝔽₄². A pair is adjacent when its alternating product is one. Exactly four vertices meet the highlighted vertex.</desc><style>.math-drawing {
+  --paper:#f8f7f1; --pen:#264557; --active:#ac461e; --quiet:#718690;
+  --pale:#c7d4d4; --wash:#d7e6e4; --warm:#f4d5b9; --hair:#bdccc9;
+  font-family:system-ui,sans-serif; color:var(--pen); display:block; width:100%; height:auto;
+}
+.math-drawing :is(line,polyline,polygon,circle,rect){stroke-linecap:round;stroke-linejoin:round}
+.math-drawing .edge{stroke:var(--quiet);stroke-width:1.5}
+.math-drawing .guide,.math-drawing .dash{stroke:var(--hair);stroke-width:1}
+.math-drawing .dash{stroke:var(--quiet);stroke-dasharray:3 5}
+.math-drawing .accent,.math-drawing .curve,.math-drawing .ink{fill:none;stroke:var(--active);stroke-width:3}
+.math-drawing .curve{stroke:var(--pen);stroke-width:2.6}
+.math-drawing .point,.math-drawing .solid{fill:var(--pen)}
+.math-drawing .hot{fill:var(--active);stroke:var(--paper);stroke-width:1.5}
+.math-drawing .ghost,.math-drawing .soft{fill:var(--pale)}
+.math-drawing .ghost{stroke:var(--quiet);stroke-width:1}
+.math-drawing .area,.math-drawing .wash,.math-drawing .orb{fill:var(--wash);stroke:var(--pen);stroke-width:1.7}
+.math-drawing .sector{fill:var(--warm);stroke:var(--active);stroke-width:1.7}
+.math-drawing .graticule,.math-drawing .faint{stroke:var(--quiet);stroke-width:1.1;fill:none;opacity:.8}
+.math-drawing .faint{opacity:.45}
+.math-drawing .tile{fill:var(--wash);stroke:var(--hair);stroke-width:1}
+.math-drawing .outline{stroke:var(--quiet);stroke-width:1.6;fill:none}
+.math-drawing .ring,.math-drawing .marker{fill:var(--paper);stroke:var(--active);stroke-width:2.5}
+.math-drawing .marker{fill:none;stroke:var(--pen)}
+.math-drawing text{fill:var(--pen);font-size:16px;font-variant-numeric:tabular-nums}
+.math-drawing .edge-weight{font-size:13px;font-weight:650;paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.math-drawing .tick{font-size:14px}
+.math-drawing .node-text,.math-drawing .cell-text{dominant-baseline:central;font-size:14px;font-weight:600}
+.math-drawing .node-text{fill:var(--paper)}
+@media(prefers-color-scheme:dark){
+  .math-drawing{--paper:#1b2d36;--pen:#dae7e6;--active:#ffb181;--quiet:#8ca1aa;--pale:#5d7580;--wash:#2b464e;--warm:#674b3e;--hair:#526974}
+}
+@media(forced-colors:active){.math-drawing{forced-color-adjust:none}}
+
+.math-drawing .sum-mark{stroke:var(--pen);stroke-width:4;paint-order:stroke}
+
+.math-drawing .sphere-wire{fill:none;stroke:#e5f3ed;opacity:.48;stroke-width:.85}
+.math-drawing .latitude-front,.math-drawing .latitude-back{fill:none;stroke:#ffe0a4;stroke-width:2.7;stroke-linecap:round}
+.math-drawing .latitude-back{stroke-width:1.3;stroke-dasharray:3 5;opacity:.67}
+.math-drawing .latitude-dot{fill:#fff1cf;stroke:#804221;stroke-width:1.5}
+
+.math-drawing .bar-hit{fill:transparent;stroke:none}
+</style><line class="edge" x1="281.89" y1="45.9" x2="137.56" y2="150.77"/><line class="edge" x1="281.89" y1="45.9" x2="142.04" y2="108.17"/><line class="edge" x1="281.89" y1="45.9" x2="163.46" y2="71.08"/><line class="edge" x1="281.89" y1="45.9" x2="198.11" y2="45.9"/><line class="edge" x1="316.54" y1="71.08" x2="261.41" y2="240.75"/><line class="edge" x1="316.54" y1="71.08" x2="218.59" y2="240.75"/><line class="edge" x1="316.54" y1="71.08" x2="179.46" y2="223.33"/><line class="edge" x1="316.54" y1="71.08" x2="150.8" y2="191.5"/><line class="edge" x1="337.96" y1="108.17" x2="342.44" y2="150.77"/><line class="edge" x1="337.96" y1="108.17" x2="218.59" y2="240.75"/><line class="edge" x1="337.96" y1="108.17" x2="142.04" y2="108.17"/><line class="edge" x1="342.44" y1="150.77" x2="150.8" y2="191.5"/><line class="edge" x1="342.44" y1="150.77" x2="163.46" y2="71.08"/><line class="edge" x1="329.2" y1="191.5" x2="300.54" y2="223.33"/><line class="edge" x1="329.2" y1="191.5" x2="179.46" y2="223.33"/><line class="edge" x1="329.2" y1="191.5" x2="137.56" y2="150.77"/><line class="edge" x1="300.54" y1="223.33" x2="261.41" y2="240.75"/><line class="edge" x1="300.54" y1="223.33" x2="198.11" y2="45.9"/><line class="edge" x1="261.41" y1="240.75" x2="150.8" y2="191.5"/><line class="edge" x1="261.41" y1="240.75" x2="198.11" y2="45.9"/><line class="edge" x1="218.59" y1="240.75" x2="179.46" y2="223.33"/><line class="edge" x1="218.59" y1="240.75" x2="142.04" y2="108.17"/><line class="edge" x1="179.46" y1="223.33" x2="137.56" y2="150.77"/><line class="edge" x1="150.8" y1="191.5" x2="163.46" y2="71.08"/><line class="edge" x1="137.56" y1="150.77" x2="163.46" y2="71.08"/><line class="edge" x1="142.04" y1="108.17" x2="198.11" y2="45.9"/><line class="accent" x1="240" y1="37" x2="337.96" y2="108.17"/><line class="accent" x1="240" y1="37" x2="342.44" y2="150.77"/><line class="accent" x1="240" y1="37" x2="329.2" y2="191.5"/><line class="accent" x1="240" y1="37" x2="300.54" y2="223.33"/><circle class="hot" cx="240" cy="37" r="4"/><circle class="point" cx="281.89" cy="45.9" r="4"/><circle class="point" cx="316.54" cy="71.08" r="4"/><circle class="hot" cx="337.96" cy="108.17" r="4"/><circle class="hot" cx="342.44" cy="150.77" r="4"/><circle class="hot" cx="329.2" cy="191.5" r="4"/><circle class="hot" cx="300.54" cy="223.33" r="4"/><circle class="point" cx="261.41" cy="240.75" r="4"/><circle class="point" cx="218.59" cy="240.75" r="4"/><circle class="point" cx="179.46" cy="223.33" r="4"/><circle class="point" cx="150.8" cy="191.5" r="4"/><circle class="point" cx="137.56" cy="150.77" r="4"/><circle class="point" cx="142.04" cy="108.17" r="4"/><circle class="point" cx="163.46" cy="71.08" r="4"/><circle class="point" cx="198.11" cy="45.9" r="4"/></svg>

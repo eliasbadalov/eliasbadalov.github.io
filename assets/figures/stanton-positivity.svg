@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="math-drawing" viewBox="0 0 480 280" width="480" height="280"><title>The coefficient that drops below zero</title><desc>The coefficient of q^235 is −1. The plot shows the exact coefficients in the thirteen-degree window centered there, computed from the four numerator and four denominator factors. The two windows are mirror images.</desc><style>.math-drawing {
+  --paper:#f8f7f1; --pen:#264557; --active:#ac461e; --quiet:#718690;
+  --pale:#c7d4d4; --wash:#d7e6e4; --warm:#f4d5b9; --hair:#bdccc9;
+  font-family:system-ui,sans-serif; color:var(--pen); display:block; width:100%; height:auto;
+}
+.math-drawing :is(line,polyline,polygon,circle,rect){stroke-linecap:round;stroke-linejoin:round}
+.math-drawing .edge{stroke:var(--quiet);stroke-width:1.5}
+.math-drawing .guide,.math-drawing .dash{stroke:var(--hair);stroke-width:1}
+.math-drawing .dash{stroke:var(--quiet);stroke-dasharray:3 5}
+.math-drawing .accent,.math-drawing .curve,.math-drawing .ink{fill:none;stroke:var(--active);stroke-width:3}
+.math-drawing .curve{stroke:var(--pen);stroke-width:2.6}
+.math-drawing .point,.math-drawing .solid{fill:var(--pen)}
+.math-drawing .hot{fill:var(--active);stroke:var(--paper);stroke-width:1.5}
+.math-drawing .ghost,.math-drawing .soft{fill:var(--pale)}
+.math-drawing .ghost{stroke:var(--quiet);stroke-width:1}
+.math-drawing .area,.math-drawing .wash,.math-drawing .orb{fill:var(--wash);stroke:var(--pen);stroke-width:1.7}
+.math-drawing .sector{fill:var(--warm);stroke:var(--active);stroke-width:1.7}
+.math-drawing .graticule,.math-drawing .faint{stroke:var(--quiet);stroke-width:1.1;fill:none;opacity:.8}
+.math-drawing .faint{opacity:.45}
+.math-drawing .tile{fill:var(--wash);stroke:var(--hair);stroke-width:1}
+.math-drawing .outline{stroke:var(--quiet);stroke-width:1.6;fill:none}
+.math-drawing .ring,.math-drawing .marker{fill:var(--paper);stroke:var(--active);stroke-width:2.5}
+.math-drawing .marker{fill:none;stroke:var(--pen)}
+.math-drawing text{fill:var(--pen);font-size:16px;font-variant-numeric:tabular-nums}
+.math-drawing .edge-weight{font-size:13px;font-weight:650;paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.math-drawing .tick{font-size:14px}
+.math-drawing .node-text,.math-drawing .cell-text{dominant-baseline:central;font-size:14px;font-weight:600}
+.math-drawing .node-text{fill:var(--paper)}
+@media(prefers-color-scheme:dark){
+  .math-drawing{--paper:#1b2d36;--pen:#dae7e6;--active:#ffb181;--quiet:#8ca1aa;--pale:#5d7580;--wash:#2b464e;--warm:#674b3e;--hair:#526974}
+}
+@media(forced-colors:active){.math-drawing{forced-color-adjust:none}}
+
+.math-drawing .sum-mark{stroke:var(--pen);stroke-width:4;paint-order:stroke}
+
+.math-drawing .sphere-wire{fill:none;stroke:#e5f3ed;opacity:.48;stroke-width:.85}
+.math-drawing .latitude-front,.math-drawing .latitude-back{fill:none;stroke:#ffe0a4;stroke-width:2.7;stroke-linecap:round}
+.math-drawing .latitude-back{stroke-width:1.3;stroke-dasharray:3 5;opacity:.67}
+.math-drawing .latitude-dot{fill:#fff1cf;stroke:#804221;stroke-width:1.5}
+
+.math-drawing .bar-hit{fill:transparent;stroke:none}
+</style><line class="guide" x1="64" y1="228" x2="451" y2="228"/><text class="tick" x="55" y="232" text-anchor="end">-1</text><line class="guide" x1="64" y1="189.4" x2="451" y2="189.4"/><text class="tick" x="55" y="193.4" text-anchor="end">0</text><line class="guide" x1="64" y1="35" x2="451" y2="35"/><text class="tick" x="55" y="39" text-anchor="end">4</text><text class="tick" x="64" y="19" text-anchor="start">coefficient</text><g class="plot-bin" data-x="229" data-y="2"><title>229 · 2</title><rect class="bar-hit" x="64" y="35" width="29.77" height="193"/><rect class="soft" x="69.66" y="112.2" width="18.46" height="77.2"/></g><text class="tick" x="78.88" y="254" text-anchor="middle">229</text><g class="plot-bin" data-x="230" data-y="2"><title>230 · 2</title><rect class="bar-hit" x="93.77" y="35" width="29.77" height="193"/><rect class="soft" x="99.43" y="112.2" width="18.46" height="77.2"/></g><text class="tick" x="108.65" y="254" text-anchor="middle">230</text><g class="plot-bin" data-x="231" data-y="4"><title>231 · 4</title><rect class="bar-hit" x="123.54" y="35" width="29.77" height="193"/><rect class="soft" x="129.19" y="35" width="18.46" height="154.4"/></g><text class="tick" x="138.42" y="254" text-anchor="middle">231</text><g class="plot-bin" data-x="232" data-y="1"><title>232 · 1</title><rect class="bar-hit" x="153.31" y="35" width="29.77" height="193"/><rect class="soft" x="158.96" y="150.8" width="18.46" height="38.6"/></g><text class="tick" x="168.19" y="254" text-anchor="middle">232</text><g class="plot-bin" data-x="233" data-y="3"><title>233 · 3</title><rect class="bar-hit" x="183.08" y="35" width="29.77" height="193"/><rect class="soft" x="188.73" y="73.6" width="18.46" height="115.8"/></g><text class="tick" x="197.96" y="254" text-anchor="middle">233</text><g class="plot-bin" data-x="234" data-y="4"><title>234 · 4</title><rect class="bar-hit" x="212.85" y="35" width="29.77" height="193"/><rect class="soft" x="218.5" y="35" width="18.46" height="154.4"/></g><text class="tick" x="227.73" y="254" text-anchor="middle">234</text><g class="plot-bin" data-x="235" data-y="-1"><title>235 · -1</title><rect class="bar-hit" x="242.62" y="35" width="29.77" height="193"/><rect class="solid" x="248.27" y="189.4" width="18.46" height="38.6"/></g><text class="tick" x="257.5" y="254" text-anchor="middle">235</text><g class="plot-bin" data-x="236" data-y="3"><title>236 · 3</title><rect class="bar-hit" x="272.38" y="35" width="29.77" height="193"/><rect class="soft" x="278.04" y="73.6" width="18.46" height="115.8"/></g><text class="tick" x="287.27" y="254" text-anchor="middle">236</text><g class="plot-bin" data-x="237" data-y="2"><title>237 · 2</title><rect class="bar-hit" x="302.15" y="35" width="29.77" height="193"/><rect class="soft" x="307.81" y="112.2" width="18.46" height="77.2"/></g><text class="tick" x="317.04" y="254" text-anchor="middle">237</text><g class="plot-bin" data-x="238" data-y="1"><title>238 · 1</title><rect class="bar-hit" x="331.92" y="35" width="29.77" height="193"/><rect class="soft" x="337.58" y="150.8" width="18.46" height="38.6"/></g><text class="tick" x="346.81" y="254" text-anchor="middle">238</text><g class="plot-bin" data-x="239" data-y="4"><title>239 · 4</title><rect class="bar-hit" x="361.69" y="35" width="29.77" height="193"/><rect class="soft" x="367.35" y="35" width="18.46" height="154.4"/></g><text class="tick" x="376.58" y="254" text-anchor="middle">239</text><g class="plot-bin" data-x="240" data-y="3"><title>240 · 3</title><rect class="bar-hit" x="391.46" y="35" width="29.77" height="193"/><rect class="soft" x="397.12" y="73.6" width="18.46" height="115.8"/></g><text class="tick" x="406.35" y="254" text-anchor="middle">240</text><g class="plot-bin" data-x="241" data-y="1"><title>241 · 1</title><rect class="bar-hit" x="421.23" y="35" width="29.77" height="193"/><rect class="soft" x="426.89" y="150.8" width="18.46" height="38.6"/></g><text class="tick" x="436.12" y="254" text-anchor="middle">241</text></svg>

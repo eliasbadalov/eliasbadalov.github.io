@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="math-drawing" viewBox="0 0 480 280" width="480" height="280"><title>How the binomial threshold falls</title><desc>For 5 trials the critical odds ratio is 0.7055. Resistance holds when min(p, 1 − p)/max(p, 1 − p) is at most this threshold. The paper treats the four-trial boundary separately.</desc><style>.math-drawing {
+  --paper:#f8f7f1; --pen:#264557; --active:#ac461e; --quiet:#718690;
+  --pale:#c7d4d4; --wash:#d7e6e4; --warm:#f4d5b9; --hair:#bdccc9;
+  font-family:system-ui,sans-serif; color:var(--pen); display:block; width:100%; height:auto;
+}
+.math-drawing :is(line,polyline,polygon,circle,rect){stroke-linecap:round;stroke-linejoin:round}
+.math-drawing .edge{stroke:var(--quiet);stroke-width:1.5}
+.math-drawing .guide,.math-drawing .dash{stroke:var(--hair);stroke-width:1}
+.math-drawing .dash{stroke:var(--quiet);stroke-dasharray:3 5}
+.math-drawing .accent,.math-drawing .curve,.math-drawing .ink{fill:none;stroke:var(--active);stroke-width:3}
+.math-drawing .curve{stroke:var(--pen);stroke-width:2.6}
+.math-drawing .point,.math-drawing .solid{fill:var(--pen)}
+.math-drawing .hot{fill:var(--active);stroke:var(--paper);stroke-width:1.5}
+.math-drawing .ghost,.math-drawing .soft{fill:var(--pale)}
+.math-drawing .ghost{stroke:var(--quiet);stroke-width:1}
+.math-drawing .area,.math-drawing .wash,.math-drawing .orb{fill:var(--wash);stroke:var(--pen);stroke-width:1.7}
+.math-drawing .sector{fill:var(--warm);stroke:var(--active);stroke-width:1.7}
+.math-drawing .graticule,.math-drawing .faint{stroke:var(--quiet);stroke-width:1.1;fill:none;opacity:.8}
+.math-drawing .faint{opacity:.45}
+.math-drawing .tile{fill:var(--wash);stroke:var(--hair);stroke-width:1}
+.math-drawing .outline{stroke:var(--quiet);stroke-width:1.6;fill:none}
+.math-drawing .ring,.math-drawing .marker{fill:var(--paper);stroke:var(--active);stroke-width:2.5}
+.math-drawing .marker{fill:none;stroke:var(--pen)}
+.math-drawing text{fill:var(--pen);font-size:16px;font-variant-numeric:tabular-nums}
+.math-drawing .edge-weight{font-size:13px;font-weight:650;paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.math-drawing .tick{font-size:14px}
+.math-drawing .node-text,.math-drawing .cell-text{dominant-baseline:central;font-size:14px;font-weight:600}
+.math-drawing .node-text{fill:var(--paper)}
+@media(prefers-color-scheme:dark){
+  .math-drawing{--paper:#1b2d36;--pen:#dae7e6;--active:#ffb181;--quiet:#8ca1aa;--pale:#5d7580;--wash:#2b464e;--warm:#674b3e;--hair:#526974}
+}
+@media(forced-colors:active){.math-drawing{forced-color-adjust:none}}
+
+.math-drawing .sum-mark{stroke:var(--pen);stroke-width:4;paint-order:stroke}
+
+.math-drawing .sphere-wire{fill:none;stroke:#e5f3ed;opacity:.48;stroke-width:.85}
+.math-drawing .latitude-front,.math-drawing .latitude-back{fill:none;stroke:#ffe0a4;stroke-width:2.7;stroke-linecap:round}
+.math-drawing .latitude-back{stroke-width:1.3;stroke-dasharray:3 5;opacity:.67}
+.math-drawing .latitude-dot{fill:#fff1cf;stroke:#804221;stroke-width:1.5}
+
+.math-drawing .bar-hit{fill:transparent;stroke:none}
+</style><line class="guide" x1="64" y1="228" x2="451" y2="228"/><text class="tick" x="55" y="232" text-anchor="end">0</text><line class="guide" x1="64" y1="35" x2="451" y2="35"/><text class="tick" x="55" y="39" text-anchor="end">1</text><text class="tick" x="64" y="19" text-anchor="start">critical odds ratio</text><g class="plot-bin" data-x="5" data-y="0.70550505"><title>5 · 0.70550505</title><rect class="bar-hit" x="64" y="35" width="35.18" height="193"/><rect class="solid" x="70.68" y="91.84" width="21.81" height="136.16"/></g><text class="tick" x="81.59" y="254" text-anchor="middle">5</text><g class="plot-bin" data-x="6" data-y="0.58530965"><title>6 · 0.58530965</title><rect class="bar-hit" x="99.18" y="35" width="35.18" height="193"/><rect class="soft" x="105.87" y="115.04" width="21.81" height="112.96"/></g><text class="tick" x="116.77" y="254" text-anchor="middle">6</text><g class="plot-bin" data-x="7" data-y="0.5"><title>7 · 0.5</title><rect class="bar-hit" x="134.36" y="35" width="35.18" height="193"/><rect class="soft" x="141.05" y="131.5" width="21.81" height="96.5"/></g><text class="tick" x="151.95" y="254" text-anchor="middle">7</text><g class="plot-bin" data-x="8" data-y="0.436339"><title>8 · 0.436339</title><rect class="bar-hit" x="169.55" y="35" width="35.18" height="193"/><rect class="soft" x="176.23" y="143.79" width="21.81" height="84.21"/></g><text class="tick" x="187.14" y="254" text-anchor="middle">8</text><g class="plot-bin" data-x="9" data-y="0.38702663"><title>9 · 0.38702663</title><rect class="bar-hit" x="204.73" y="35" width="35.18" height="193"/><rect class="soft" x="211.41" y="153.3" width="21.81" height="74.7"/></g><text class="tick" x="222.32" y="254" text-anchor="middle">9</text><g class="plot-bin" data-x="10" data-y="0.34770979"><title>10 · 0.34770979</title><rect class="bar-hit" x="239.91" y="35" width="35.18" height="193"/><rect class="soft" x="246.59" y="160.89" width="21.81" height="67.11"/></g><text class="tick" x="257.5" y="254" text-anchor="middle">10</text><g class="plot-bin" data-x="11" data-y="0.31563274"><title>11 · 0.31563274</title><rect class="bar-hit" x="275.09" y="35" width="35.18" height="193"/><rect class="soft" x="281.78" y="167.08" width="21.81" height="60.92"/></g><text class="tick" x="292.68" y="254" text-anchor="middle">11</text><g class="plot-bin" data-x="12" data-y="0.28896656"><title>12 · 0.28896656</title><rect class="bar-hit" x="310.27" y="35" width="35.18" height="193"/><rect class="soft" x="316.96" y="172.23" width="21.81" height="55.77"/></g><text class="tick" x="327.86" y="254" text-anchor="middle">12</text><g class="plot-bin" data-x="13" data-y="0.26645001"><title>13 · 0.26645001</title><rect class="bar-hit" x="345.45" y="35" width="35.18" height="193"/><rect class="soft" x="352.14" y="176.58" width="21.81" height="51.42"/></g><text class="tick" x="363.05" y="254" text-anchor="middle">13</text><g class="plot-bin" data-x="14" data-y="0.24718525"><title>14 · 0.24718525</title><rect class="bar-hit" x="380.64" y="35" width="35.18" height="193"/><rect class="soft" x="387.32" y="180.29" width="21.81" height="47.71"/></g><text class="tick" x="398.23" y="254" text-anchor="middle">14</text><g class="plot-bin" data-x="15" data-y="0.23051586"><title>15 · 0.23051586</title><rect class="bar-hit" x="415.82" y="35" width="35.18" height="193"/><rect class="soft" x="422.5" y="183.51" width="21.81" height="44.49"/></g><text class="tick" x="433.41" y="254" text-anchor="middle">15</text></svg>

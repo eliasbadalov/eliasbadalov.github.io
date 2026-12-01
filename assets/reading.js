@@ -131,7 +131,7 @@
     }
   }
   function carry(event) {
-    const a=event.target.closest('article h2 a');
+    const a=event.target.closest('article h2 a, article a[href$="#figure"]');
     if (!a) return;
     const dest=new URL(a.href);
     dest.search=params().toString();

@@ -5,6 +5,7 @@ from html import escape, unescape
 import json
 from pathlib import Path
 import re
+from plates import FEATURED, figure, plates, thumbnail, write_art
 
 SOURCE = Path(__file__).resolve().parent
 ROOT = SOURCE.parent
@@ -43,7 +44,7 @@ def pdf_url(p):
 
 def layout(title, path, body, *, active, description="", extra_head=""):
     nav = []
-    for name, target, tab in [("Home","./","home"),("Papers","results.html","papers"),("About & contact","about.html","about")]:
+    for name, target, tab in [("Home","./","home"),("Papers","results.html","papers"),("Figures","figures.html","figures"),("About & contact","about.html","about")]:
         current = ' aria-current="page"' if active == tab else (' aria-current="location"' if active=="record" and tab=="papers" else "")
         nav.append(f'<a href="{target}"{current}>{name}</a>')
     canonical = site["publicBase"].rstrip("/") + "/" + path
@@ -58,7 +59,7 @@ def layout(title, path, body, *, active, description="", extra_head=""):
 <meta property="og:type" content="{'article' if active=='record' else 'website'}"><meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(description)}"><meta property="og:url" content="{e(canonical)}">
 <link rel="icon" type="image/svg+xml" href="assets/mark.svg"><link rel="stylesheet" href="assets/journal.css">
-<script src="assets/current.js" defer></script><script src="assets/reading.js" defer></script>{extra_head}
+<link rel="stylesheet" href="assets/figures.css"><script src="assets/current.js" defer></script><script src="assets/reading.js" defer></script>{extra_head}
 </head><body class="journal {active}">
 <div class="ambient" aria-hidden="true"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tide-night.webp">
 <img src="assets/tide-day.webp" alt="" width="2304" height="1440" decoding="async"></picture><canvas></canvas></div>
@@ -85,12 +86,14 @@ def homepage():
     figure = (SOURCE/"fano.html").read_text(encoding="utf-8") if FEATURE=="gyarfas-steiner-triple-systems" else ""
     paper_actions = link(paper_url(p),"Paper and files","button")
     if pdf_url(p): paper_actions += link(pdf_url(p),"Read PDF")
+    featured_figures = "".join(thumbnail(by_id[k]) for k in FEATURED if k in by_id)
     month = date.fromisoformat(p["date"]).strftime("%B %Y")
     selected_rows = "".join(f'<li><span class="entry-field">{e(item["field"])}</span><div><h3>{link(paper_url(item), item["title"])}</h3><p>{e(item["summary"])}</p></div></li>' for item in selected)
     body = f'''<main id="main" tabindex="-1">
 <section class="journal-intro"><div class="author-heading"><h1 id="page-title">{e(site["name"])}</h1><p>{e(site["bio"])}</p></div><p class="intro-line">{e(site["intro"])}</p>{link("results.html","All papers","button")}</section>
 <section class="journal-feature" aria-labelledby="featured"><div class="feature-heading"><p class="eyebrow">Featured paper <span>{e(month)}</span></p><h2 id="featured">{link(paper_url(p),p.get("homepageTitle",p["title"]))}</h2><p class="subtitle">{e(p.get("homepageSubtitle",p["field"]))}</p></div>
 {figure}<div class="feature-body"><p>{e(p.get("homepageDescription",p["summary"]))}</p><div class="feature-actions">{paper_actions}</div><p class="fine">{e(p.get("homepageEvidence",p["status"]))}</p></div></section>
+<section class="featured-figures" aria-labelledby="featured-figures"><div class="section-heading"><h2 id="featured-figures">Figures</h2>{link('figures.html','Figure index')}</div><div class="figure-shelf">{featured_figures}</div></section>
 <section class="recent-section" id="papers" aria-labelledby="papers-title"><div class="section-heading"><h2 id="papers-title"><span class="recent-label">Recent papers</span><span class="all-label">Papers</span></h2>{link('results.html','Search all papers')}</div>
 <div class="entries">
 {chr(10).join(entry(paper) for paper in papers)}
@@ -102,10 +105,13 @@ def homepage():
 
 def result_entry(p):
     searchable = " ".join([p["title"],p["summary"],p["field"],p["subject"],p["kind"]]+[l["label"] for l in p["posingSources"]]+[s["title"] for s in p["settlements"]])
+    links = list(p['resources'])
+    if p['id'] in plates:
+        links.append({'href':paper_url(p)+'#figure','label':'View figure'})
     return f'''<li class="result" data-paper="{e(p['id'])}" data-subject="{e(p['subject'])}" data-kind="{e(p['kind'])}" data-search="{e(searchable)}">
 <p class="result-field">{e(p['field'])}<span>{date_label(p['date'])}</span></p>
 <article><div class="row-kind">{e(p['kind'])}</div><h2>{link(paper_url(p),p['title'])}</h2><p>{e(p['summary'])}</p>
-{resources(p['resources'])}</article></li>'''
+{resources(links)}</article></li>'''
 
 
 def catalogue():
@@ -166,20 +172,39 @@ def detail(p):
                 research=candidate
             break
     reading=exact+research+''.join(extras)+methods+review_block+credits
+    art = figure(p['id'],pdf_url(p))
+    figure_jump = '<a href="#figure">Figure</a>' if art else ''
     # Keep the authored sections verbatim, including old fragment IDs, replay commands and citations.
     body = f'''<main id="main" tabindex="-1" class="detail-page">{link("results.html","All papers","back-link")}
 <header class="detail-intro"><p class="eyebrow">{e(p['field'])} <span>{e(p['kind'])}</span></p><h1>{e(p['title'])}</h1><p class="byline">{e(site['name'])} · <time datetime="{e(p['date'])}">{date_label(p['date'])}</time> · {e(p['status'])}</p>
 <p class="lead">{e(p['summary'])}</p>{resources(p['resources'])}{p.get('editionNote','')}</header>
-<div class="detail-grid"><aside class="detail-aside"><nav aria-label="In this paper"><a href="#statement">Statement and context</a><a href="#evidence">Verification and review</a>{link('results.html','All papers')}</nav></aside>
+{art}<div class="detail-grid"><aside class="detail-aside"><nav aria-label="In this paper">{figure_jump}<a href="#statement">Statement and context</a><a href="#evidence">Verification and review</a>{link('results.html','All papers')}</nav></aside>
 <article class="detail-body" id="statement"><div class="details">{reading}</div></article></div></main>'''
     author=site['name'].split()
     meta={'citation_title':p['title'],'citation_author':author[-1]+', '+' '.join(author[:-1]),'citation_publication_date':p['date'].replace('-','/')}
     pdf = pdf_url(p)
     if pdf: meta['citation_pdf_url']=pdf if pdf.startswith('http') else site['publicBase']+'/'+pdf
     tags="".join(f'<meta name="{k}" content="{e(v)}">' for k,v in meta.items())
+    if art:
+        tags += '<link rel="stylesheet" href="assets/figure-ink.css"><script defer src="assets/figures.js"></script>'
+    if 'experiment-data' in art:
+        tags += '<script defer src="assets/figure-experiments.js"></script>'
     article={'@context':'https://schema.org','@type':'ScholarlyArticle','headline':p['title'],'author':{'@type':'Person','name':site['name']},'datePublished':p['date'],'url':site['publicBase']+'/'+url,'description':p['summary'],'creativeWorkStatus':p['status']}
     tags+='<script type="application/ld+json">'+json.dumps(article,ensure_ascii=False).replace('<',r'\u003c')+'</script>'
     return layout(p['title']+" | "+site['name'],url,body,active="record",description=p['summary'],extra_head=tags)
+
+
+def gallery():
+    groups = sorted({p['subject'] for p in papers if p['id'] in plates})
+    anchor = lambda group: 'subject-' + re.sub(r'[^a-z0-9]+','-',group.lower()).strip('-')
+    contents = ''.join(link('#'+anchor(group),group) for group in groups)
+    sections = []
+    for group in groups:
+        entries = sorted((p for p in papers if p['subject']==group and p['id'] in plates),key=lambda p:plates[p['id']].title)
+        thumbs = ''.join(thumbnail(p,with_title=True) for p in entries)
+        sections.append(f'<section class="gallery-group" aria-labelledby="{anchor(group)}"><h2 id="{anchor(group)}">{e(group)}</h2><div class="figure-shelf">{thumbs}</div><a class="gallery-return" href="#subjects">Back to subjects</a></section>')
+    body = f'''<main id="main" tabindex="-1"><header class="figure-gallery-intro"><div><h1>Figures</h1><p>Examples, constructions and bounds from the papers.</p></div><a class="gallery-frontispiece" href="busemann-self-area.html#figure"><img src="assets/figures/busemann-self-area.svg" width="480" height="280" alt=""><span>The Busemann self-area construction <span aria-hidden="true">↗</span></span></a></header><form id="find-figure" class="figure-search" role="search" hidden><label for="figure-query">Find a figure or paper</label><div><input id="figure-query" type="search" name="q" autocomplete="off" aria-controls="figure-groups"><button type="reset">Clear</button></div><output id="figure-count"></output></form><nav class="figure-contents" id="subjects" aria-label="Figure subjects">{contents}</nav><p id="figure-empty" hidden>No figures match this search.</p><div id="figure-groups">{''.join(sections)}</div></main>'''
+    return layout('Figures | '+site['name'],'figures.html',body,active='figures',description='Interactive mathematical figures with worked examples and references to the papers.',extra_head='<script src="assets/figure-index.js" defer></script>')
 
 
 def about():
@@ -189,12 +214,15 @@ def about():
 
 def build(destination):
     destination.mkdir(parents=True,exist_ok=True)
-    pages={"index.html":homepage(),"results.html":catalogue(),"about.html":about()}
+    if set(plates)-set(by_id):
+        raise ValueError("Figure IDs must match public paper IDs")
+    write_art(destination)
+    pages={"figures.html":gallery(),"index.html":homepage(),"results.html":catalogue(),"about.html":about()}
     for paper in papers:
         if not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*',paper["id"]):
             raise ValueError("Invalid paper ID")
         pages[paper_url(paper)] = detail(paper)
-    if len(pages)!=len(papers)+3:raise ValueError("Duplicate paper ID")
+    if len(pages)!=len(papers)+4:raise ValueError("Duplicate paper ID")
     for name, text in pages.items():
         (destination/name).write_bytes(text.encode('utf-8'))
     print(f'{len(papers)} papers, {len(pages)} static pages.')
