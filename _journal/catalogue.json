@@ -18,6 +18,587 @@
   },
   "papers": [
     {
+      "id": "discrete-perfect-multiway-partitions",
+      "title": "A conditional Poisson law for perfect multiway integer partitions",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For fixed k ≥ 3 and independent integer weights uniform on {1,…,M}, conditional on the total being divisible by k, perfect unordered partitions are likely below the stated critical scale and unlikely above it. At the critical scale their count converges to an explicit Poisson law.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The scope is the discrete integer model. The proof derives higher factorial moments for balanced block sizes and transfers the law to the unrestricted count by a first-moment estimate.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A conditional Poisson law for perfect multiway integer partitions.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "discrete-perfect-multiway-partitions.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "discrete-perfect-multiway-partitions-source.zip"
+        }
+      ],
+      "field": "Random partitions",
+      "subject": "Probability & information",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "non-inversion-stable-lissajous-cosets",
+      "title": "Singularities of Lissajous varieties on non-inversion-stable cosets",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For connected nonzero frequencies of rank at least two on a translated torus coset distinct from its inverse, smoothness and local normality are equivalent to having a single lift with full active frequency rank.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The result makes Mascarin’s upper bound exact for the stated phases. The paper gives a pinch-point example and finite-field controls.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Singularities of Lissajous varieties on non-inversion-stable cosets.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "non-inversion-stable-lissajous-cosets.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "non-inversion-stable-lissajous-cosets-source.zip"
+        }
+      ],
+      "field": "Algebraic geometry",
+      "subject": "Algebra & combinatorics",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "corank-three-quadratic-weighting",
+      "title": "A corank-three obstruction to quadratic weighting in Euclidean vector balancing",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For each d ≥ 3, constructs rational unit vectors of rank d on d+3 columns whose minimum signed squared norm is below d−1, while every uniform square weighting of Boolean degree at most two gives a value above d−1.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This is an obstruction to the specified weighting method. The two dimension-three witnesses have exact positive-definiteness certificates.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A corank-three obstruction to quadratic weighting in Euclidean vector balancing.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "corank-three-quadratic-weighting.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "corank-three-quadratic-weighting-source.zip"
+        }
+      ],
+      "field": "Vector balancing",
+      "subject": "Geometry & convexity",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "chen-li-spectral-supersaturation",
+      "title": "Even cycles and edge-deleted cliques at spectral supersaturation thresholds",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Determines the unique even-cycle minimizer just above the Chen–Li spectral threshold for fixed cycle length and sufficiently large order. For an edge-deleted clique, a matching added to a largest Turán part uniquely minimizes the copy count at its own spectral benchmark in a positive linear range.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The two thresholds have distinct hypotheses. The same-chromatic clique gives a separate square-root comparison, showing that chromatic number alone cannot determine the threshold.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Even cycles and edge-deleted cliques at spectral supersaturation thresholds.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "chen-li-spectral-supersaturation.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "chen-li-spectral-supersaturation-source.zip"
+        }
+      ],
+      "field": "Extremal graph theory",
+      "subject": "Graphs & Ramsey theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "planar-quantum-dot-dirac",
+      "title": "Disk comparison for planar quantum-dot Dirac operators",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "On bounded simply connected planar C² domains, the equal-area disk uniquely minimizes the first positive quantum-dot Dirac eigenvalue at every nonnegative mass and interior boundary angle.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper builds on Ammari and Qiu’s comparison, which already covers the smooth nonnegative-effective-mass branch. For domains with holes, the strict comparison is for each fixed nondisk near the positive zigzag endpoint.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Disk comparison for planar quantum-dot Dirac operators.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "planar-quantum-dot-dirac.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "planar-quantum-dot-dirac-source.zip"
+        }
+      ],
+      "field": "Spectral geometry",
+      "subject": "Analysis & spectral theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "fixed-alphabet-integer-complexity",
+      "title": "Density gaps for integer complexity with a fixed alphabet",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Gives a density-one lower bound greater than (51/50) log₂ n for expressions using literals 1 and 2, addition and multiplication. Every fixed initial alphabet admits a positive logarithmic gap.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper compares Campbell’s proposed bound in the literal model. The one-literal improvement for Zhang’s question is relative to a density-one set of multiples of that literal.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Density gaps for integer complexity with a fixed alphabet.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "fixed-alphabet-integer-complexity.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "fixed-alphabet-integer-complexity-source.zip"
+        }
+      ],
+      "field": "Integer complexity",
+      "subject": "Number theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "rainbow-matchings-refinements",
+      "title": "Two refinements for full rainbow matchings in bipartite multigraphs",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Gives a sufficient strict-floor condition when most colours contain a common matching. For arbitrary supports it also proves the second-order sufficient size ⌈n + 3n^(2/3) + (3 + ε)n^(5/9)⌉ for each fixed ε > 0 and sufficiently large n.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The structured sufficient threshold carries no sharpness claim. The second-order argument credits and reuses the leading two-thirds estimate in the earlier paper.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Two refinements for full rainbow matchings in bipartite multigraphs.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "rainbow-matchings-refinements.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "rainbow-matchings-refinements-source.zip"
+        }
+      ],
+      "field": "Extremal combinatorics",
+      "subject": "Graphs & Ramsey theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Leading two-thirds bound",
+          "href": "rainbow-matchings.html"
+        }
+      ]
+    },
+    {
+      "id": "nonlinear-eigenvalue-torsion",
+      "title": "A sharp upper bound for nonlinear eigenvalue–torsion quotients",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Determines the sharp upper endpoint of the Dirichlet p-eigenvalue and mean p-torsion quotient for bounded convex domains, and for bounded connected planar open sets with at most one hole and full Dirichlet boundary data.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The interval constant is approached by flat boxes. The convex linear case and thin-domain antecedents receive credit. The paper also gives the stated Lane–Emden quotients.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A sharp upper bound for nonlinear eigenvalue–torsion quotients.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "nonlinear-eigenvalue-torsion.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "nonlinear-eigenvalue-torsion-source.zip"
+        }
+      ],
+      "field": "Shape optimization",
+      "subject": "Analysis & spectral theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "three-dimensional-mit-bag-slopes",
+      "title": "Threshold slopes for fixed positive modes of the three-dimensional generalized MIT bag operator",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Identifies the threshold slope of each fixed positive mode of the three-dimensional generalized MIT bag operator on a bounded C² domain as a reciprocal eigenvalue of the monogenic extension operator composed with its adjoint.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The first slope is the Hardy quotient proposed by Arrizabalaga, Mas, Sanz-Perela and Vega. The massless remainder improves by one order. The theorem concerns fixed modes near the endpoint.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Threshold slopes for fixed positive modes of the three-dimensional generalized MIT bag operator.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "three-dimensional-mit-bag-slopes.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "three-dimensional-mit-bag-slopes-source.zip"
+        }
+      ],
+      "field": "Dirac operators",
+      "subject": "Analysis & spectral theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "stable-jack-two-equal-parts",
+      "title": "Stable Jack operator positivity for two parts of size two",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Proves a nonnegative normal expansion of Thibon’s stable Jack multiplier at α = 1 + b for the indices (2,2,1ʲ), for every padding j and normal weight.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The coefficientwise statement also holds after the stated rescaling of the Hall adjoint. The exact replay through weight 16 supports the two-by-two contraction and recurrence.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Stable Jack operator positivity for two parts of size two.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "stable-jack-two-equal-parts.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "stable-jack-two-equal-parts-source.zip"
+        }
+      ],
+      "field": "Symmetric functions",
+      "subject": "Algebra & combinatorics",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "critical-magnetic-flux-equality",
+      "title": "Connected equality examples at critical magnetic flux",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For each integer n ≥ 2, constructs smooth strictly convex nondisks with the same n-th magnetic Dirichlet eigenvalue as the equal-area disk at normalized flux n.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper credits Baur’s disk count and earlier quadrature domains. It establishes connected equality examples with the disk value. Global minimization remains open.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Connected equality examples at critical magnetic flux.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "critical-magnetic-flux-equality.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "critical-magnetic-flux-equality-source.zip"
+        }
+      ],
+      "field": "Magnetic spectral geometry",
+      "subject": "Analysis & spectral theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "finite-order-small-doubling",
+      "title": "Finite-order growth of integer sumsets below doubling three",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Determines the finite-order growth supremum of integer sumsets under strict doubling below three for the stated range 2 < K ≤ 19/7. In particular, two sharp tripling plateaus are attained at their stated open-left endpoints.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>For every fixed 2 &lt; K &lt; 3 the paper reduces the remaining comparison to finite addition tables and a sharp linear bound. Han and Zhong’s eventual polynomial and dimension mechanism receive credit.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Finite-order growth of integer sumsets below doubling three.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "finite-order-small-doubling.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "finite-order-small-doubling-source.zip"
+        }
+      ],
+      "field": "Additive combinatorics",
+      "subject": "Number theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "minimum-abelian-cayley-hosts",
+      "title": "Minimum abelian Cayley hosts for rectangular grids",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For r,s ≥ 4, the minimum abelian Cayley host order for an induced r-by-s grid is rs+r+s. The cyclic construction attains it, and the connection set and embedding have the stated uniqueness.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The result identifies the first asymptotic correction for higher-dimensional cubes of fixed dimension. The paper credits prior square constructions and small square cases.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Minimum abelian Cayley hosts for rectangular grids.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "minimum-abelian-cayley-hosts.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "minimum-abelian-cayley-hosts-source.zip"
+        }
+      ],
+      "field": "Algebraic graph theory",
+      "subject": "Graphs & Ramsey theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "supersaturation-first-contact",
+      "title": "First contact without strict crossing in graph supersaturation",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Constructs a pair-free graph whose rooted supersaturation curve first touches the linear benchmark at 1/6 and never falls below it. The exact Turán-addition threshold is nevertheless 1/6 in each host-order parity.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This addresses Pikhurko and Yilma’s crossing question. The strict improvement comes from the first lower-order copy-count coefficient.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “First contact without strict crossing in graph supersaturation.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "supersaturation-first-contact.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "supersaturation-first-contact-source.zip"
+        }
+      ],
+      "field": "Extremal graph theory",
+      "subject": "Graphs & Ramsey theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "first-conformal-rigidity-failure",
+      "title": "Prescribing the first failure of conformal rigidity",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For every C ≥ 1, constructs a connected simple graph that is k-conformally rigid through index C and fails lower rigidity at C+1 using strictly positive weights.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This addresses the prescribed-index question of Assumpção, Coutinho and Godsil. The C = 1 case uses an explicit reweighting of the known rigid Crossing Number Graph 6B.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Prescribing the first failure of conformal rigidity.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "first-conformal-rigidity-failure.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "first-conformal-rigidity-failure-source.zip"
+        }
+      ],
+      "field": "Spectral graph theory",
+      "subject": "Graphs & Ramsey theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "fractional-neumann-ball-eigenspace",
+      "title": "The first positive fractional Neumann eigenspace on a ball",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Identifies the full first positive eigenspace for the homogeneous exterior integral fractional Neumann realization on balls in dimensions 2 through 11 at all orders 0 < s < 1, and in the stated partial ranges in higher dimensions.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The quarter-order range holds uniformly from dimension 180. The separate small-order Neumann–Dirichlet reversal concerns the disk. Bobkov and Parini’s operator and near-one result receive credit.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The first positive fractional Neumann eigenspace on a ball.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "fractional-neumann-ball-eigenspace.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "fractional-neumann-ball-eigenspace-source.zip"
+        }
+      ],
+      "field": "Fractional spectral theory",
+      "subject": "Analysis & spectral theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "random-ordinary-zero-forcing",
+      "title": "Random initial sets for zero forcing on rectangles and hypercubes",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Determines the order of the median threshold for independently sampled initial sets under ordinary zero forcing on open rectangular grids. On the hypercube the complementary median density is asymptotic to (log d)/d.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper addresses the open-grid and cube problems posed by Curtis and coauthors and in Lawrence’s thesis. It distinguishes the boundary and forcing rule from earlier comparisons.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Random initial sets for zero forcing on rectangles and hypercubes.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "random-ordinary-zero-forcing.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "random-ordinary-zero-forcing-source.zip"
+        }
+      ],
+      "field": "Random graphs",
+      "subject": "Graphs & Ramsey theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "planar-lens-stability",
+      "title": "Sharp Hausdorff stability of the planar reverse isoperimetric inequality",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For intersections of unit disks at fixed perimeter, bounds Hausdorff distance to an equal-perimeter lens by an absolute constant times the square root of the area deficit. On compact interior perimeter ranges the bound is linear. Both exponents are sharp.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper credits Drach and Tatarko’s quarter-power estimate, proposed half-power bound and disk obstruction.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Sharp Hausdorff stability of the planar reverse isoperimetric inequality.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "planar-lens-stability.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "planar-lens-stability-source.zip"
+        }
+      ],
+      "field": "Convex geometry",
+      "subject": "Geometry & convexity",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "fixed-volume-ball-body-endpoints",
+      "title": "Endpoint intrinsic volumes of ball bodies at prescribed volume",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Determines the leading intrinsic-volume extrema for intersections of congruent balls near zero and full prescribed volume, with the first shape-dependent correction at the full-volume endpoint and corresponding dual minima.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The quantitative results concern the two endpoints. Drach and Tatarko’s surface-area result covers the full interval. Problem numbering follows the survey author version.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Endpoint intrinsic volumes of ball bodies at prescribed volume.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "fixed-volume-ball-body-endpoints.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "fixed-volume-ball-body-endpoints-source.zip"
+        }
+      ],
+      "field": "Convex geometry",
+      "subject": "Geometry & convexity",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "hyperbolic-four-polytope-volume-gap",
+      "title": "A gap in the volumes of ideal right-angled hyperbolic four-polytopes",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Excludes volume 3π² for convex, finite-sided, entirely ideal right-angled hyperbolic four-polytopes of finite volume.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Kolpakov’s minimum and second-volume results supply earlier inputs. The nearby cases 10π²/3 and 11π²/3 remain open in this edition.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A gap in the volumes of ideal right-angled hyperbolic four-polytopes.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "hyperbolic-four-polytope-volume-gap.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "hyperbolic-four-polytope-volume-gap-source.zip"
+        }
+      ],
+      "field": "Hyperbolic geometry",
+      "subject": "Geometry & convexity",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "wagner-rayleigh-negative-association",
+      "title": "Rayleigh parameters and negative association near one for finite matroids",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "An eight-element binary matroid satisfies all positive-field Rayleigh inequalities at q = 4/5 and fails one at q = 1/9, which answers Wagner’s downward-closure question. Separately, every finite matroid satisfies conditional negative association under arbitrary fields on the explicit near-one interval.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Zhao and Zhou’s theorem supplies minimality of the eight-element ground set. Wagner’s problem is identified by its author-version pagination.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Rayleigh parameters and negative association near one for finite matroids.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "wagner-rayleigh-negative-association.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "wagner-rayleigh-negative-association-source.zip"
+        }
+      ],
+      "field": "Matroid theory",
+      "subject": "Algebra & combinatorics",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "hernandez-hetzel-sumset-prefix-growth",
+      "title": "Prefix growth of the summands in an infinite sumset",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Determines which divergent nondecreasing prefix budgets allow the density-one hosts or two-colourings in Hernández and Hetzel’s questions, and how the thresholds change under the stated alternative quantifiers.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper credits Corsten, DeBiasio and McKenney for the sublinear obstruction and Dahia, Marciano and Souza for the random sumset estimate used in the eventual-minimum result.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Prefix growth of the summands in an infinite sumset.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "hernandez-hetzel-sumset-prefix-growth.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "hernandez-hetzel-sumset-prefix-growth-source.zip"
+        }
+      ],
+      "field": "Additive combinatorics",
+      "subject": "Number theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "point-transitive-steiner-81",
+      "title": "No point-transitive Steiner system S(2,6,81)",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Rules out point-transitivity for a Steiner system S(2,6,81). A forced block orbit reduces the problem to catalogue actions and an exact search in the remaining regular cases.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Buratti and Nakić already exclude abelian regular actions. The proof uses completeness of the transitive-group and Small Groups catalogues. Existence with an intransitive automorphism group remains open.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “No point-transitive Steiner system S(2,6,81).” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "point-transitive-steiner-81.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "point-transitive-steiner-81-source.zip"
+        }
+      ],
+      "field": "Design theory",
+      "subject": "Combinatorics & designs",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
+      "id": "rank-three-egz-at-seven",
+      "title": "The rank-three Erdős–Ginzburg–Ziv constant at seven",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Gives an independent computer-assisted proof that s(C₇³) = 55 and η(C₇³) = 49, using multiplicity promotion, affine normalization and exact extension checks.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Both values were stated earlier by Bhowmik and Schlage-Puchta. The lower witness is credited to Elsholtz. First-proof priority and the circulation date remain unresolved.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The rank-three Erdős–Ginzburg–Ziv constant at seven.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "rank-three-egz-at-seven.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "rank-three-egz-at-seven-source.zip"
+        }
+      ],
+      "field": "Zero-sum theory",
+      "subject": "Number theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": []
+    },
+    {
       "id": "noisy-high-deletion-limits",
       "title": "High-deletion limits for channels with fresh noise on each surviving copy",
       "date": "2026-12-01",
