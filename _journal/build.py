@@ -1,0 +1,206 @@
+"""Build the static journal with Python 3.10+. Run from any directory."""
+import argparse
+from datetime import date
+from html import escape, unescape
+import json
+from pathlib import Path
+import re
+
+SOURCE = Path(__file__).resolve().parent
+ROOT = SOURCE.parent
+model = json.loads((SOURCE / "catalogue.json").read_text(encoding="utf-8"))
+site, papers = model["site"], model["papers"]
+by_id = {p["id"]: p for p in papers}
+FEATURE = site["homepage"]["feature"]
+
+
+def e(value):
+    return escape(str(value), quote=True)
+
+
+def date_label(value):
+    d = date.fromisoformat(value)
+    return f'{d.day} {d:%b %Y}'
+
+
+def link(href, label, cls=""):
+    attribute = f' class="{e(cls)}"' if cls else ""
+    return f'<a href="{e(href)}"{attribute}>{e(label)}</a>'
+
+
+def resources(items):
+    entries = "".join("<li>" + link(item["href"], item["label"].replace(" ↗","")) + "</li>" for item in items)
+    return f'<ul class="resource-links">{entries}</ul>' if entries else ""
+
+
+def paper_url(p):
+    return p["id"] + ".html"
+
+
+def pdf_url(p):
+    return next((r["href"] for r in p["resources"] if r["href"].endswith(".pdf") or "/pdf/" in r["href"]), None)
+
+
+def layout(title, path, body, *, active, description="", extra_head=""):
+    nav = []
+    for name, target, tab in [("Home","./","home"),("Papers","results.html","papers"),("About & contact","about.html","about")]:
+        current = ' aria-current="page"' if active == tab else (' aria-current="location"' if active=="record" and tab=="papers" else "")
+        nav.append(f'<a href="{target}"{current}>{name}</a>')
+    canonical = site["publicBase"].rstrip("/") + "/" + path
+    description = description or "Mathematics research by Elias Badalov, with papers, proofs and reproducibility materials."
+    return f'''<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title><meta name="description" content="{e(description)}">
+<link rel="canonical" href="{e(canonical)}"><meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f7f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#142331" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="{'article' if active=='record' else 'website'}"><meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(description)}"><meta property="og:url" content="{e(canonical)}">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg"><link rel="stylesheet" href="assets/journal.css">
+<script src="assets/current.js" defer></script><script src="assets/reading.js" defer></script>{extra_head}
+</head><body class="journal {active}">
+<div class="ambient" aria-hidden="true"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tide-night.webp">
+<img src="assets/tide-day.webp" alt="" width="2304" height="1440" decoding="async"></picture><canvas></canvas></div>
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header"><nav aria-label="Main navigation">{''.join(nav)}</nav></header>
+{body}
+<footer class="site-footer"><nav aria-label="Footer">{link('results.html','Papers')}{link('mailto:'+site["email"],'Email')}{link(site["repository"],'GitHub')}</nav><a href="#main">Back to top</a></footer>
+</body></html>
+'''
+
+
+def entry(p):
+    # Preserve the original homepage entry structure for incoming publication batches.
+    return f'''<article class="entry">
+<p class="metadata"><time datetime="{e(p['date'])}">{date_label(p['date'])}</time> <span>{e(p['status'])}</span></p>
+<h3>{link(paper_url(p),p['title'])}</h3><p>{e(p['summary'])}</p>
+<ul class="links" aria-label="Paper resources">{''.join('<li>'+link(r['href'],r['label'])+'</li>' for r in p['resources'])}</ul>
+<span class="entry-field">{e(p['field'])}</span></article>'''
+
+
+def homepage():
+    p = by_id[FEATURE]
+    selected = [by_id[k] for k in site["homepage"]["selected"] if k!=FEATURE]
+    figure = (SOURCE/"fano.html").read_text(encoding="utf-8") if FEATURE=="gyarfas-steiner-triple-systems" else ""
+    paper_actions = link(paper_url(p),"Paper and files","button")
+    if pdf_url(p): paper_actions += link(pdf_url(p),"Read PDF")
+    month = date.fromisoformat(p["date"]).strftime("%B %Y")
+    selected_rows = "".join(f'<li><span class="entry-field">{e(item["field"])}</span><div><h3>{link(paper_url(item), item["title"])}</h3><p>{e(item["summary"])}</p></div></li>' for item in selected)
+    body = f'''<main id="main" tabindex="-1">
+<section class="journal-intro"><div class="author-heading"><h1 id="page-title">{e(site["name"])}</h1><p>{e(site["bio"])}</p></div><p class="intro-line">{e(site["intro"])}</p>{link("results.html","All papers","button")}</section>
+<section class="journal-feature" aria-labelledby="featured"><div class="feature-heading"><p class="eyebrow">Featured paper <span>{e(month)}</span></p><h2 id="featured">{link(paper_url(p),p.get("homepageTitle",p["title"]))}</h2><p class="subtitle">{e(p.get("homepageSubtitle",p["field"]))}</p></div>
+{figure}<div class="feature-body"><p>{e(p.get("homepageDescription",p["summary"]))}</p><div class="feature-actions">{paper_actions}</div><p class="fine">{e(p.get("homepageEvidence",p["status"]))}</p></div></section>
+<section class="recent-section" id="papers" aria-labelledby="papers-title"><div class="section-heading"><h2 id="papers-title"><span class="recent-label">Recent papers</span><span class="all-label">Papers</span></h2>{link('results.html','Search all papers')}</div>
+<div class="entries">
+{chr(10).join(entry(paper) for paper in papers)}
+</div></section>
+<section class="selected-section"><div class="section-heading"><h2>Selected papers</h2></div><ul class="selected-list">{selected_rows}</ul></section>
+</main>'''
+    return layout(site["name"]+" | Mathematics","",body,active="home")
+
+
+def result_entry(p):
+    searchable = " ".join([p["title"],p["summary"],p["field"],p["subject"],p["kind"]]+[l["label"] for l in p["posingSources"]]+[s["title"] for s in p["settlements"]])
+    return f'''<li class="result" data-paper="{e(p['id'])}" data-subject="{e(p['subject'])}" data-kind="{e(p['kind'])}" data-search="{e(searchable)}">
+<p class="result-field">{e(p['field'])}<span>{date_label(p['date'])}</span></p>
+<article><div class="row-kind">{e(p['kind'])}</div><h2>{link(paper_url(p),p['title'])}</h2><p>{e(p['summary'])}</p>
+{resources(p['resources'])}</article></li>'''
+
+
+def catalogue():
+    options = lambda values: "".join(f'<option>{e(v)}</option>' for v in values)
+    subjects = sorted({p["subject"] for p in papers})
+    types = ["Conjecture settlement","Scoped result","Other contribution"]
+    statements = []
+    for p in papers:
+        for s in p["settlements"]:
+            cited = [l for l in s["links"] if l["href"].startswith(("https://","http://"))]
+            statements.append(f'<li class="result"><span class="result-field">{e(s["outcome"])}</span><article><h3>{link(paper_url(p),s["title"])}</h3><p>{e(s["summary"])}</p>{resources(cited)}</article></li>')
+    body = f'''<main id="main" tabindex="-1" class="catalogue-page"><header class="page-intro"><h1 id="results-title">Papers</h1></header>
+<form id="result-search" class="filters" role="search" hidden><div><label for="result-query">Search papers or posed problems</label><input type="search" id="result-query" name="q" placeholder="Title, subject, or author" aria-controls="results-list"></div><div><label for="subject">Subject</label><select name="subject" id="subject"><option value="">All subjects</option>{options(subjects)}</select></div><div><label for="kind">Contribution</label><select name="kind" id="kind"><option value="">All contributions</option>{options(types)}</select></div><button type="reset">Clear filters</button></form>
+<div class="results-status"><p id="result-count" role="status">{len(papers)} public papers</p><label class="abstract-toggle" hidden><input type="checkbox" id="show-summaries" checked> Show summaries</label><a href="#solved-conjectures">Conjecture statements</a></div>
+<p id="no-results" class="empty-state" hidden>No papers match these filters. Try fewer words or clear the filters.</p>
+<section aria-labelledby="all-results-title"><h2 class="sr-only" id="all-results-title">All public research</h2>
+<ol id="results-list" class="result-list" role="list">
+{chr(10).join(result_entry(p) for p in papers)}
+</ol></section>
+<section class="statement-index" aria-labelledby="solved-conjectures" id="conjecture-index"><details><summary id="solved-conjectures">Conjecture statements and posing sources</summary><ol class="result-list" role="list">{''.join(statements)}</ol></details></section></main>'''
+    return layout("Papers | "+site["name"],"results.html",body,active="papers")
+
+
+def detail(p):
+    url = paper_url(p)
+    extras=[]
+    exact=""
+    if p.get("preciseStatement"):
+        exact='<section class="exact-scope"><h2>Exact scope</h2>'+''.join('<p>'+e(t)+'</p>' for t in p["preciseStatement"])+'</section>'
+    if p["settlements"]:
+        extras.append('<section><h2>Conjectures addressed</h2>'+''.join('<h3>'+e(s["title"])+'</h3><p>'+e(s["outcome"])+'. '+e(s["summary"])+'</p>'+resources([l for l in s['links'] if l['href'].startswith(('https://','http://'))]) for s in p["settlements"])+'</section>')
+    existing_sources={l["href"] for s in p["settlements"] for l in s["links"]}
+    posed=[l for l in p["posingSources"] if l["href"] not in existing_sources]
+    if posed: extras.append('<section><h2>Posed source</h2>'+resources(posed)+'</section>')
+    if p.get("additionalLinks"):extras.append('<section><h2>Further references</h2>'+resources(p['additionalLinks'])+'</section>')
+    source_text = unescape(re.sub('<[^>]*>',' ',p['body']))
+    evidence = []
+    if p.get("computation") and p["computation"] not in source_text:
+        evidence.append('<p>'+e(p['computation'])+'</p>')
+    if p.get("formal"):
+        evidence.append('<p>'+e(p['formal'])+'</p>')
+    evidence.append('<p>'+e(p["status"])+'. External peer review is not documented in the cited record.</p>')
+    contents = p["body"].replace(' ↗','')
+    # Put additional context before the reproducibility material. Keep the original end matter last.
+    cutoff = re.search(r'<section aria-labelledby="(?:source|reproduce|disclosure|citation)">',contents)
+    split = cutoff.start() if cutoff else len(contents)
+    research, end = contents[:split], contents[split:]
+    end_matter = re.search(r'<section aria-labelledby="(?:disclosure|citation)">',end)
+    split = end_matter.start() if end_matter else len(end)
+    methods, credits = end[:split], end[split:]
+    review_block='<section id="evidence"><h2>Verification and review</h2>'+''.join(evidence)+'</section>'
+    # The published abstract is already in the header.
+    paragraphs=list(re.finditer(r'<p>([^<>]+)</p>',research))
+    for match in paragraphs:
+        if unescape(match[1]).strip()==p["summary"].strip():
+            candidate=research[:match.start()].rstrip()+'\n'+research[match.end():].lstrip('\r\n')
+            if not re.search(r'<h2[^>]*>[^<]*</h2>\s*</section>',candidate):
+                research=candidate
+            break
+    reading=exact+research+''.join(extras)+methods+review_block+credits
+    # Keep the authored sections verbatim, including old fragment IDs, replay commands and citations.
+    body = f'''<main id="main" tabindex="-1" class="detail-page">{link("results.html","All papers","back-link")}
+<header class="detail-intro"><p class="eyebrow">{e(p['field'])} <span>{e(p['kind'])}</span></p><h1>{e(p['title'])}</h1><p class="byline">{e(site['name'])} · <time datetime="{e(p['date'])}">{date_label(p['date'])}</time> · {e(p['status'])}</p>
+<p class="lead">{e(p['summary'])}</p>{resources(p['resources'])}{p.get('editionNote','')}</header>
+<div class="detail-grid"><aside class="detail-aside"><nav aria-label="In this paper"><a href="#statement">Statement and context</a><a href="#evidence">Verification and review</a>{link('results.html','All papers')}</nav></aside>
+<article class="detail-body" id="statement"><div class="details">{reading}</div></article></div></main>'''
+    author=site['name'].split()
+    meta={'citation_title':p['title'],'citation_author':author[-1]+', '+' '.join(author[:-1]),'citation_publication_date':p['date'].replace('-','/')}
+    pdf = pdf_url(p)
+    if pdf: meta['citation_pdf_url']=pdf if pdf.startswith('http') else site['publicBase']+'/'+pdf
+    tags="".join(f'<meta name="{k}" content="{e(v)}">' for k,v in meta.items())
+    article={'@context':'https://schema.org','@type':'ScholarlyArticle','headline':p['title'],'author':{'@type':'Person','name':site['name']},'datePublished':p['date'],'url':site['publicBase']+'/'+url,'description':p['summary'],'creativeWorkStatus':p['status']}
+    tags+='<script type="application/ld+json">'+json.dumps(article,ensure_ascii=False).replace('<',r'\u003c')+'</script>'
+    return layout(p['title']+" | "+site['name'],url,body,active="record",description=p['summary'],extra_head=tags)
+
+
+def about():
+    body=f'''<main id="main" tabindex="-1" class="about-page"><header class="page-intro"><h1>About</h1><p class="lead">I’m {e(site['name'])}, an independent researcher working in mathematics.</p></header><div class="about-sections"><section><h2>Research</h2><p>I work on problems in combinatorics, geometry, algebra and probability. My papers are collected here with their sources and verification materials.</p>{link('results.html','Browse the papers')}</section><section><h2>Contact</h2><p>{link('mailto:'+site['email'],site['email'])}</p>{link(site['repository'],'GitHub repository')}</section></div></main>'''
+    return layout("About & contact | "+site['name'],"about.html",body,active="about")
+
+
+def build(destination):
+    destination.mkdir(parents=True,exist_ok=True)
+    pages={"index.html":homepage(),"results.html":catalogue(),"about.html":about()}
+    for paper in papers:
+        if not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*',paper["id"]):
+            raise ValueError("Invalid paper ID")
+        pages[paper_url(paper)] = detail(paper)
+    if len(pages)!=len(papers)+3:raise ValueError("Duplicate paper ID")
+    for name, text in pages.items():
+        (destination/name).write_bytes(text.encode('utf-8'))
+    print(f'{len(papers)} papers, {len(pages)} static pages.')
+
+
+if __name__ == "__main__":
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output',type=Path,default=ROOT)
+    build(parser.parse_args().output)

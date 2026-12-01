@@ -1,0 +1,37 @@
+<figure class="fano-plate theorem">
+  <div class="fano-illustration">
+    <div class="fano-drawing">
+      <svg viewBox="0 0 240 214" role="img" aria-labelledby="fano-title fano-desc">
+        <title id="fano-title">The Fano plane</title>
+        <desc id="fano-desc">A Steiner triple system on seven points. The six straight lines and the circle each contain three points. Every pair lies in exactly one triple.</desc>
+        <g class="fano-lines">
+          <circle data-triple="4 5 6" class="is-lit" cx="120" cy="129.14" r="55.43"/>
+          <path data-triple="1 4 2" d="M120 18.29 24 184.57"/>
+          <path data-triple="1 5 3" d="M120 18.29 216 184.57"/>
+          <path data-triple="2 6 3" d="M24 184.57H216"/>
+          <path data-triple="1 7 6" d="M120 18.29V184.57"/>
+          <path data-triple="2 7 5" d="M24 184.57 168 101.43"/>
+          <path data-triple="3 7 4" d="M216 184.57 72 101.43"/>
+        </g>
+        <g class="fano-points">
+          <circle data-point="1" cx="120" cy="18.29" r="4"/><circle data-point="2" cx="24" cy="184.57" r="4"/>
+          <circle data-point="3" cx="216" cy="184.57" r="4"/><circle data-point="4" class="is-lit" cx="72" cy="101.43" r="4"/>
+          <circle data-point="5" class="is-lit" cx="168" cy="101.43" r="4"/><circle data-point="6" class="is-lit" cx="120" cy="184.57" r="4"/>
+          <circle data-point="7" cx="120" cy="129.14" r="4"/>
+        </g>
+        <g class="fano-numbers" text-anchor="middle" aria-hidden="true">
+          <text x="120" y="8">1</text><text x="12" y="198">2</text><text x="228" y="198">3</text><text x="58" y="102">4</text><text x="182" y="102">5</text><text x="120" y="202">6</text><text x="133" y="128">7</text>
+        </g>
+      </svg>
+    </div>
+    <div class="fano-legend"><span class="plate-label">Order 7</span><h3>The Fano plane</h3><p>Each line contains three points. The circle counts as a line.</p>
+      <p class="fano-hint" hidden>Choose two points to find their triple.</p>
+      <div class="fano-control" hidden><button type="button" id="next-triple">Next triple</button><output id="triple-readout" aria-live="polite">4 · 5 · 6</output></div>
+    </div>
+  </div>
+  <figcaption>Extremal values <span>n ≥ 3, n ≡ 1 or 3 (mod 6)</span></figcaption>
+  <dl class="plate-values">
+    <div><dt>Largest equal three-part hole</dt><dd>⌊n/3⌋ − 1</dd></div>
+    <div><dt>Smallest possible largest monochromatic component in a three-colouring</dt><dd>⌈2n/3⌉ + 1</dd></div>
+  </dl>
+</figure>
