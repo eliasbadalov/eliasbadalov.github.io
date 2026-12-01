@@ -18,6 +18,109 @@
   },
   "papers": [
     {
+      "id": "abstract-steiner-distance-coverage",
+      "title": "Sharp distance coverage by abstract Steiner trees",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Every metric on n ≥ 2 terminals admits a dominating abstract Steiner tree preserving at least 2n−3 terminal distances, and a strict integer metric makes that bound sharp. The construction preserves any prescribed root star and a spanning tree of contacts among the other terminals.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Eremin’s minimal-filling work already implies the one-tree existence bound. For ℓ = o(n), the sharp leading guarantee for ℓ trees is 2ℓn. The specific seven-terminal metric has a two-tree optimum of 20 of 21 pairs, giving C₂(7) ≤ 20.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Sharp distance coverage by abstract Steiner trees.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "abstract-steiner-distance-coverage.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "abstract-steiner-distance-coverage-source.zip"
+        }
+      ],
+      "field": "Metric geometry",
+      "subject": "Graphs & Ramsey theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Eremin, minimal fillings",
+          "href": "https://doi.org/10.1070/SM2013v204n09ABEH004340"
+        },
+        {
+          "label": "Agrawal and coauthors, distance coverage",
+          "href": "https://arxiv.org/abs/2611.37570v1"
+        }
+      ]
+    },
+    {
+      "id": "golden-double-t5-nontiling",
+      "title": "An unrestricted tiling obstruction for the golden double",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "The golden double T₅ does not tile Euclidean three-space by congruent copies, even with reflections and partial edge or face contacts. Excluding this one sporadic class lowers the Chentouf–Sun rational-dihedral upper bound from 40 to 39.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Bongiovanni and coauthors already exclude face-to-face tilings. The paper cites the historical Sydler and Goldberg dissection comparisons. Historical priority remains provisional, and specialist geometry review is open.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “An unrestricted tiling obstruction for the golden double.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "golden-double-t5-nontiling.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "golden-double-t5-nontiling-source.zip"
+        }
+      ],
+      "field": "Tetrahedral tilings",
+      "subject": "Geometry & convexity",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Bongiovanni and coauthors, Theorem 5.6",
+          "href": "https://arxiv.org/abs/1709.04139"
+        },
+        {
+          "label": "Chentouf and Sun, Theorem 1.2",
+          "href": "https://arxiv.org/abs/2312.01654"
+        },
+        {
+          "label": "Goldberg",
+          "href": "https://doi.org/10.5169/seals-29899"
+        }
+      ]
+    },
+    {
+      "id": "blackwell-common-likelihood-grid",
+      "title": "Blackwell dominance on a common likelihood-ratio grid",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For finite binary experiments with positive likelihood ratios on one geometric grid, gives an exact coefficient test for Blackwell dominance at any equal sample size and characterizes when it holds at some size, equivalently at all sufficiently large sizes.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The eventual criterion combines strict finite-order Rényi comparisons with two support-reachability tests. It allows unequal, gapped supports and tied extreme ratios. The paper credits Mu, Pomatto, Strack and Tamuz for the generic comparison and Feng, Duan and Ying for the prior adverse example.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Blackwell dominance on a common likelihood-ratio grid.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "blackwell-common-likelihood-grid.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "blackwell-common-likelihood-grid-source.zip"
+        }
+      ],
+      "field": "Comparison of experiments",
+      "subject": "Probability & information",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Mu, Pomatto, Strack and Tamuz",
+          "href": "https://arxiv.org/abs/1906.02838v5"
+        },
+        {
+          "label": "Feng, Duan and Ying, equation (14)",
+          "href": "https://arxiv.org/abs/quant-ph/0312110v2"
+        }
+      ]
+    },
+    {
       "id": "spherical-two-distance-eventual-sizes",
       "title": "Exact eventual sizes of spherical codes with two prescribed inner products",
       "date": "2026-12-01",
