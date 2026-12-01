@@ -18,6 +18,51 @@
   },
   "papers": [
     {
+      "id": "negative-order-renyi-common-information",
+      "title": "The exact threshold for negative-order Rényi common information",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For every finite joint source and every negative Rényi order, including minus infinity, proves that Yu’s variational bound gives the exact distributed-synthesis threshold with a uniform common seed. The normalized and unnormalized thresholds agree. Below the threshold the reverse divergence grows at least linearly with blocklength.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>For the doubly symmetric binary source the threshold strictly exceeds Wyner’s common information at sufficiently small positive crossover, uniformly for orders bounded away from zero. For orders at most −1 it proves the explicit range (0, 1/1024]. The transition location remains open. The paper distinguishes Wang, Lim and Gastpar’s auxiliary, Wang’s dissertation, the 2019 workshop definition and longer preprint, and Yu’s bound and optimality result.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The exact threshold for negative-order Rényi common information.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "negative-order-renyi-common-information.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "negative-order-renyi-common-information-source.zip"
+        }
+      ],
+      "field": "Information theory",
+      "subject": "Probability & information",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Yu, variational bound and binary conjecture",
+          "href": "https://arxiv.org/abs/2407.06132v1"
+        },
+        {
+          "label": "Wang, Lim and Gastpar",
+          "href": "https://arxiv.org/abs/1504.00553v1"
+        },
+        {
+          "label": "Wang’s dissertation",
+          "href": "https://doi.org/10.5075/epfl-thesis-6787"
+        },
+        {
+          "label": "Gastpar and Sula, workshop definition",
+          "href": "https://doi.org/10.1109/ITW44776.2019.8989086"
+        },
+        {
+          "label": "Sula and Gastpar, longer treatment",
+          "href": "https://arxiv.org/abs/1912.07083v1"
+        }
+      ]
+    },
+    {
       "id": "peak-constrained-gaussian-origin-test",
       "title": "An origin test for stationary inputs on peak-constrained Gaussian channels",
       "date": "2026-12-01",
