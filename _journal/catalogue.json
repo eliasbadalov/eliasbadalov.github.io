@@ -18,6 +18,134 @@
   },
   "papers": [
     {
+      "id": "six-interval-spectral-tilings",
+      "title": "Spectral unions of six intervals tile the real line",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Every spectral union of at most six bounded intervals tiles the real line by translations. For n components, a spectrum has at most n cosets modulo its least positive period, and the bound is sharp.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The proof closes Bell’s remaining six-run Fourier obstruction using periodic fibres and an exact finite calculation. A separate result gives a sharp effective-denominator bound of 21 for positive length vectors with at most five rational relations.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Spectral unions of six intervals tile the real line.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "six-interval-spectral-tilings.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "six-interval-spectral-tilings-source.zip"
+        }
+      ],
+      "field": "Spectral tilings",
+      "subject": "Analysis & spectral theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Bell, Proposition 11.8",
+          "href": "https://arxiv.org/html/2611.00307v1#S11.SS4"
+        },
+        {
+          "label": "Fu and Song, Theorem 1.2",
+          "href": "https://arxiv.org/html/2607.19858v1#S1"
+        }
+      ]
+    },
+    {
+      "id": "twenty-one-root-equator",
+      "title": "Forced completion of a 21-root equator in five-dimensional kissing configurations",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "A five-dimensional kissing configuration with at least 40 points that contains 21 prescribed roots of an equatorial 24-cell must contain the entire equator if the three omitted roots have a triangle-free inner-product-one graph. The configuration then has exactly 40 points and is of type D₅ or L₅.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The result covers the specified deletions from the prescribed equator. The omitted triangles and the global five-dimensional kissing-number problem remain open here.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Forced completion of a 21-root equator in five-dimensional kissing configurations.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "twenty-one-root-equator.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "twenty-one-root-equator-source.zip"
+        }
+      ],
+      "field": "Sphere packing",
+      "subject": "Geometry & convexity",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Cohn and Rajagopal, §2",
+          "href": "https://arxiv.org/html/2412.00937v3#S2"
+        }
+      ]
+    },
+    {
+      "id": "makai-volume-flag-equality",
+      "title": "Equality in the flag bound for Makai volume",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Characterizes equality in Winter’s flag bound for Makai volume using sections of the difference body in every dimension. For centrally symmetric polytopes, equality forces a two-level structure and yields the Hanner classification through dimension eight.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Winter’s earlier presentation already records the Hanner-only conclusion within the symmetric two-level census. This paper supplies the reduction from arbitrary centrally symmetric realizations.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Equality in the flag bound for Makai volume.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "makai-volume-flag-equality.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "makai-volume-flag-equality-source.zip"
+        }
+      ],
+      "field": "Convex geometry",
+      "subject": "Geometry & convexity",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Winter, §3",
+          "href": "https://arxiv.org/html/2610.09990v1#S3"
+        },
+        {
+          "label": "Two-level census, slide 17",
+          "href": "https://martinwintermath.github.io/pdf/slides/2025_kolkom.pdf#page=35"
+        }
+      ]
+    },
+    {
+      "id": "symmetric-subspace-depth-obstructions",
+      "title": "Depth obstructions for symmetric subspace arrangements",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Proves the resonant case of the Cohen–Macaulay obstruction for symmetric subspace arrangements with at least three distinct part sizes. For two sizes it classifies the family (6,3ʳ) and gives a direct supported-determinant proof for (4,2ʳ).",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The discussion of Etingof and Rains refers specifically to §5 of the Glasgow accepted manuscript. The Springer version of record remains unverified.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Depth obstructions for symmetric subspace arrangements.” December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "symmetric-subspace-depth-obstructions.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "symmetric-subspace-depth-obstructions-source.zip"
+        }
+      ],
+      "field": "Commutative algebra",
+      "subject": "Algebra & combinatorics",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Brookner, Corwin, Etingof and Sam, Conjecture 7.3",
+          "href": "https://arxiv.org/abs/1410.5096v2"
+        },
+        {
+          "label": "Etingof and Rains, accepted manuscript, §5",
+          "href": "https://eprints.gla.ac.uk/119669/7/119669.pdf#page=14"
+        }
+      ]
+    },
+    {
       "id": "discrete-perfect-multiway-partitions",
       "title": "A conditional Poisson law for perfect multiway integer partitions",
       "date": "2026-12-01",
