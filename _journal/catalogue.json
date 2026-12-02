@@ -18,6 +18,220 @@
   },
   "papers": [
     {
+      "id": "fixed-group-sumset-intersection-spectra",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Sumset intersection spectra with a common core in every infinite abelian group",
+      "field": "Additive combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "In every fixed infinite abelian group, constructs one common core that realizes every admissible sumset-intersection spectrum through suitable decreasing tails.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The core is chosen before the spectrum. The construction also applies to products in groups containing an infinite abelian subgroup. The paper credits the earlier integer and global constructions and the prior existence theorem. The arbitrary torsion-group classification remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The archive replays finite group controls and 1,389 auxiliary-coordinate tests.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Sumset intersection spectra with a common core in every infinite abelian group.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Nathanson, fixed-ambient Problem 9",
+          "href": "https://arxiv.org/html/2604.04781v2"
+        },
+        {
+          "label": "Van Doorn, Monticone and Tang",
+          "href": "https://arxiv.org/abs/2604.18869v2"
+        },
+        {
+          "label": "Prior existence theorem",
+          "href": "https://the-omega-institute.github.io/trureturing-mdbook/Library/ArithUnits/nathanson2026sumintersections.html"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "fixed-group-sumset-intersection-spectra.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "fixed-group-sumset-intersection-spectra-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "uniform-greedy-tree-sampling",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Uniform greedy maximal independent sets on trees with positive vertex rates",
+      "field": "Probabilistic combinatorics",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Classifies the finite trees on which independent exponential clocks at positive vertex rates yield a uniform greedy maximal independent set. These are exactly the trees of diameter at most three.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The scope is finite trees and freely chosen positive finite rates. The paper credits Fairfax-Ball for the small paths and earlier families, and Penrose–Sudbury for the bipartite association precedent.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>Bundled controls cover 201 trees, paths through order sixteen and 243 exact rate choices on the five-vertex path.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Uniform greedy maximal independent sets on trees with positive vertex rates.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Fairfax-Ball",
+          "href": "https://arxiv.org/html/2611.26675v1"
+        },
+        {
+          "label": "Penrose and Sudbury",
+          "href": "https://doi.org/10.1214/105051604000000765"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "uniform-greedy-tree-sampling.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "uniform-greedy-tree-sampling-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "width-two-parallelepiped-triangulations",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Regular unimodular triangulations of lattice parallelepipeds of width at most two",
+      "field": "Lattice geometry",
+      "subject": "Geometry & convexity",
+      "summary": "Proves that every three-dimensional lattice parallelepiped of lattice width at most two has a regular unimodular triangulation in the ambient lattice.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The proof uses one coherent lifting on all lattice points. The paper credits the Codenotti–Santos cover theorem and Blanco’s previously known families. The determinant-seven census is a separate problem.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source package checks nine exact lower-cell fixtures, including determinants and volume counts.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Regular unimodular triangulations of lattice parallelepipeds of width at most two.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Codenotti and Santos",
+          "href": "https://escholarship.org/uc/item/82n2n71d"
+        },
+        {
+          "label": "Blanco",
+          "href": "https://doi.org/10.1142/9789811200489_0005"
+        },
+        {
+          "label": "Mou, v3 §3",
+          "href": "https://arxiv.org/html/2611.32429v3#S3"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "width-two-parallelepiped-triangulations.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "width-two-parallelepiped-triangulations-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "gap-hamming-rank-density",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "A density bound for the approximate nonnegative rank of Gap-Hamming completions",
+      "field": "Communication complexity",
+      "subject": "Computation & coding",
+      "summary": "Gives a density-conditioned approximate nonnegative-rank bound for total Boolean completions of the wide-gap problem, with a stretched-exponential lower bound at acceptance density at least one half.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The result uses fixed symmetric thresholds, entrywise error one third, and uniform acceptance density. The paper credits Hosseini’s analytic estimate and the Dahiya et al. planting method. The unconditional exponential lower bound remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source contains finite checks accompanying the analytic proof.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A density bound for the approximate nonnegative rank of Gap-Hamming completions.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Hosseini, revision 1",
+          "href": "https://eccc.weizmann.ac.il/report/2026/344/revision/1/download"
+        },
+        {
+          "label": "Dahiya et al.",
+          "href": "https://arxiv.org/html/2611.32837v1"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "gap-hamming-rank-density.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "gap-hamming-rank-density-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "odd-quartic-circulants",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "The even-cycle-decomposition index of odd quartic circulants",
+      "field": "Graph theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Proves that the even-cycle-decomposition index is three for every connected simple four-regular circulant of odd order at least seven. K₅ has no even-cycle decomposition.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This settles the degree-four case of Diko–Mazák Conjecture 5. Diko’s strips and the known generator and Cartesian families are credited. The broader even-degree question remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source package verifies finite odd-order cases and the residue certificates underlying the construction.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The even-cycle-decomposition index of odd quartic circulants.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Diko and Mazák",
+          "href": "https://arxiv.org/html/2611.41240v1#S8"
+        },
+        {
+          "label": "Diko’s thesis record",
+          "href": "https://www.dcs.fmph.uniba.sk/bakalarky/registracia/Detail.php?id=552"
+        },
+        {
+          "label": "Aberle et al.",
+          "href": "https://arxiv.org/abs/2310.13493"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "odd-quartic-circulants.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "odd-quartic-circulants-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "cubic-bipartite-domination",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Domination in cubic bipartite graphs with few squares or a square factor",
+      "field": "Graph theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Proves the floor-of-n/3 domination bound for finite simple cubic bipartite graphs with one or two four-cycles or with a spanning square factor.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Cheng–Shen–Zhang already cover zero squares and provide the weighted bound. Given a square factor, efficient domination is equivalent to bipartiteness of its quotient, using the earlier Knor–Potočnik lifting direction. The historical formulations are attributed as in the paper.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The package replays sparse-graph and leaf controls, quotient cuts and efficient-domination checks.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Domination in cubic bipartite graphs with few squares or a square factor.” Version 1.0, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Cheng, Shen and Zhang",
+          "href": "https://arxiv.org/html/2611.30512v1#S2"
+        },
+        {
+          "label": "Dorbec and Henning",
+          "href": "https://arxiv.org/html/2401.17820v2#S2"
+        },
+        {
+          "label": "Knor and Potočnik",
+          "href": "https://www.math.sk/knor/PREP/p076.pdf#page=3"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "cubic-bipartite-domination.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "cubic-bipartite-domination-source.zip"
+        }
+      ]
+    },
+    {
       "id": "ferrers-cutoff-parity",
       "date": "2026-12-02",
       "status": "Preprint",
