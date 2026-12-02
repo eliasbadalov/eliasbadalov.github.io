@@ -18,6 +18,229 @@
   },
   "papers": [
     {
+      "id": "four-part-independent-transversals",
+      "title": "Sharp counts of independent transversals on four parts",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "summary": "For four parts of size 2d in maximum degree d, one missing interpart pair yields at least 2d⁴+m² independent transversals, where m counts edges between the other two parts. Equality at 2d⁴ characterizes the earlier cyclic construction in this setting.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The unrestricted minima at degrees one and two are 2 and 32. With all six interpart pairs present, the degree-two minimum is 40. The paper credits Cames van Batenburg, Haxell, Kang and Wdowinski for the conjecture and cyclic example and credits both prior Omega cubic scans. General complete support at degree at least three remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The finite searches certify the degree-two minima and equality masks. The missing-pair inequality and equality classification are proved in the manuscript.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Sharp counts of independent transversals on four parts.” Version 1.0, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "four-part-independent-transversals.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "four-part-independent-transversals-source.zip"
+        }
+      ],
+      "field": "Graph theory",
+      "subject": "Graphs & Ramsey theory",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Cames van Batenburg and coauthors",
+          "href": "https://arxiv.org/html/2611.21966v1"
+        },
+        {
+          "label": "Omega’s cubic investigations",
+          "href": "https://github.com/the-omega-institute/trureturing/issues/34237"
+        }
+      ]
+    },
+    {
+      "id": "depth-four-cnot-workspace",
+      "title": "Clean workspace for depth-four CNOT circuits",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "summary": "Gives linear lower and upper bounds on the clean workspace sufficient for all attainable invertible maps in the fixed-label, all-to-all four-layer CNOT model.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The workspace-free permutation targets are exactly the involutions in this model. The three-wire saturation budget is exactly three. The paper credits Qin–Tang–Shan–Sun for the depth-three theorem and the previously stated depth-four 15n bound. The optimal leading constant remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The two archived midpoint searches check the stated small exact budgets with fixed data labels.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Clean workspace for depth-four CNOT circuits.” Version 1.0, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "depth-four-cnot-workspace.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "depth-four-cnot-workspace-source.zip"
+        }
+      ],
+      "field": "Circuit complexity",
+      "subject": "Computation & coding",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Qin–Tang–Shan–Sun, §7",
+          "href": "https://arxiv.org/html/2611.40889v1#S7"
+        }
+      ]
+    },
+    {
+      "id": "two-facet-hamilton-cycles",
+      "title": "Hamilton cycles in face lattices with two exceptional facets",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "summary": "Constructs a Hamilton cycle in the full face lattice of a convex four-polytope with exactly two nontetrahedral facets when one is a square pyramid, triangular prism or triangular bipyramid. The two exceptional facets are the neighbours of the maximal face.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The proof combines a reversible shelling with matching certificates for the three stated facet types. Iterated pyramids over the certified facets supply corresponding higher-dimensional cases. The paper credits Lauff and the earlier shelling, matching and prism-completion results.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP contains the finite matching certificates, a concrete face-lattice replay and the build instructions.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Hamilton cycles in face lattices with two exceptional facets.” Version 1.0, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "two-facet-hamilton-cycles.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "two-facet-hamilton-cycles-source.zip"
+        }
+      ],
+      "field": "Discrete geometry",
+      "subject": "Geometry & topology",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Lauff, earlier one-exception and simplicial results",
+          "href": "https://arxiv.org/html/2609.19938v2"
+        }
+      ]
+    },
+    {
+      "id": "hyperbolic-volume-ten-thirds",
+      "title": "A second gap above the doubled ideal right-angled 24-cell",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "summary": "Excludes volume 10π²/3 for full-dimensional convex, finite-sided, entirely ideal right-angled hyperbolic four-polytopes of finite volume.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The earlier 3π² exclusion and Kolpakov’s minimum, second-volume and octahedral chain results are inputs. The next grid point 11π²/3 is a lower bound for the third distinct volume. Its attainment and the third distinct volume remain open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The archived replays verify the local facet, census, corner and partition data used by the written geometric proof.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A second gap above the doubled ideal right-angled 24-cell.” Version 1.0, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "hyperbolic-volume-ten-thirds.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "hyperbolic-volume-ten-thirds-source.zip"
+        }
+      ],
+      "field": "Hyperbolic geometry",
+      "subject": "Geometry & topology",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Earlier 3π² exclusion",
+          "href": "hyperbolic-four-polytope-volume-gap.html"
+        },
+        {
+          "label": "Kolpakov’s 2026 results",
+          "href": "https://arxiv.org/abs/2611.00118"
+        }
+      ]
+    },
+    {
+      "id": "rational-dihedral-face-to-face-tilings",
+      "title": "Face-to-face tilings by rational-dihedral tetrahedra",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "Classifies tetrahedra with rational dihedral angles in units of π that tile Euclidean three-space face to face by congruent copies, with reflections allowed. The census consists of the first Hill family at rational angle parameters and sporadic rows 1 and 3.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The proof uses the ordered edge-closure test for the classified rational-dihedral types and verifies the surviving periodic constructions. It credits Chentouf–Sun for work on unrestricted tilings, Bongiovanni and coauthors for the ordered edge graph and earlier exclusions, and Hill and Sommerville for the positive types. Piza’s related complete-edge obstruction uses rational length ratios and irrational dihedral angles and concerns a distinct arithmetic domain.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The two exact programs cover all 59 sporadic rows and the positive constructions. The ordered closure test supplies a necessary condition.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Face-to-face tilings by rational-dihedral tetrahedra.” Version 1.0, December 1, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "rational-dihedral-face-to-face-tilings.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "rational-dihedral-face-to-face-tilings-source.zip"
+        }
+      ],
+      "field": "Discrete geometry",
+      "subject": "Geometry & topology",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Chentouf–Sun",
+          "href": "https://arxiv.org/abs/2312.01654"
+        },
+        {
+          "label": "Bongiovanni and coauthors",
+          "href": "https://arxiv.org/abs/1709.04139"
+        },
+        {
+          "label": "Piza v1",
+          "href": "https://doi.org/10.5281/zenodo.23289294"
+        }
+      ]
+    },
+    {
+      "id": "product-prior-information-overlapping-rectangles",
+      "title": "Product priors for the two-overlapping-rectangles function",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "summary": "Bounds the worst product-prior external information complexity between 2.0357234065893 and 2.10391754 bits. The exact worst product-prior cost of the specified six-leaf protocol gives the upper bound.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The comparison with Wunderlich’s independently replayed unrestricted lower certificate gives a gap above 0.01734862 bits. Wunderlich’s fixed-product repetition identity is credited. The paper derives repetition for independent player vectors and proves the stated mixed-factor identity. The exact one-copy optimum and unrestricted additivity remain open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes three local checks, the archived global replay transcripts and the endpoint record.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Product priors for the two-overlapping-rectangles function.” Version 1.1, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "product-prior-information-overlapping-rectangles.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "product-prior-information-overlapping-rectangles-source.zip"
+        }
+      ],
+      "field": "Information theory",
+      "subject": "Computation & coding",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Wunderlich, §8",
+          "href": "https://arxiv.org/html/2611.11488v1#S8"
+        }
+      ]
+    },
+    {
+      "id": "shifted-tseitin-giant-component",
+      "title": "A giant-component Fourier witness for shifted Tseitin tensors",
+      "date": "2026-12-01",
+      "status": "Preprint",
+      "summary": "For unlifted shifted Tseitin tensors on finite simple connected graphs satisfying the singleton giant-component condition, a Fourier witness yields a nonnegative product-rank lower bound. Optimizing over connected vertex partitions and odd sign patterns gives its exact one-sided extremum, which is 1/64 on the cube versus 1/32 for Lee’s cut-size witness.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The bound uses charged Fourier coefficients on cuts whose strict small side leaves a residual component larger than half the graph. It applies on the original edge variables, for odd total charge and shifts 0 &lt; ε ≤ 1, when every singleton cut retains a giant component. The cube values compare the exact extrema of the two witnesses under the same normalization.</p><p>A remapping of Chebyshev nodes improves the sufficient weak-parity bias threshold at the same s² product budget. An exact rank identity applies to each local summand in Part’s telescope, with the stated zero-width exception at unit shift. The sharp general shift exponent remains open.</p><p>The paper credits Part’s pruning criterion and telescope, and Lee’s cut-size Fourier witness, ordinary Chebyshev construction, weak-parity bounds and unlifted transfer.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes LaTeX and two dependency-free Node.js replays. The finite controls cover the witness extremum on the cube, eligible graphs on three through five vertices, small interpolation endpoints and the zero-rank endpoint of a local term.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "shifted-tseitin-giant-component.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "shifted-tseitin-giant-component-source.zip"
+        }
+      ],
+      "field": "Algebraic complexity",
+      "subject": "Computation & coding",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Part, Nonnegative rank bounds for the algebraic monotone calculus",
+          "href": "https://arxiv.org/html/2611.01055v1"
+        },
+        {
+          "label": "Lee, pinned shifted Tseitin and weak-parity manuscript",
+          "href": "https://github.com/kpcpark/amc-tseitin-threshold/blob/2adc10856eae7d191abed05feb7f3e716fe6fbc9/paper/Main.tex"
+        }
+      ]
+    },
+    {
       "id": "fixed-field-high-rate-unshardability",
       "title": "Unshardability at high rate over a fixed finite field",
       "date": "2026-12-01",
@@ -2925,14 +3148,26 @@
     {
       "id": "stanton-positivity",
       "title": "Counterexamples to Stanton’s generalized q-multinomial positivity conjecture",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "status": "Preprint",
       "summary": "Refutes Stanton’s positive-entry conjecture with an infinite family of polynomial quotients having negative coefficients. Four extra numerator factors are necessary and sufficient for a counterexample.",
-      "body": "<section aria-labelledby=\"result\"><h2 id=\"result\">Result</h2><p>Refutes Stanton’s positive-entry conjecture with an infinite family of polynomial quotients having negative coefficients. Four extra numerator factors are necessary and sufficient for a counterexample.</p></section>\n        <section aria-labelledby=\"prior-work\">\n          <h2 id=\"prior-work\">Prior work</h2>\n          <ul>\n            <li><a href=\"https://www-users.cse.umn.edu/~stant001/PAPERS/korea99.pdf#page=6\">Stanton, Conjecture 12</a></li>\n          </ul>\n        </section>",
+      "body": "<section aria-labelledby=\"result\"><h2 id=\"result\">Result</h2><p>Refutes Stanton’s positive-entry conjecture with an infinite family of polynomial quotients having negative coefficients. Four extra numerator factors are necessary and sufficient for a counterexample.</p></section>\n        <section aria-labelledby=\"prior-work\">\n          <h2 id=\"prior-work\">Prior work</h2>\n          <ul>\n            <li><a href=\"https://www-users.cse.umn.edu/~stant001/PAPERS/korea99.pdf#page=6\">Stanton, Conjecture 12</a></li>\n          </ul>\n        </section><section aria-labelledby=\"interval-weights\"><h2 id=\"interval-weights\">Interval weights</h2><p>Yang and Zhong prove positivity for the interval-weight setting. Their stronger complete-intersection realization has a normalized index range. The four denominator weights in the counterexample family are gapped.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes LaTeX and an integer replay for the thirteen tested parameters.</p></section>",
       "resources": [
         {
           "label": "PDF",
           "href": "stanton-positivity.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "stanton-positivity-source.zip"
+        },
+        {
+          "label": "Figshare DOI",
+          "href": "https://doi.org/10.6084/m9.figshare.35185762.v1"
+        },
+        {
+          "label": "Immutable Release",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-stanton-positivity-v1.1"
         }
       ],
       "field": "Algebraic combinatorics",
@@ -2966,7 +3201,13 @@
         "The separate consecutive-denominator question of Gatzweiler and Krattenthaler remains open in this paper."
       ],
       "computation": "No separate replay archive is linked.",
-      "additionalLinks": []
+      "additionalLinks": [
+        {
+          "label": "Yang and Zhong, v1",
+          "href": "https://arxiv.org/html/2611.38489v1"
+        }
+      ],
+      "editionNote": "<p id=\"priority-notice\" role=\"note\"><strong>Version 1.1, December 2, 2026.</strong> This edition credits Yang and Zhong for positivity with interval weights. The <a href=\"https://github.com/eliasbadalov/eliasbadalov.github.io/tree/88b98e697b2b558af415362e71f1bd0923760613\">original edition</a> is in the repository history.</p>"
     },
     {
       "id": "convex-partition-dimension",
