@@ -18,6 +18,217 @@
   },
   "papers": [
     {
+      "id": "codimension-two-cube-direction-compression",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Compressing parallel directions in codimension-two cube sections",
+      "field": "Polytope theory",
+      "subject": "Geometry & topology",
+      "summary": "Compresses parallel column directions in central codimension-two cube sections and proves the 3ⁿ⁻² nonempty-face bound for at most six distinct directions with arbitrary multiplicities.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The reduction transfers a counterexample to a section with at most one column per original projective direction, with column lengths allowed to change. The six-direction theorem uses Sanyal–Werner–Ziegler. The seven-direction corollary uses Kitamura’s public five-dimensional result. Arbitrarily many distinct directions remain open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The replay checks the interval and singleton types, finite sections and selected seven-direction instances. The seven-direction implication uses the attributed theorem.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Compressing parallel directions in codimension-two cube sections.” Version 1.0, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "codimension-two-cube-direction-compression.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "codimension-two-cube-direction-compression-source.zip"
+        }
+      ],
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Sanyal–Werner–Ziegler",
+          "href": "https://arxiv.org/abs/0708.3661"
+        },
+        {
+          "label": "Kitamura’s public statement",
+          "href": "https://github.com/KitaKen1/kalai-three-pow-five/blob/main/FClikelean/Kalai.lean#L499"
+        }
+      ]
+    },
+    {
+      "id": "dolnikov-trapezoid-piercing",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Three-colour piercing for translates of a trapezoid",
+      "field": "Discrete geometry",
+      "subject": "Geometry & topology",
+      "summary": "For three cross-intersecting families of translates of a trapezoid, one colour can be pierced by three points at short-to-long base ratio at least 1/4 and by two at ratio at least 1/2. The latter bound is sharp for 1/2 ≤ r < 1.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The proof determines the exact normalized square-cover thresholds and the placements at both transitions. It credits the earlier interval-omission and reflected-cover method. The one-colour optimum is open on [1/4,1/2), and the three-point guarantee is open for 0&lt;r&lt;1/4.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The replay checks the boundary placements and finite square-cover controls.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Three-colour piercing for translates of a trapezoid.” Version 1.0, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "dolnikov-trapezoid-piercing.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "dolnikov-trapezoid-piercing-source.zip"
+        }
+      ],
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Dol’nikov, Problem 8(1)",
+          "href": "https://publications.mfo.de/handle/mfo/3259"
+        },
+        {
+          "label": "Martínez-Sandoval–Roldán-Pensado, Theorem 3",
+          "href": "https://arxiv.org/html/2307.07714v2#S3"
+        }
+      ]
+    },
+    {
+      "id": "directed-influence-marginal-sampling",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Marginal sampling for directed influence on a hub and a binary tree",
+      "field": "Discrete probability",
+      "subject": "Computation & coding",
+      "summary": "A depth-two hub separates a relaxation for directed first-activation masses from independent sampling at its specified seed marginals. On the stated pruned binary-tree family the sharp fixed-policy ratio is 1+φ.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The hub example satisfies the necessary subset constraints and budget but its proposed masses violate the legal-policy identity. In the tree result the denominator is independent sampling at the true policy marginals, with arbitrary eligible levels and deterministic incoming twins. De Azevedo and Hennebelle supplied the lower-bound family. The universal directed adaptivity gap remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The replay checks the exact quadratic-field inequalities, finite hub and tree controls, and separately reports the numerical thinning checks.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Marginal sampling for directed influence on a hub and a binary tree.” Version 1, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "directed-influence-marginal-sampling.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "directed-influence-marginal-sampling-source.zip"
+        }
+      ],
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "De Azevedo–Hennebelle, §5",
+          "href": "https://arxiv.org/html/2611.39973v1#S5"
+        },
+        {
+          "label": "Chen–Peng",
+          "href": "https://doi.org/10.4230/LIPIcs.ISAAC.2019.24"
+        }
+      ]
+    },
+    {
+      "id": "binary-exact-repair-five-helpers",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "A binary rank bound for exact repair from five helpers",
+      "field": "Coding theory",
+      "subject": "Computation & coding",
+      "summary": "For six nodes with at most six stored bits per node and at most two fixed binary linear measurements from each of five helpers, exact repair and any-four reconstruction force dimension at most 20. A layered code achieves 19.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The proof uses fixed binary linear storage and fixed helper measurements for single-node repair. It credits Duursma’s row bound, the cascade-code comparison and earlier layered constructions. Attainment at dimension 20 remains open. Any-five reconstruction is treated separately.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The exact replay checks the finite incidence contradiction, all six repairs and all reconstruction ranks.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A binary rank bound for exact repair from five helpers.” Version 1, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "binary-exact-repair-five-helpers.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "binary-exact-repair-five-helpers-source.zip"
+        }
+      ],
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Duursma, §4",
+          "href": "https://arxiv.org/html/1406.4852v1#S4"
+        },
+        {
+          "label": "Elyasi–Mohajer, §IX-C",
+          "href": "https://arxiv.org/html/1901.00911v2#S9.SS3"
+        }
+      ]
+    },
+    {
+      "id": "seven-dimensional-connected-assignments",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "A lower bound for connected vertex–facet assignment obstructions in dimension seven",
+      "field": "Polytope theory",
+      "subject": "Geometry & topology",
+      "summary": "For a convex seven-polytope with connected vertex–facet nonincidence graph, if a maximum matching leaves at least h ≥ 2 elements of the smaller class unmatched, each class has at least 3h+15 elements.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The proof excludes all three remaining allocations at Wang’s boundary. At deficiency two the minimum larger class size is between 21 and 22. Wang’s connected example supplies the upper endpoint. Attainment at 21 remains open. The paper credits the Jahn–Winter problem and Hall formulation.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The exact controls check the hexagon cases and reconstruct Wang’s 44-node example with maximum matching size 20.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A lower bound for connected vertex–facet assignment obstructions in dimension seven.” Version 1.0, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "seven-dimensional-connected-assignments.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "seven-dimensional-connected-assignments-source.zip"
+        }
+      ],
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Wang, §11.2",
+          "href": "https://arxiv.org/html/2611.36165v1#S11.SS2"
+        },
+        {
+          "label": "Jahn–Winter",
+          "href": "https://doi.org/10.1007/s13366-020-00504-9"
+        }
+      ]
+    },
+    {
+      "id": "fivefold-sumsets-size-100",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Sharp adjacent bounds for a fivefold sumset of size 100",
+      "field": "Additive combinatorics",
+      "subject": "Combinatorics & designs",
+      "summary": "For integer sets with |5A| = 100, the sharp adjacent bounds are |4A| ≥ 63 and |6A| ≤ 145. For eight-element sets the sharp bounds are 71 and 129.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This proves Eliahou and Mazumdar’s Conjecture 4.7 for integer sumsets. Their published construction attains both universal bounds. The proof uses short additive relations, finite diameter reductions and exact enumeration. The paper credits Shin’s earlier finite reducibility result.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source gives the exact enumeration for all 17 integer blocks and 84 modular cases, with an independent C# control and archived outputs.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Sharp adjacent bounds for a fivefold sumset of size 100.” Version 1, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "fivefold-sumsets-size-100.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "fivefold-sumsets-size-100-source.zip"
+        }
+      ],
+      "kind": "Conjecture settlement",
+      "settlements": [
+        {
+          "title": "Eliahou–Mazumdar, Conjecture 4.7",
+          "outcome": "Answered",
+          "summary": "For integer sets with |5A| = 100, the sharp adjacent bounds are |4A| ≥ 63 and |6A| ≤ 145. For eight-element sets the sharp bounds are 71 and 129.",
+          "links": [
+            {
+              "label": "Eliahou–Mazumdar, Conjecture 4.7",
+              "href": "https://arxiv.org/abs/2006.08998v3"
+            }
+          ]
+        }
+      ],
+      "posingSources": [
+        {
+          "label": "Eliahou–Mazumdar, Conjecture 4.7",
+          "href": "https://arxiv.org/abs/2006.08998v3"
+        }
+      ],
+      "additionalLinks": [
+        {
+          "label": "Shin, §7",
+          "href": "https://arxiv.org/html/2609.01690v1#S7"
+        }
+      ]
+    },
+    {
       "id": "bounded-positive-channel-tails",
       "date": "2026-12-02",
       "status": "Preprint",
