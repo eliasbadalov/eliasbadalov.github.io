@@ -2384,9 +2384,9 @@
       "id": "maximal-triangle-free-minimum-degree",
       "title": "Maximal triangle-free graphs at minimum degree one third of their order",
       "date": "2026-12-01",
-      "status": "Preprint · attribution corrected",
-      "summary": "Classifies finite maximal triangle-free graphs on 3m vertices with minimum degree m. Outside the Andrásfai and Vega blow-ups, the classes arise from a tight hexagon or from the stated regular blow-ups of an explicit sixteen-vertex graph. A separate 24-vertex graph at the minimum-degree boundary satisfies D₃ and fails D₄. An earlier public Clebsch-graph proof settled unrestricted Conjecture 5.3.",
-      "body": "<section aria-labelledby=\"results\">\n          <h2 id=\"results\">Results</h2>\n          <p>Classifies finite maximal triangle-free graphs on 3m vertices with minimum degree m. Outside the Andrásfai and Vega blow-ups, the classes arise from a tight hexagon or from the stated regular blow-ups of an explicit sixteen-vertex graph.</p>\n          <p>Li and Li posed the boundary classification problem. The paper credits Zoneraich’s nine-vertex counterexample to the earlier proposed classification and Brandt’s contracted-Petersen antecedent.</p>\n        </section>\n        <section aria-labelledby=\"source\">\n          <h2 id=\"source\">Source and verification</h2>\n          <p>The source ZIP contains the LaTeX and replay materials. Replay commands are in the README.</p>\n          <p>The replay programs check the finite support catalogue and exceptional template. The manuscript supplies the all-order proof.</p>\n        </section>\n        <section aria-labelledby=\"disclosure\">\n          <h2 id=\"disclosure\">AI disclosure</h2>\n          <p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p>\n        </section>\n        <section aria-labelledby=\"citation\">\n          <h2 id=\"citation\">Citation</h2>\n          <p>Badalov, Elias. “Maximal triangle-free graphs at minimum degree one third of their order.” December 1, 2026.</p>\n        </section>",
+      "status": "Preprint",
+      "summary": "Classifies finite maximal triangle-free graphs with minimum degree exactly one third of their order. The exceptional weighted family begins with an 8-regular graph on 24 vertices.",
+      "body": "<section aria-labelledby=\"results\">\n          <h2 id=\"results\">Results</h2><p>The Omega Institute previously proved Łuczak–Polcyn–Reiher Conjecture 5.3 with the 16-vertex, 5-regular Clebsch graph. The 24-vertex example here realizes the same separation at the exact minimum-degree boundary. <a href=\"https://github.com/the-omega-institute/trureturing/pull/37206\">Merged Lean proof</a>.</p>\n          <p>Classifies finite maximal triangle-free graphs on 3m vertices with minimum degree m. Outside the Andrásfai and Vega blow-ups, the classes arise from a tight hexagon or from the stated regular blow-ups of an explicit sixteen-vertex graph.</p>\n          <p>Li and Li posed the boundary classification problem. The paper credits Zoneraich’s nine-vertex counterexample to the earlier proposed classification and Brandt’s contracted-Petersen antecedent.</p>\n        </section>\n        <section aria-labelledby=\"source\">\n          <h2 id=\"source\">Source and verification</h2>\n          <p>The source ZIP contains the LaTeX and replay materials. Replay commands are in the README.</p>\n          <p>The replay programs check the finite support catalogue and exceptional template. The manuscript supplies the all-order proof.</p>\n        </section>\n        <section aria-labelledby=\"disclosure\">\n          <h2 id=\"disclosure\">AI disclosure</h2>\n          <p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p>\n        </section>\n        <section aria-labelledby=\"citation\">\n          <h2 id=\"citation\">Citation</h2>\n          <p>Badalov, Elias. “Maximal triangle-free graphs at minimum degree one third of their order.” December 1, 2026.</p>\n        </section>",
       "resources": [
         {
           "label": "Read PDF",
@@ -2399,8 +2399,20 @@
       ],
       "field": "Graph theory",
       "subject": "Graphs & Ramsey theory",
-      "kind": "Scoped result",
-      "settlements": [],
+      "kind": "Classification",
+      "settlements": [
+        {
+          "title": "Li and Li, §6, Problem 3",
+          "outcome": "Answered",
+          "summary": "Classifies finite maximal triangle-free graphs with minimum degree exactly one third of their order. The exceptional weighted family begins with an 8-regular graph on 24 vertices.",
+          "links": [
+            {
+              "label": "Li and Li, §6, Problem 3",
+              "href": "https://arxiv.org/html/2609.24097v1#S6"
+            }
+          ]
+        }
+      ],
       "posingSources": [
         {
           "label": "Li and Li, §6, Problem 3",
@@ -2412,8 +2424,17 @@
         }
       ],
       "computation": "The replay programs check the finite support catalogue and exceptional template. The manuscript supplies the all-order proof.",
-      "additionalLinks": [],
-      "editionNote": "<p id=\"priority-notice\" role=\"note\"><strong>Priority correction.</strong> The earlier unrestricted proof uses the 16-vertex Clebsch graph, as recorded by the Omega Institute’s trureturing project in <a href=\"https://github.com/the-omega-institute/trureturing/issues/37157\">issue #37157</a> and formalized in <a href=\"https://github.com/the-omega-institute/trureturing/pull/37206\">Lean PR #37206</a>. This paper gives the minimum-degree classification and a distinct 24-vertex witness at that boundary. The linked PDF and source are the original edition.</p>"
+      "additionalLinks": [
+        {
+          "label": "Omega’s earlier public proof",
+          "href": "https://github.com/the-omega-institute/trureturing/issues/37157"
+        },
+        {
+          "label": "Merged Lean proof",
+          "href": "https://github.com/the-omega-institute/trureturing/pull/37206"
+        }
+      ],
+      "editionNote": "<p id=\"priority-notice\" role=\"note\"><strong>Version 1.1.</strong> The manuscript now credits the earlier unrestricted proof of Conjecture 5.3. The original edition is preserved in the <a href=\"https://github.com/eliasbadalov/eliasbadalov.github.io/tree/e1357985c4ae9a014c316195c872a37e1d87ada1\">repository history</a>.</p>"
     },
     {
       "id": "sharp-hausdorff-convexification",

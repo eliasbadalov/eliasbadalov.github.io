@@ -117,7 +117,7 @@ def result_entry(p):
 def catalogue():
     options = lambda values: "".join(f'<option>{e(v)}</option>' for v in values)
     subjects = sorted({p["subject"] for p in papers})
-    types = ["Conjecture settlement","Scoped result","Other contribution"]
+    types = ["Conjecture settlement","Classification","Scoped result","Other contribution"]
     statements = []
     for p in papers:
         for s in p["settlements"]:
