@@ -18,6 +18,39 @@
   },
   "papers": [
     {
+      "id": "prescribed-fivefold-tetrahedron-boundaries",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Prescribed boundaries on fifth dilates of empty lattice tetrahedra",
+      "field": "Lattice geometry",
+      "subject": "Geometry & topology",
+      "summary": "Constructs simultaneous standard boundary traces on fifth dilates of unimodular tetrahedra and empty tetrahedra with least White parameter through nine.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Arbitrary simultaneous facet prescriptions extend in the stated White orbits for parameters 4, 5 and 6 and for either factor of determinants q=km±1. The paper distinguishes its relative result and additional standard-grid ranges from Santos–Ziegler’s fifth-dilate existence and the earlier parameter-two and parameter-three standard boundary cases. The general assertions remain open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The portable replays check the finite strips, remainder templates and the stated sample product cases. The supplement gives the uniform constructions.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Prescribed boundaries on fifth dilates of empty lattice tetrahedra.” Version 1.0, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Santos–Ziegler",
+          "href": "https://arxiv.org/pdf/1304.7296"
+        },
+        {
+          "label": "Earlier standard-boundary cases",
+          "href": "fivefold-dilation-boundaries.html"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "prescribed-fivefold-tetrahedron-boundaries.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "prescribed-fivefold-tetrahedron-boundaries-source.zip"
+        }
+      ]
+    },
+    {
       "id": "mogami-nuclei-constructions",
       "date": "2026-12-02",
       "status": "Preprint",
