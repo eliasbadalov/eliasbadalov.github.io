@@ -18,6 +18,171 @@
   },
   "papers": [
     {
+      "id": "highly-connected-orientations",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "A connectivity bound for highly connected orientations",
+      "field": "Graph theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Every finite simple undirected graph of vertex-connectivity at least K = 8q²+4q has a q-strong orientation for integer q ≥ 10⁹.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The result also holds at vertex-connectivity K−1 when fewer than K+2 disjoint proper nonempty shores have edge boundary K−1. Edge-connectivity at least K suffices for the extra condition. The paper credits Bai–Bang-Jensen–Yan’s prior leading term, rigid-base packing and orientation method.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>Three programs check finite cases and arithmetic used in the written proof, including the modeled deletion allocations.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A connectivity bound for highly connected orientations.” Version 1, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "highly-connected-orientations.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "highly-connected-orientations-source.zip"
+        }
+      ],
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Bai–Bang-Jensen–Yan",
+          "href": "https://arxiv.org/abs/2609.24463v1"
+        }
+      ]
+    },
+    {
+      "id": "carnevale-voll-prime-power-rows",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Prime-power rows of the Carnevale–Voll signed binomial sum",
+      "field": "Number theory",
+      "subject": "Algebra & combinatorics",
+      "summary": "Gives a finite truncated-logarithm criterion for nonvanishing on every row n = pʳ for p ≥ 7, verified at eleven primes through 97. This edition also gives the stated base-five residue table modulo 125.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The near-diagonal congruences include a central binomial prefactor. The base-five table treats the stated two remaining second digits. Three exceptional prefixes give the printed lower valuation in the larger-exponent branch. The general nonvanishing conjecture remains open, and the priority of the digit refinements is provisional.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>Three exact programs check the row criterion and the modulo-25 and modulo-125 tables.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Prime-power rows of the Carnevale–Voll signed binomial sum.” Version 1.1, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "carnevale-voll-prime-power-rows.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "carnevale-voll-prime-power-rows-source.zip"
+        }
+      ],
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Carnevale–Voll",
+          "href": "https://arxiv.org/abs/1607.01292"
+        },
+        {
+          "label": "Habsieger",
+          "href": "https://cs.uwaterloo.ca/journals/JIS/VOL23/Habsieger/habs3.pdf"
+        },
+        {
+          "label": "Mattarei–Tauraso",
+          "href": "https://arxiv.org/abs/1703.02322"
+        }
+      ]
+    },
+    {
+      "id": "white-cubic-binary-matroid-fibres",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Cubic matroid basis fibres in binary rank four",
+      "field": "Matroid theory",
+      "subject": "Algebra & combinatorics",
+      "summary": "For binary matroids of rank exactly four or corank exactly four, every nonempty unordered cubic basis fibre is connected by moves retaining one basis and repartitioning the other two with the same multiset union.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Arbitrary quadrics generate the homogeneous cubic part of the matroid toric ideal. The stated moves may replace multiple elements in a pair of bases. The paper credits Lasoń’s parallel-copy reduction, Larson’s prior pair tests and the established all-degree subclasses.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>Three enumerations verify the normalizations and the cubic fibre graph, including the complete certificate of 11,691 representatives.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Cubic matroid basis fibres in binary rank four.” Version 1.1, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "white-cubic-binary-matroid-fibres.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "white-cubic-binary-matroid-fibres-source.zip"
+        }
+      ],
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Larson, source with prior tests",
+          "href": "https://arxiv.org/abs/2607.02208v1"
+        },
+        {
+          "label": "Lasoń, parallel-copy reduction",
+          "href": "https://doi.org/10.1007/s00029-021-00633-6"
+        }
+      ]
+    },
+    {
+      "id": "nodal-length-dependent-coefficient-pairs",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Local nodal length for planar trigonometric polynomials with dependent coefficient pairs",
+      "field": "Probability",
+      "subject": "Probability & analysis",
+      "summary": "Gives a Wasserstein bound for nodal length on a fixed disk for a planar rectangular frequency grid with independent copies of a fixed centered coefficient-pair law of identity covariance. Dependence within a pair and atoms are allowed.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Under a finite p-th moment with p&gt;2, the rate holds at each strict positive exponent below (p−2)/(p+1). An identically zero realization is assigned length zero. The paper credits Coutin–Peralta’s rates under their hypotheses, prior qualitative universality, and Fang and coauthors’ coupling input.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The two PowerShell replays check finite chord and frequency controls. The angular quadratures check the analytic normalization.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Local nodal length for planar trigonometric polynomials with dependent coefficient pairs.” Version 1, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "nodal-length-dependent-coefficient-pairs.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "nodal-length-dependent-coefficient-pairs-source.zip"
+        }
+      ],
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Coutin–Peralta",
+          "href": "https://arxiv.org/abs/2611.33436v1"
+        },
+        {
+          "label": "Angst–Poly–Pham Viet",
+          "href": "https://doi.org/10.1090/tran/7255"
+        }
+      ]
+    },
+    {
+      "id": "separated-fourfold-cyclic-sums",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Three marks with separated fourfold sums in a cyclic group",
+      "field": "Additive combinatorics",
+      "subject": "Combinatorics & designs",
+      "summary": "Three residues modulo N admit d-separated fourfold multiset sums exactly when N ≥ 19d and N ≠ 19d+1. The paper also determines the maximum number of marks below 55d.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The three-mark classifications at orders six, eight and ten are complete. The order-twelve equivalence is restricted to the stated excess range, with separate construction and first-excess results. The paper credits Nathanson’s question and Schubr’s earlier extremal orders, constructions and offset method.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>Two exact programs check admissible rank offsets and enumerate multiset sums for the finite higher-order cases.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Three marks with separated fourfold sums in a cyclic group.” Version 1, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "separated-fourfold-cyclic-sums.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "separated-fourfold-cyclic-sums-source.zip"
+        }
+      ],
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Nathanson, §5.2",
+          "href": "https://arxiv.org/abs/2608.07416v4"
+        },
+        {
+          "label": "Schubr, separated pair and triple sums",
+          "href": "https://research.luminaryoddities.org/separated-sidon-sets-separated-triple-sums-cyclic-groups/v/1/files/Separated_Sidon_Sets_Triple_Sums.pdf"
+        }
+      ]
+    },
+    {
       "id": "codimension-two-cube-direction-compression",
       "date": "2026-12-02",
       "status": "Preprint",
