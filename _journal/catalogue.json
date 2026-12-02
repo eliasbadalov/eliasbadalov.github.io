@@ -1904,9 +1904,9 @@
       "id": "almost-avoiding-permutations",
       "title": "Generating functions for almost-avoiding permutations",
       "date": "2026-12-01",
-      "status": "Preprint",
-      "summary": "For each fixed deletion budget, the two ordinary generating functions for permutations that can be made to avoid 231 or 321 belong to the Catalan quadratic field. The 321 proof also applies to each fixed tail below the first two rows of the Robinson–Schensted shape.",
-      "body": "<section aria-labelledby=\"results\">\n          <h2 id=\"results\">Results</h2>\n          <p>For each fixed deletion budget, the two ordinary generating functions for permutations that can be made to avoid 231 or 321 belong to the Catalan quadratic field. The 321 proof also applies to each fixed tail below the first two rows of the Robinson–Schensted shape.</p>\n          <p>This proves Conjecture 11 of Brignall, Ekhad, Smith and Vatter. The paper credits their one-deletion results and their shape criterion.</p>\n          <p><a href=\"https://arxiv.org/pdf/2007.15111v1\">Brignall, Ekhad, Smith and Vatter, §4 ↗</a></p>\n        </section>\n        <section aria-labelledby=\"source\">\n          <h2 id=\"source\">Source and verification</h2>\n          <p>The source ZIP contains the LaTeX and reproducibility materials. Follow the instructions in the archive to run the replays.</p>\n          <p>The source includes four finite controls. The manuscript proves the generating-function result for every fixed budget.</p>\n        </section>\n        <section aria-labelledby=\"disclosure\">\n          <h2 id=\"disclosure\">AI disclosure</h2>\n          <p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p>\n        </section>\n        <section aria-labelledby=\"citation\">\n          <h2 id=\"citation\">Citation</h2>\n          <p>Badalov, Elias. “Generating functions for almost-avoiding permutations.” December 1, 2026.</p>\n        </section>",
+      "status": "Preprint · attribution under review",
+      "summary": "For each fixed deletion budget, the two ordinary generating functions for permutations that can be made to avoid 231 or 321 belong to the Catalan quadratic field. The 321 proof also applies to each fixed tail below the first two rows of the Robinson–Schensted shape. An earlier public proof of Conjecture 11 has been reported. Attribution is under review.",
+      "body": "<section aria-labelledby=\"results\">\n          <h2 id=\"results\">Results</h2>\n          <p>For each fixed deletion budget, the two ordinary generating functions for permutations that can be made to avoid 231 or 321 belong to the Catalan quadratic field. The 321 proof also applies to each fixed tail below the first two rows of the Robinson–Schensted shape.</p>\n          <p>The paper gives a proof of the generating-function statement in Conjecture 11 of Brignall, Ekhad, Smith and Vatter. It credits their one-deletion results and their shape criterion.</p>\n          <p><a href=\"https://arxiv.org/pdf/2007.15111v1\">Brignall, Ekhad, Smith and Vatter, §4 ↗</a></p>\n        </section>\n        <section aria-labelledby=\"source\">\n          <h2 id=\"source\">Source and verification</h2>\n          <p>The source ZIP contains the LaTeX and reproducibility materials. Follow the instructions in the archive to run the replays.</p>\n          <p>The source includes four finite controls. The manuscript proves the generating-function result for every fixed budget.</p>\n        </section>\n        <section aria-labelledby=\"disclosure\">\n          <h2 id=\"disclosure\">AI disclosure</h2>\n          <p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p>\n        </section>\n        <section aria-labelledby=\"citation\">\n          <h2 id=\"citation\">Citation</h2>\n          <p>Badalov, Elias. “Generating functions for almost-avoiding permutations.” December 1, 2026.</p>\n        </section>",
       "resources": [
         {
           "label": "Read PDF",
@@ -1919,20 +1919,8 @@
       ],
       "field": "Enumerative combinatorics",
       "subject": "Combinatorics & designs",
-      "kind": "Conjecture settlement",
-      "settlements": [
-        {
-          "title": "Brignall–Ekhad–Smith–Vatter, Conjecture 11",
-          "outcome": "Proved",
-          "summary": "For each fixed deletion budget, the 231 and 321 generating functions belong to the Catalan quadratic field.",
-          "links": [
-            {
-              "label": "Brignall–Ekhad–Smith–Vatter, Conjecture 11",
-              "href": "https://arxiv.org/pdf/2007.15111v1"
-            }
-          ]
-        }
-      ],
+      "kind": "Other contribution",
+      "settlements": [],
       "posingSources": [
         {
           "label": "Brignall, Ekhad, Smith and Vatter, §4",
@@ -1940,7 +1928,8 @@
         }
       ],
       "computation": "The source includes four finite controls. The manuscript proves the generating-function result for every fixed budget.",
-      "additionalLinks": []
+      "additionalLinks": [],
+      "editionNote": "<p id=\"priority-notice\" role=\"note\"><strong>Priority notice.</strong> An earlier public proof of Conjecture 11 has been reported. The claim to first settlement is suspended while the citation and scope are checked. The linked PDF and source are the original edition.</p>"
     },
     {
       "id": "fixed-chromatic-alon-tarsi-extremum",
@@ -2395,8 +2384,8 @@
       "id": "maximal-triangle-free-minimum-degree",
       "title": "Maximal triangle-free graphs at minimum degree one third of their order",
       "date": "2026-12-01",
-      "status": "Preprint",
-      "summary": "Classifies finite maximal triangle-free graphs on 3m vertices with minimum degree m. Outside the Andrásfai and Vega blow-ups, the classes arise from a tight hexagon or from the stated regular blow-ups of an explicit sixteen-vertex graph.",
+      "status": "Preprint · attribution corrected",
+      "summary": "Classifies finite maximal triangle-free graphs on 3m vertices with minimum degree m. Outside the Andrásfai and Vega blow-ups, the classes arise from a tight hexagon or from the stated regular blow-ups of an explicit sixteen-vertex graph. A separate 24-vertex graph at the minimum-degree boundary satisfies D₃ and fails D₄. An earlier public Clebsch-graph proof settled unrestricted Conjecture 5.3.",
       "body": "<section aria-labelledby=\"results\">\n          <h2 id=\"results\">Results</h2>\n          <p>Classifies finite maximal triangle-free graphs on 3m vertices with minimum degree m. Outside the Andrásfai and Vega blow-ups, the classes arise from a tight hexagon or from the stated regular blow-ups of an explicit sixteen-vertex graph.</p>\n          <p>Li and Li posed the boundary classification problem. The paper credits Zoneraich’s nine-vertex counterexample to the earlier proposed classification and Brandt’s contracted-Petersen antecedent.</p>\n        </section>\n        <section aria-labelledby=\"source\">\n          <h2 id=\"source\">Source and verification</h2>\n          <p>The source ZIP contains the LaTeX and replay materials. Replay commands are in the README.</p>\n          <p>The replay programs check the finite support catalogue and exceptional template. The manuscript supplies the all-order proof.</p>\n        </section>\n        <section aria-labelledby=\"disclosure\">\n          <h2 id=\"disclosure\">AI disclosure</h2>\n          <p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p>\n        </section>\n        <section aria-labelledby=\"citation\">\n          <h2 id=\"citation\">Citation</h2>\n          <p>Badalov, Elias. “Maximal triangle-free graphs at minimum degree one third of their order.” December 1, 2026.</p>\n        </section>",
       "resources": [
         {
@@ -2410,20 +2399,8 @@
       ],
       "field": "Graph theory",
       "subject": "Graphs & Ramsey theory",
-      "kind": "Conjecture settlement",
-      "settlements": [
-        {
-          "title": "Łuczak–Polcyn–Reiher, Conjecture 5.3",
-          "outcome": "Proved",
-          "summary": "The 24-vertex example in the third class has property D₃ and fails D₄. The general classification separately answers Li and Li’s Problem 3.",
-          "links": [
-            {
-              "label": "Łuczak–Polcyn–Reiher, Conjecture 5.3",
-              "href": "https://arxiv.org/abs/2406.10745"
-            }
-          ]
-        }
-      ],
+      "kind": "Scoped result",
+      "settlements": [],
       "posingSources": [
         {
           "label": "Li and Li, §6, Problem 3",
@@ -2435,7 +2412,8 @@
         }
       ],
       "computation": "The replay programs check the finite support catalogue and exceptional template. The manuscript supplies the all-order proof.",
-      "additionalLinks": []
+      "additionalLinks": [],
+      "editionNote": "<p id=\"priority-notice\" role=\"note\"><strong>Priority correction.</strong> The earlier unrestricted proof uses the 16-vertex Clebsch graph, as recorded by the Omega Institute’s trureturing project in <a href=\"https://github.com/the-omega-institute/trureturing/issues/37157\">issue #37157</a> and formalized in <a href=\"https://github.com/the-omega-institute/trureturing/pull/37206\">Lean PR #37206</a>. This paper gives the minimum-degree classification and a distinct 24-vertex witness at that boundary. The linked PDF and source are the original edition.</p>"
     },
     {
       "id": "sharp-hausdorff-convexification",
