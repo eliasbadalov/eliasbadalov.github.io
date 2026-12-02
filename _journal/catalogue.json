@@ -18,6 +18,224 @@
   },
   "papers": [
     {
+      "id": "robust-expansion-light-graphs",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Robust expansion and external neighborhoods in light graphs",
+      "field": "Graph theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Gives an external-neighborhood obstruction for every real robustness s ≥ 1, an integer-robustness deletion lower bound, and a positive result at logarithmically small robustness.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Under Kim’s revised lightness condition, sufficiently high-minimum-degree hosts admit the stated induced expander at robustness 1/(1000 log₂ N) with the one-twelfth clean-vertex guarantee. The fixed interval 0 &lt; s &lt; 1 and a polynomial minimum degree throughout the final expander remain open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source replays coordinate cuts, lightness inequalities and the exact bound for the clean-vertex fraction.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Robust expansion and external neighborhoods in light graphs.” Version 1.1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Kim, original question",
+          "href": "https://arxiv.org/pdf/2610.07840v1#page=25"
+        },
+        {
+          "label": "Kim, revised definition and proof",
+          "href": "https://arxiv.org/pdf/2610.07840v2#page=14"
+        },
+        {
+          "label": "Bucić and Montgomery",
+          "href": "https://arxiv.org/html/2211.07689v2"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "robust-expansion-light-graphs.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "robust-expansion-light-graphs-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "zero-error-broadcast-non-signaling",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "A support formula for zero-error broadcast with non-signaling assistance",
+      "field": "Information theory",
+      "subject": "Computation & coding",
+      "summary": "Characterizes the asymptotic zero-error region for finite memoryless broadcast with independent private messages and arbitrary all-party non-signaling assistance.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The odd-characteristic Fano application gives sum capacity 7/2 field symbols per use, and 14/3 with a parallel common pipe. The paper credits Cubitt–Leung–Matthews–Winter for the one-receiver relabelling method and Barioli et al. and Yao–Jafar for the respective rank precedents.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The replay checks finite determinant and permutation controls, diagonal witnesses and the two rate calculations. The capacity region and odd-field statement are proved symbolically.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A support formula for zero-error broadcast with non-signaling assistance.” Version 1.1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Cubitt, Leung, Matthews and Winter",
+          "href": "https://arxiv.org/html/1003.3195"
+        },
+        {
+          "label": "Barioli et al., p. 133",
+          "href": "https://www.maths.tcd.ie/EMIS/journals/ELA/ela-articles/articles/vol18_pp126-145.pdf#page=8"
+        },
+        {
+          "label": "Yao and Jafar",
+          "href": "https://arxiv.org/html/2503.08597v3#S3.SS5"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "zero-error-broadcast-non-signaling.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "zero-error-broadcast-non-signaling-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "block-transitive-six-designs-index-two",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Block-transitive six-designs of index two",
+      "field": "Design theory",
+      "subject": "Combinatorics & designs",
+      "summary": "Classifies finite simple block-transitive six-designs of index two for 6 < k < v. The only example consists of all seven-subsets of eight points.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The main contribution closes the unbounded natural projective range. Xu–Liu receive credit for the derived-design rank bound and its use with the affine block-union argument. Earlier bounded and divisibility cases retain their credits.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source includes four arithmetic replays for the parameter exclusions and the separate odd-exponent proof.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Block-transitive six-designs of index two.” Version 1.1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Xu and Liu, printed p. 509",
+          "href": "https://combinatorialpress.com/article/ars/Volume%20097/volume-97-paper-44.pdf#page=3"
+        },
+        {
+          "label": "Chen and Liu",
+          "href": "https://doi.org/10.1007/s11464-011-0154-5"
+        },
+        {
+          "label": "Wang, Huang, Zhang and Liu",
+          "href": "https://www.aimspress.com/aimspress-data/era/2026/4/PDF/era-34-04-101.pdf#page=6"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "block-transitive-six-designs-index-two.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "block-transitive-six-designs-index-two-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "genus-six-lens-space-boundary-prongs",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Boundary prongs of a genus-six lens-space surgery candidate",
+      "field": "Low-dimensional topology",
+      "subject": "Geometry & topology",
+      "summary": "Excludes the eighteen- and nineteen-boundary-prong cases for a hyperbolic genus-six knot in the three-sphere admitting positive integral lens-space surgery at slope 19.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The remaining case has twenty boundary prongs and two interior three-prong singularities exchanged by the monodromy. The existence question remains open. The argument uses prior constraints of Schmalian–Sivek and Cornwell’s cyclic-cover correction.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source checks the finite labels, chain residues, Alexander and torsion coefficients, and three fractional twist values.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Boundary prongs of a genus-six lens-space surgery candidate.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Schmalian and Sivek",
+          "href": "https://arxiv.org/html/2609.39260v1"
+        },
+        {
+          "label": "Cornwell",
+          "href": "https://arxiv.org/pdf/1411.3711v1#page=17"
+        },
+        {
+          "label": "Honda, Kazez and Matić",
+          "href": "https://arxiv.org/pdf/math/0510639v1"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "genus-six-lens-space-boundary-prongs.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "genus-six-lens-space-boundary-prongs-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "ternary-three-flat-gaps",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Consecutive gaps for ternary unions of three affine flats",
+      "field": "Additive combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "Computes the overlap profiles of ternary sets of size 3ᵈ+2 formed from at most three disjoint affine flats and gives their consecutive missing values.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>For d ≥ 2, overlaps from 4 through 3ᵈ−1 are absent in the restricted class. Each occurs at any fixed nonzero shift for some unrestricted set of the same size and dimension n ≥ d+1. The paper credits Johnson–Ravi’s orbit method and Omega’s general criterion.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source replays the profiles and checks the unrestricted witnesses in finite ambient examples.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Consecutive gaps for ternary unions of three affine flats.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Johnson and Ravi",
+          "href": "https://arxiv.org/html/2611.37848v1#S7"
+        },
+        {
+          "label": "Omega’s general criterion",
+          "href": "https://github.com/the-omega-institute/trureturing/issues/36655"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "ternary-three-flat-gaps.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "ternary-three-flat-gaps-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "five-clique-intersecting-triple-systems",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Five-clique-intersecting triple systems on up to thirteen vertices",
+      "field": "Extremal hypergraph theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Determines the sharp density 2⁻¹⁰ for families of labelled triple systems that pairwise share a five-clique on five through thirteen vertices.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The same bound holds for pairwise agreement in this finite range. For every order at least five, the intersection bound holds when each pair has a clique witness containing a prescribed four-set. The paper credits Ge, Mani–Zhang and the graph coset technique. The unrestricted case from fourteen vertices remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>Two finite replays check the binary certificate on all 1,287 five-sets of thirteen vertices.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Five-clique-intersecting triple systems on up to thirteen vertices.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Ge",
+          "href": "https://math.mit.edu/documents/spur/2022Ge.pdf"
+        },
+        {
+          "label": "Mani and Zhang",
+          "href": "https://math.mit.edu/research/highschool/primes/materials/2024/Mani-Zhang.pdf#page=3"
+        },
+        {
+          "label": "Filmus",
+          "href": "https://arxiv.org/pdf/1102.1764#page=5"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "five-clique-intersecting-triple-systems.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "five-clique-intersecting-triple-systems-source.zip"
+        }
+      ]
+    },
+    {
       "id": "two-primitive-four-factor-exponent",
       "date": "2026-12-02",
       "status": "Preprint",
