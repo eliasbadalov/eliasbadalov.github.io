@@ -18,6 +18,269 @@
   },
   "papers": [
     {
+      "id": "lacunary-ornstein-uhlenbeck-poincare",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "A quadratic tail threshold for Poincaré inequalities along lacunary Ornstein–Uhlenbeck flows",
+      "field": "Functional inequalities",
+      "subject": "Probability & analysis",
+      "summary": "Establishes a quadratic tail threshold for eventual Poincaré inequalities along Ornstein–Uhlenbeck flows from a specified class of Gaussian-smoothed symmetric lacunary atomic mixtures.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>A zero lower quadratic weight exponent gives failure at every finite time, and a positive exponent gives a Gaussian moment and eventual logarithmic Sobolev and Poincaré inequalities. The paper also gives the stated subquadratic-gauge counterexamples and strict-cap deficit comparison, crediting Brigati–Dolbeault–Simonov, Chen–Chewi–Niles-Weed, Brigati–Pedrotti and Eldan–Lehec–Shenfeld for the relevant precedents.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source replays numerical controls for nine Poincaré scale pairs and nine deficit bounds. The threshold and moment statements have analytic proofs.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A quadratic tail threshold for Poincaré inequalities along lacunary Ornstein–Uhlenbeck flows.” Version 1.0, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Brigati, Dolbeault and Simonov",
+          "href": "https://link.springer.com/article/10.1007/s44007-025-00180-y"
+        },
+        {
+          "label": "Chen, Chewi and Niles-Weed",
+          "href": "https://arxiv.org/pdf/2102.11476v2#page=11"
+        },
+        {
+          "label": "Brigati and Pedrotti",
+          "href": "https://arxiv.org/pdf/2404.15205v2#page=11"
+        },
+        {
+          "label": "Eldan, Lehec and Shenfeld",
+          "href": "https://arxiv.org/pdf/1903.04522v2#page=14"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "lacunary-ornstein-uhlenbeck-poincare.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "lacunary-ornstein-uhlenbeck-poincare-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "fixed-frequency-helmholtz-qbx",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "A fixed-frequency comparison for Helmholtz and Laplace quadrature by expansion",
+      "field": "Numerical analysis",
+      "subject": "Analysis & spectral theory",
+      "summary": "At fixed real k > 0 and angular order p ≥ 2, proves an O(r²) per-side Helmholtz–Laplace defect comparison in all Lᵠ operator norms, with exact expansion coefficients.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The continuum theorem uses compact C⁴ boundaries in two and three dimensions. Averaging transfers Wind-Andersen’s Laplace curvature operator and sharp L² norm law. The inverse bound assumes an invertible limiting equation and exact evaluation of the jump and fixed completion. Coefficient quadrature, fully discrete convergence and frequency-uniform bounds are outside the theorem.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The replay checks radial coefficients, the first omitted degrees, the planar cancellation and finite circle and sphere samples.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A fixed-frequency comparison for Helmholtz and Laplace quadrature by expansion.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Wind-Andersen",
+          "href": "https://arxiv.org/html/2612.00652v1"
+        },
+        {
+          "label": "Klöckner et al.",
+          "href": "https://arxiv.org/abs/1207.4461v2"
+        },
+        {
+          "label": "Epstein et al.",
+          "href": "https://arxiv.org/abs/1212.3868v2"
+        },
+        {
+          "label": "Wala’s dissertation",
+          "href": "https://www.ideals.illinois.edu/items/113771"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "fixed-frequency-helmholtz-qbx.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "fixed-frequency-helmholtz-qbx-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "real-ginibre-width-two",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Small-ball constants for products of real two-by-two Gaussian matrices",
+      "field": "Random matrix theory",
+      "subject": "Probability & analysis",
+      "summary": "Computes the small-ball constants for the squared Frobenius and operator norms of products of a fixed N ≥ 3 independent standard real two-by-two Gaussian matrices.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The Frobenius coefficient proves Tian’s width-two prediction, and the operator coefficient is 3π/8 times as large. The two-factor law normalizes the proof and is credited to prior work. The release places its contribution at fixed N ≥ 3.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The replay checks ballot counts, triangular and angular examples, both quadratures and the displayed constants.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Small-ball constants for products of real two-by-two Gaussian matrices.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Tian",
+          "href": "https://arxiv.org/html/2611.22414v1"
+        },
+        {
+          "label": "Kozubowski, Mazur and Podgórski",
+          "href": "https://www.oru.se/globalassets/oru-sv/institutioner/hh/workingpapers/workingpapers2022/wp-7-2022.pdf"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "real-ginibre-width-two.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "real-ginibre-width-two-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "weakly-compatible-split-systems",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Short sides and separated packings in 2-weakly compatible split systems",
+      "field": "Extremal combinatorics",
+      "subject": "Combinatorics & designs",
+      "summary": "Bounds short-side split systems with smaller side at most three, proves a sharp-order separated-packing bound at the stated scale, and improves the coefficient in Wu’s covering-recursion estimate.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The packing bound is O(ρ⁻²) when nρ⁹ exceeds the stated absolute constant. The recursion gives coefficient 1/(2 log(9/8)) for the squared log-log term. The paper credits Liu’s Steiner construction and Wu’s framework and records Wu’s earlier unrestricted lower-bound assertion with its unresolved witness. Unrestricted lower-bound priority remains open for the present account.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The finite replay checks the short-side constructions, anchor tests and planted witnesses.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Short sides and separated packings in 2-weakly compatible split systems.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Wu’s covering argument",
+          "href": "https://arxiv.org/html/2612.01710v1"
+        },
+        {
+          "label": "Liu’s Steiner blow-up",
+          "href": "https://arxiv.org/pdf/1912.11917v3#page=3"
+        },
+        {
+          "label": "Wu’s dissertation, printed p. 104",
+          "href": "https://www.researchgate.net/profile/Pei-Wu-6/publication/324475948_Quartet_weights_in_phylogenetic_network_reconstruction/links/5acf0ed4aca2723a33446a2c/Quartet-weights-in-phylogenetic-network-reconstruction.pdf#page=114"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "weakly-compatible-split-systems.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "weakly-compatible-split-systems-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "left-augmented-chow-rank-threshold",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "The sharp rank threshold for the left augmented Chow polynomial",
+      "field": "Matroid theory",
+      "subject": "Algebra & combinatorics",
+      "summary": "Proves simple negative roots through rank five for the left augmented Chow polynomial of loopless matroids, strict ordinary-Chow interlacing in rank four, and counterexamples to log-concavity at every fixed rank at least six.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>In the specified rank-six three-coloop family, 89 and 479 are the first prime powers with nonreal roots and failure of log-concavity, respectively. Earlier low-rank real-rootedness and log-concavity are credited. Eriksson’s earlier use of the same family concerns Z.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The symbolic and independent exact-integer replays check identities and the two family-specific thresholds.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The sharp rank threshold for the left augmented Chow polynomial.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Ferroni, Matherne, Stevens and Vecchi",
+          "href": "https://arxiv.org/html/2212.03190v3"
+        },
+        {
+          "label": "Bérczi, Coron, Eur and Li",
+          "href": "https://arxiv.org/html/2610.17135v2"
+        },
+        {
+          "label": "Eriksson’s tagged source",
+          "href": "https://github.com/arr-research/arr-research.github.io/blob/ARR-2026-65M5F6TS988679CE-v1/papers/2026/12/65/ARR-2026-65M5F6TS988679CE/paper.tex"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "left-augmented-chow-rank-threshold.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "left-augmented-chow-rank-threshold-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "rank-three-width-three-monotonicity",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Discrete monotonicity in rank-three lattice slabs of width at most three",
+      "field": "Lattice geometry",
+      "subject": "Geometry & convexity",
+      "summary": "Proves that the normalized number of occupied classes in L/rL is nonincreasing for finite lattice-convex sets in a rank-three lattice with a primitive direction of width at most three.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>A separate arbitrary-width result covers the transition from two to three when at least seven parity classes occur. The paper credits Malikiosis for the formulation and Xue for the planar inputs. The unrestricted rank-three question remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source contains exact collision replays for the two exceptional modulus transitions, including an independent envelope calculation.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Discrete monotonicity in rank-three lattice slabs of width at most three.” Version 1.0, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Malikiosis",
+          "href": "https://arxiv.org/pdf/1001.3729#page=17"
+        },
+        {
+          "label": "Xue",
+          "href": "https://arxiv.org/html/2610.39026v1"
+        },
+        {
+          "label": "Averkov",
+          "href": "https://arxiv.org/html/1110.1014#S1"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "rank-three-width-three-monotonicity.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "rank-three-width-three-monotonicity-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "ricci-foster-boundary-flow",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Face-dependent rates for prescribed Ricci–Foster flow",
+      "field": "Graph geometry",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Determines the convergence rates of active-edge relative resistances and the labelled spanning-tree law for every target of prescribed Ricci–Foster flow.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The target projection and its exposed face distinguish exponential convergence from errors of order 1/t. The paper gives a weighted facet constant and an O(√log t) normal-displacement remainder in arbitrary relative codimension. It credits Chen–Hua’s flow, earlier projection and face-closure results, and earlier exponential-loss analyses.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The exact graph replay checks spanning-tree weights, resistance marginals, covariances, rescaling and rational controls. The rate theorems are analytic.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Face-dependent rates for prescribed Ricci–Foster flow.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Chen and Hua",
+          "href": "https://arxiv.org/html/2612.01850v1"
+        },
+        {
+          "label": "Hirai and Sakabe",
+          "href": "https://arxiv.org/html/2404.09746v4#S3.SS3"
+        },
+        {
+          "label": "Csiszár and Matúš",
+          "href": "https://arxiv.org/pdf/math/0503653#page=10"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "ricci-foster-boundary-flow.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "ricci-foster-boundary-flow-source.zip"
+        }
+      ]
+    },
+    {
       "id": "one-vacancy-triangular-disc-packing",
       "date": "2026-12-02",
       "status": "Preprint",
