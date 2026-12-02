@@ -18,6 +18,76 @@
   },
   "papers": [
     {
+      "id": "seven-antipodal-points-illumination",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Seven antipodal points and illumination in three dimensions",
+      "field": "Convex geometry",
+      "subject": "Geometry & convexity",
+      "summary": "Seven directions illuminate a three-dimensional convex body containing seven marked points pairwise antipodal relative to the body, with the affine cube exception requiring eight.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The corollary treats three-dimensional convex polytopes with exactly nine vertices. The general seven-direction question for noncubes remains open. The paper credits Livshyts–Tikhomirov for the direction template, and Wu–Zhang–He and Guo–He–Zhang–Wu for the common-direction criterion.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The replay checks the finite facet and entry estimates and the labeled graph count used in the nine-vertex reduction.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Seven antipodal points and illumination in three dimensions.” Version 1.1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Livshyts and Tikhomirov",
+          "href": "https://link.springer.com/article/10.1007/s00454-019-00115-9"
+        },
+        {
+          "label": "Wu, Zhang and He",
+          "href": "https://cdm.ucalgary.ca/article/download/72482/55826/229025"
+        },
+        {
+          "label": "Guo, He, Zhang and Wu",
+          "href": "https://www.mdpi.com/2227-7390/13/9/1412"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "seven-antipodal-points-illumination.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "seven-antipodal-points-illumination-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "weighted-path-trap-collisions",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Collision before trapping on a weighted path with prescribed stationary law",
+      "field": "Probability",
+      "subject": "Probability & information",
+      "summary": "Determines the sharp collision-before-trapping infimum on a finite weighted path with prescribed positive stationary law π. It is (1 + 2∑ᵢπᵢ³)/3.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The two walks and fixed trap start independently from stationarity, and meetings tied with trapping count as success. Separated scales are credited to Holroyd’s hypercube example. The four-state nonpath example refutes the pointwise trap-choice inequality. The general reversible-chain conjecture remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source checks exact path controls and the four-state example. The fixed-law bound and sharp family are proved in the paper.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Collision before trapping on a weighted path with prescribed stationary law.” Version 1.0, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Addario-Berry, Oliveira, Peres and Sousi",
+          "href": "https://doi.org/10.1214/16-EJP4414"
+        },
+        {
+          "label": "Holroyd’s example in the revised paper, §6",
+          "href": "https://www.problab.ca/louigi/papers/vampire.pdf#page=17"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "weighted-path-trap-collisions.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "weighted-path-trap-collisions-source.zip"
+        }
+      ]
+    },
+    {
       "id": "robust-expansion-light-graphs",
       "date": "2026-12-02",
       "status": "Preprint",
