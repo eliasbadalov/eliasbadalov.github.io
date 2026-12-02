@@ -18,6 +18,172 @@
   },
   "papers": [
     {
+      "id": "bounded-positive-channel-tails",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Talagrand tails for products of bounded positive channels",
+      "field": "Information theory",
+      "subject": "Computation & coding",
+      "summary": "Gives a uniform output-likelihood tail bound C(m,M)/(η√log η) above η>1 for products of reference-preserving channels with transition densities bounded between positive constants m and M.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The uniform upper bound permits joint inputs under the stated column and reference hypotheses. The paper credits Yu for the product-input lower prefactor and exponential benchmark and compares the finite-state result of Marsh. Its information-spectrum result covers positive subcritical levels and an attained positive endpoint under the stated hypotheses. The supercritical prefactor and full Yu conjecture remain open here.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>Two exact rational replays check the finite examples.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Talagrand tails for products of bounded positive channels.” Version 1.1, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "bounded-positive-channel-tails.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "bounded-positive-channel-tails-source.zip"
+        }
+      ],
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Yu, §8.3",
+          "href": "https://www.researchgate.net/publication/372389516_The_Entropy_Method"
+        },
+        {
+          "label": "Marsh, §2",
+          "href": "https://arxiv.org/html/2611.14869v1#S2"
+        }
+      ]
+    },
+    {
+      "id": "polygon-slab-perimeter-reconstruction",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Reconstructing an origin-symmetric polygon from slab perimeters",
+      "field": "Convex geometry",
+      "subject": "Geometry & topology",
+      "summary": "The positive-width slab perimeters from a fixed nontrivial real-analytic origin-symmetric hedgehog strictly inside an origin-symmetric convex polygon determine the polygon, including when the hedgehog’s signed support changes sign.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This answers Matthews’s perimeter question for the stated planar class. Analytic continuation recovers the outward normals and support numbers. Matthews’s chord and slab-area results are credited. The theorem concerns uniqueness from all positive-width measurements.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The exact clipping replay checks the local half-perimeter formula in generic cases and the two named examples.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Reconstructing an origin-symmetric polygon from slab perimeters.” Version 1, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "polygon-slab-perimeter-reconstruction.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "polygon-slab-perimeter-reconstruction-source.zip"
+        }
+      ],
+      "kind": "Conjecture settlement",
+      "settlements": [
+        {
+          "title": "Matthews, clipped-perimeter question",
+          "outcome": "Answered",
+          "summary": "The positive-width slab perimeters from a fixed nontrivial real-analytic origin-symmetric hedgehog strictly inside an origin-symmetric convex polygon determine the polygon, including when the hedgehog’s signed support changes sign.",
+          "links": [
+            {
+              "label": "Matthews, clipped-perimeter question",
+              "href": "https://doi.org/10.4153/S0008439526102355"
+            }
+          ]
+        }
+      ],
+      "posingSources": [
+        {
+          "label": "Matthews, clipped-perimeter question",
+          "href": "https://doi.org/10.4153/S0008439526102355"
+        }
+      ],
+      "additionalLinks": []
+    },
+    {
+      "id": "four-sum-free-stability",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "A uniform deficit bound and stability for maximum 4-sum-free sets",
+      "field": "Additive combinatorics",
+      "subject": "Combinatorics & designs",
+      "summary": "Bounds the positive 4a−b deficit by 2,590 for finite sets of nonnegative integers containing zero. Maximum signed 4-sum-free subsets of [−n,n] excluding zero differ by an absolute bounded number of elements from the three-interval model or its reflection.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This proves Hegarty and Ognissanti’s Conjecture 1.3. The stability constant is unspecified. The paper credits their model and qualitative stability and Eriksson’s two-set inequality and prior logarithmic bounds.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The two finite replays check the terminal cut and the six exact rational bootstrap coefficients.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A uniform deficit bound and stability for maximum 4-sum-free sets.” Version 1, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "four-sum-free-stability.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "four-sum-free-stability-source.zip"
+        }
+      ],
+      "kind": "Conjecture settlement",
+      "settlements": [
+        {
+          "title": "Hegarty–Ognissanti, Conjecture 1.3",
+          "outcome": "Answered",
+          "summary": "Bounds the positive 4a−b deficit by 2,590 for finite sets of nonnegative integers containing zero. Maximum signed 4-sum-free subsets of [−n,n] excluding zero differ by an absolute bounded number of elements from the three-interval model or its reflection.",
+          "links": [
+            {
+              "label": "Hegarty and Ognissanti, Conjecture 1.3",
+              "href": "https://arxiv.org/html/2611.41617v1"
+            }
+          ]
+        }
+      ],
+      "posingSources": [
+        {
+          "label": "Hegarty and Ognissanti, Conjecture 1.3",
+          "href": "https://arxiv.org/html/2611.41617v1"
+        }
+      ],
+      "additionalLinks": [
+        {
+          "label": "Eriksson, v1",
+          "href": "https://airr.science/papers/ARR-2026-57BP7YTQM8956TRP/versions/v1/"
+        }
+      ]
+    },
+    {
+      "id": "infinite-cubic-path-forests",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Isomorphic path forests in infinite cubic graphs",
+      "field": "Graph theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Every connected infinite simple cubic graph has an edge partition into two spanning forests, each with countably many paths of every positive finite length and no other components.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This answers Aurichi, Monteiro and Rodrigues’s isomorphism question for the two spanning forests as ordinary graphs. The proof uses compactness followed by local repairs and switches. It credits the finite result and gadgets of Kronenberg, Letzter, Pokrovskiy and Yepremyan and the antecedent infinite path decomposition.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The finite replay checks the cycle repairs, initially acyclic controls and both periodic inversions.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Isomorphic path forests in infinite cubic graphs.” Version 1, December 2, 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "infinite-cubic-path-forests.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "infinite-cubic-path-forests-source.zip"
+        }
+      ],
+      "kind": "Conjecture settlement",
+      "settlements": [
+        {
+          "title": "Aurichi–Monteiro–Rodrigues, Question 3.2",
+          "outcome": "Answered",
+          "summary": "Every connected infinite simple cubic graph has an edge partition into two spanning forests, each with countably many paths of every positive finite length and no other components.",
+          "links": [
+            {
+              "label": "Aurichi, Monteiro and Rodrigues, Question 3.2",
+              "href": "https://arxiv.org/html/2610.02065v1#S3"
+            }
+          ]
+        }
+      ],
+      "posingSources": [
+        {
+          "label": "Aurichi, Monteiro and Rodrigues, Question 3.2",
+          "href": "https://arxiv.org/html/2610.02065v1#S3"
+        }
+      ],
+      "additionalLinks": [
+        {
+          "label": "Kronenberg, Letzter, Pokrovskiy and Yepremyan, v4",
+          "href": "https://arxiv.org/html/2210.11458v4#S7"
+        }
+      ]
+    },
+    {
       "id": "four-part-independent-transversals",
       "title": "Sharp counts of independent transversals on four parts",
       "date": "2026-12-02",
