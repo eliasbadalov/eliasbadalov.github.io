@@ -18,6 +18,150 @@
   },
   "papers": [
     {
+      "id": "ferrers-cutoff-parity",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Cutoff parity for ranks of Ferrers diagrams",
+      "field": "Enumerative combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "Finds the unique smallest fixed-even counterexample across ordinary and strict Ferrers caps, of area 37 with sole admissible cutoff 27.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The four-row theorem covers a ≥ b ≥ c ≥ d &gt; 0 with 4c ≥ 3a and 4d ≥ a+b+c, for the ordinary cap (a,b,c,d) and strict cap (a+3,b+2,c+1,d). The unrestricted either-parity question remains open. The paper credits Zbarsky, Stanton’s tabulation and the earlier Stanley–Zanello odd-cutoff example.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>Exact replays check the ordinary and strict cap counts and bounded four-row examples. The written proof gives the full four-row region.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Cutoff parity for ranks of Ferrers diagrams.” Version 1.0, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Zbarsky",
+          "href": "https://arxiv.org/pdf/1408.3895v4"
+        },
+        {
+          "label": "Stanton",
+          "href": "https://www-users.cse.umn.edu/~stant001/PAPERS/unim.pdf"
+        },
+        {
+          "label": "Stanley and Zanello",
+          "href": "https://math.mit.edu/~rstan/papers/distinctparts.pdf#page=10"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "ferrers-cutoff-parity.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "ferrers-cutoff-parity-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "all-square-flag-three-spheres",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "All-square flag three-spheres through sixteen vertices",
+      "field": "Combinatorial topology",
+      "subject": "Geometry & topology",
+      "summary": "Counts flag PL three-spheres whose edges all lie in induced quadrilaterals. The complete census through sixteen vertices gives 1, 2, 11 and 99 types at orders thirteen through sixteen.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>At seventeen vertices there are three maximum-degree-thirteen types, at γ₂ = 4, 5 and 6, and every type has γ₂ ≤ 13. The full seventeen-vertex census remains open. The paper credits Venturello for the twelve-vertex example, Lai–Wan for its uniqueness and Milizia for the earlier samples. Individual historical sample matches at fifteen and seventeen remain unresolved.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The package includes census and PL certificate checks, the separate degree-thirteen search and the archived complete order-sixteen run.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “All-square flag three-spheres through sixteen vertices.” Version 1.0, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Milizia’s sample census",
+          "href": "https://arxiv.org/html/2409.08336v1#S6.SS6"
+        },
+        {
+          "label": "Venturello",
+          "href": "https://arxiv.org/abs/2203.10003"
+        },
+        {
+          "label": "Lai and Wan",
+          "href": "https://arxiv.org/html/2610.34743v2"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "all-square-flag-three-spheres.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "all-square-flag-three-spheres-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "four-site-damping-entanglement",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "One-copy entanglement of the four-site two-excitation damping resource",
+      "field": "Quantum information",
+      "subject": "Computation & coding",
+      "summary": "Evaluates the one-copy relative entropy of entanglement of Pirandola’s unflagged four-site resource with two input excitations throughout the closed physical parameter square.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The same value is attained over normalized PPT states. In the entangled interior, output-weight conditioning reduces the calculation to two classical relative entropies. The result applies to this fixed resource and one copy.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source checks the tensor and partial-transpose calculations and an exact rational point enclosure. The analytic proof covers the full parameter square.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “One-copy entanglement of the four-site two-excitation damping resource.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Pirandola",
+          "href": "https://arxiv.org/html/2611.29650v1"
+        },
+        {
+          "label": "Barber and Pirandola",
+          "href": "https://arxiv.org/html/2611.33317v1#A2"
+        },
+        {
+          "label": "Khatri, Sharma and Wilde",
+          "href": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.102.012401"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "four-site-damping-entanglement.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "four-site-damping-entanglement-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "bes-twelve-thirteen",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Simultaneous near-quadratic lower bounds for the (15,12) and (16,13) problems",
+      "field": "Extremal hypergraph theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Constructs a single linear tripartite triple system of near-quadratic size at every sufficiently large order, avoiding both twelve edges on at most fifteen vertices and thirteen edges on at most sixteen.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper proves lower bounds for these two parameters on the same host. It credits Erdős–Frankl–Rödl for the questions and Kong–Shangguan–Wang for the construction and avoidance through eleven edges.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>Two independent array counts and exact rational certificates cover 2,772 and 19,764 oriented cases. The proof transfers the exclusions to all sufficiently large prime characteristics.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Simultaneous near-quadratic lower bounds for the (15,12) and (16,13) problems.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Kong, Shangguan and Wang",
+          "href": "https://arxiv.org/html/2611.05261v2"
+        },
+        {
+          "label": "Erdős, Frankl and Rödl",
+          "href": "https://www.renyi.hu/~p_erdos/1986-17.pdf#page=8"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "bes-twelve-thirteen.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "bes-twelve-thirteen-source.zip"
+        }
+      ]
+    },
+    {
       "id": "integer-bier-sphere-realizations",
       "date": "2026-12-02",
       "status": "Preprint",
