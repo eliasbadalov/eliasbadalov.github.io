@@ -18,6 +18,216 @@
   },
   "papers": [
     {
+      "id": "integer-bier-sphere-realizations",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Integer realizations of Bier spheres from sections of deformed cubes",
+      "field": "Discrete geometry",
+      "subject": "Geometry & topology",
+      "summary": "Gives explicit integer coordinates for a weighted eight-label Bier sphere and an even-label parity family through sections and polarity of deformed cubes.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The six-label parity member occurs in Holleben–Yang’s Example 3.5. The contribution is the coordinate construction and the stated distinctions from their reported samples. The obstruction and realization-space consequence use their criterion.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The package checks the finite coordinate and face-count certificates.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Integer realizations of Bier spheres from sections of deformed cubes.” Version 1.0, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Holleben and Yang",
+          "href": "https://arxiv.org/html/2608.07233v1"
+        },
+        {
+          "label": "Björner et al.",
+          "href": "https://arxiv.org/abs/math/0311356"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "integer-bier-sphere-realizations.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "integer-bier-sphere-realizations-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "prescribed-label-information-bottleneck",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "The exact alphabet loss of the information bottleneck at a prescribed label marginal",
+      "field": "Information theory",
+      "subject": "Computation & coding",
+      "summary": "Determines the sharp high-resolution worst-case relevance loss when the output is limited to m letters at a prescribed label marginal while preserving the rate constraint.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The finite observation alphabet may grow with m, and quantizers may be chosen separately for each source. The paper identifies the necessary limiting worst posterior law and proves strict concavity of the coefficient on each positive support. It credits earlier exponent, coarsening and quantization results.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source package includes finite checks for the coefficient and its marginal consequences. The asymptotic result is proved in the paper.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The exact alphabet loss of the information bottleneck at a prescribed label marginal.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Hirche and Winter",
+          "href": "https://arxiv.org/html/2611.30697v1"
+        },
+        {
+          "label": "Adler, Tang and Polyanskiy",
+          "href": "https://arxiv.org/html/2205.03752v3"
+        },
+        {
+          "label": "Iacobelli",
+          "href": "https://arxiv.org/abs/1412.4026"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "prescribed-label-information-bottleneck.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "prescribed-label-information-bottleneck-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "zero-forcing-strip-cube-refinements",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Poisson limits on fixed strips and additive bounds on the hypercube",
+      "field": "Random graph processes",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Gives the ordinary zero-forcing Poisson curve, error bound and median on every fixed connected strip cross-section, with separate additive bounds for the hypercube.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper credits the earlier localization, rectangle and first-order cube results, and Kim–Kim–Lee’s deterministic minimum. The two cube bounds concern two-round sufficient density and failure of eventual spanning, respectively. The second term of the cube threshold remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The finite-catalogue replay reproduces four fixed-strip constants, including 10,485 for P₄ and 145 for K₃.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Poisson limits on fixed strips and additive bounds on the hypercube.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Earlier zero-forcing paper",
+          "href": "https://doi.org/10.6084/m9.figshare.35185471.v1"
+        },
+        {
+          "label": "Kim, Kim and Lee",
+          "href": "https://arxiv.org/html/2611.13244v2#S6"
+        },
+        {
+          "label": "Curtis et al.",
+          "href": "https://arxiv.org/abs/2208.12899"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "zero-forcing-strip-cube-refinements.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "zero-forcing-strip-cube-refinements-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "degree-four-coupon-nondivisible",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Extremal four-regular graph coupon collectors at nondivisible orders",
+      "field": "Graph theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Classifies the unique simple four-regular expectation maximizer at sufficiently large order in each of the seven nonzero residues modulo eight.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Each maximizer is a union of copies of K₄,₄ and one residue-specific graph on at most twelve vertices. The first valid order in each residue remains undetermined. The paper credits Alon, Deng–Wang and the earlier divisible-order theorem.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The bundled exact calculation compares the four leading survival coefficients for the residual candidates.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Extremal four-regular graph coupon collectors at nondivisible orders.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Alon",
+          "href": "https://web.math.princeton.edu/~nalon/PDFS/extremalII1.pdf#page=12"
+        },
+        {
+          "label": "Deng and Wang",
+          "href": "https://arxiv.org/html/2611.11345v1"
+        },
+        {
+          "label": "Divisible-order result",
+          "href": "https://eliasbadalov.github.io/graph-coupon-extremizers.html"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "degree-four-coupon-nondivisible.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "degree-four-coupon-nondivisible-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "three-factor-lz77",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Edit sensitivity of three-factor LZ77 strings",
+      "field": "String algorithms",
+      "subject": "Computation & coding",
+      "summary": "Gives exact worst-case output factor counts after two through eight edits of a three-factor LZ77 input, with bounds of 25 and 26 at nine edits.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The parser is self-referencing, with a longest copy followed by one symbol and no appended marker. Insertions, deletions and substitutions are allowed over any finite alphabet. The paper credits Inenaga’s general bound and the earlier single-edit result.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source package checks eight witnesses and independently parses the seven exact endpoints.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Edit sensitivity of three-factor LZ77 strings.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Inenaga",
+          "href": "https://arxiv.org/html/2611.39263v1"
+        },
+        {
+          "label": "Akagi, Funakoshi and Inenaga",
+          "href": "https://arxiv.org/abs/2107.08615v6"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "three-factor-lz77.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "three-factor-lz77-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "twelve-point-sum-product",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Sharp sum and product bounds for twelve positive integers with small doubling",
+      "field": "Additive combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "For twelve positive integers, at most 33 pair sums force at least 45 pair products, and at most 33 pair products force at least 55 pair sums. Both bounds are sharp.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The result concerns the two constrained minima and the exact product minimum of 50 for two disjoint arithmetic progressions with a common step. It uses the credited Freiman and Antis et al. inverse results. The unrestricted value SP(12) remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The package replays the finite rational collision calculation and the exact witnesses.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Sharp sum and product bounds for twelve positive integers with small doubling.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Antis et al.",
+          "href": "https://arxiv.org/pdf/2601.21828v3"
+        },
+        {
+          "label": "Clevenger et al.",
+          "href": "https://arxiv.org/pdf/2307.06874v2"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "twelve-point-sum-product.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "twelve-point-sum-product-source.zip"
+        }
+      ]
+    },
+    {
       "id": "tilted-bernoulli-fibres",
       "date": "2026-12-02",
       "status": "Preprint",
