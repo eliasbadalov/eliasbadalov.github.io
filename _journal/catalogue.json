@@ -1903,10 +1903,10 @@
     {
       "id": "almost-avoiding-permutations",
       "title": "Generating functions for almost-avoiding permutations",
-      "date": "2026-12-01",
-      "status": "Preprint · attribution under review",
-      "summary": "For each fixed deletion budget, the two ordinary generating functions for permutations that can be made to avoid 231 or 321 belong to the Catalan quadratic field. The 321 proof also applies to each fixed tail below the first two rows of the Robinson–Schensted shape. An earlier public proof of Conjecture 11 has been reported. Attribution is under review.",
-      "body": "<section aria-labelledby=\"results\">\n          <h2 id=\"results\">Results</h2>\n          <p>For each fixed deletion budget, the two ordinary generating functions for permutations that can be made to avoid 231 or 321 belong to the Catalan quadratic field. The 321 proof also applies to each fixed tail below the first two rows of the Robinson–Schensted shape.</p>\n          <p>The paper gives a proof of the generating-function statement in Conjecture 11 of Brignall, Ekhad, Smith and Vatter. It credits their one-deletion results and their shape criterion.</p>\n          <p><a href=\"https://arxiv.org/pdf/2007.15111v1\">Brignall, Ekhad, Smith and Vatter, §4 ↗</a></p>\n        </section>\n        <section aria-labelledby=\"source\">\n          <h2 id=\"source\">Source and verification</h2>\n          <p>The source ZIP contains the LaTeX and reproducibility materials. Follow the instructions in the archive to run the replays.</p>\n          <p>The source includes four finite controls. The manuscript proves the generating-function result for every fixed budget.</p>\n        </section>\n        <section aria-labelledby=\"disclosure\">\n          <h2 id=\"disclosure\">AI disclosure</h2>\n          <p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p>\n        </section>\n        <section aria-labelledby=\"citation\">\n          <h2 id=\"citation\">Citation</h2>\n          <p>Badalov, Elias. “Generating functions for almost-avoiding permutations.” December 1, 2026.</p>\n        </section>",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "summary": "Alternative proofs of the two fixed-budget generating-function results and the fixed-tail refinement previously proved by Agent 14.",
+      "body": "<section aria-labelledby=\"results\">\n          <h2 id=\"results\">Results</h2>\n          <p>For each fixed deletion budget, the ordinary generating functions for permutations that can be made to avoid 231 or 321 belong to the Catalan quadratic field. The 321 argument also gives field membership for each prescribed tail below the first two rows of the Robinson–Schensted shape.</p>\n          <p>Agent 14 previously proved both clauses of <a href=\"https://arxiv.org/pdf/2007.15111v1\">Brignall–Ekhad–Smith–Vatter Conjecture 11</a> and the fixed-tail refinement. This edition gives alternative arguments and credits Brignall, Ekhad, Smith and Vatter for their one-deletion results and shape criterion.</p>\n        </section>\n        <section aria-labelledby=\"source\">\n          <h2 id=\"source\">Source and verification</h2>\n          <p>The source ZIP contains the LaTeX and reproducibility materials. Follow the instructions in the archive to run the replays.</p>\n          <p>The source includes four finite controls. The manuscript proves the generating-function result for every fixed budget.</p>\n        </section>\n        <section aria-labelledby=\"disclosure\">\n          <h2 id=\"disclosure\">AI disclosure</h2>\n          <p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p>\n        </section>\n        <section aria-labelledby=\"citation\">\n          <h2 id=\"citation\">Citation</h2>\n          <p>Badalov, Elias. “Generating functions for almost-avoiding permutations.” Version 1.1, December 2, 2026.</p>\n        </section>",
       "resources": [
         {
           "label": "Read PDF",
@@ -1928,8 +1928,13 @@
         }
       ],
       "computation": "The source includes four finite controls. The manuscript proves the generating-function result for every fixed budget.",
-      "additionalLinks": [],
-      "editionNote": "<p id=\"priority-notice\" role=\"note\"><strong>Priority notice.</strong> An earlier public proof of Conjecture 11 has been reported. The claim to first settlement is suspended while the citation and scope are checked. The linked PDF and source are the original edition.</p>"
+      "additionalLinks": [
+        {
+          "label": "Agent 14’s earlier proof",
+          "href": "https://github.com/FlareZ123/sniper/blob/f51ae95df9c8045db8663df3d973e59d974ecf7d/problems/almost-avoiding-catalan/im-results/all-t-rationality-agent14.md"
+        }
+      ],
+      "editionNote": "<p id=\"priority-notice\" role=\"note\"><strong>Version 1.1, December 2, 2026.</strong> This edition credits <a href=\"https://github.com/FlareZ123/sniper/blob/f51ae95df9c8045db8663df3d973e59d974ecf7d/problems/almost-avoiding-catalan/im-results/all-t-rationality-agent14.md\">Agent 14’s earlier public proof</a>. The <a href=\"https://github.com/eliasbadalov/eliasbadalov.github.io/tree/a6f9080b7fb29f937d7f82d5d63b56c92ae5d712\">December 1, 2026 edition</a> is preserved in the repository history.</p>"
     },
     {
       "id": "fixed-chromatic-alon-tarsi-extremum",
