@@ -18,6 +18,35 @@
   },
   "papers": [
     {
+      "id": "fixed-orbit-first-order-rigidity",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "First-order rigidity in projective orbits of polytopes with two covering faces on each three-face",
+      "field": "Polytope theory",
+      "subject": "Geometry & topology",
+      "summary": "For any fixed full-dimensional convex polytope of dimension at least three, a generic admissible projective image is first-order rigid for squared edge lengths and facet coplanarity if the vertices of every three-face are covered by two disjoint nonempty proper faces.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The hypothesis applies to every realization of a combinatorial type admitting a zero–one realization. In dimension three it applies to the whole polytope. The paper credits Adrian-Himmelmann, Schulze and Winter for the fixed-orbit question and higher-dimensional reduction. The general fixed-orbit conjecture remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>Two Node.js controls check the stated examples and limiting rigidity ranks. The manuscript proves the generic result for the stated face condition.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “First-order rigidity in projective orbits of polytopes with two covering faces on each three-face.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Adrian-Himmelmann, Schulze and Winter, §6.1",
+          "href": "https://arxiv.org/html/2505.00874v3#S6.SS1"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "fixed-orbit-first-order-rigidity.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "fixed-orbit-first-order-rigidity-source.zip"
+        }
+      ]
+    },
+    {
       "id": "highly-connected-orientations",
       "date": "2026-12-02",
       "status": "Preprint",
