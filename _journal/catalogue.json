@@ -18,6 +18,43 @@
   },
   "papers": [
     {
+      "id": "equitable-cycle-decompositions-length-156",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Equitably two-colourable cycle decompositions of length 156",
+      "field": "Graph decompositions",
+      "subject": "Combinatorics & designs",
+      "summary": "Determines exactly when the complete graph on even v ≥ 156 vertices minus a perfect matching decomposes into 156-cycles that each have 78 vertices of each colour under one colouring.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The existence condition is that 156 divides v(v−2)/2. Two constructions are given at each residual order, 182 and 260. The paper credits the Burgess–Merola transfer and records that oral priority for those two orders remains unresolved. It also gives the printed five-phase family.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The exact certificate checks that the finite base decompositions use each permitted edge once, have the required lengths and are balanced.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Equitably two-colourable cycle decompositions of length 156.” Version 1.1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Burgess and Merola, even cycle systems",
+          "href": "https://ajc.maths.uq.edu.au/pdf/79/ajc_v79_p437.pdf"
+        },
+        {
+          "label": "Burgess and Merola, Conjecture 4.2",
+          "href": "https://arxiv.org/abs/2309.15628v2"
+        },
+        {
+          "label": "2022 workshop abstract",
+          "href": "https://web.math.pmf.unizg.hr/acco/ccw/CCW_book_of_abstracts.pdf#page=40"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "equitable-cycle-decompositions-length-156.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "equitable-cycle-decompositions-length-156-source.zip"
+        }
+      ]
+    },
+    {
       "id": "seven-antipodal-points-illumination",
       "date": "2026-12-02",
       "status": "Preprint",
