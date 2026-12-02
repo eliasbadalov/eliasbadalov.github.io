@@ -18,6 +18,39 @@
   },
   "papers": [
     {
+      "id": "mogami-nuclei-constructions",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Mogami constructions for three nontrivial nuclei",
+      "field": "Combinatorial topology",
+      "subject": "Geometry & topology",
+      "summary": "Gives explicit incident-triangle Mogami constructions for the three Durhuus–Pavelka nuclei with 35, 37 and 37 tetrahedra. Each is a triangulated three-ball with every vertex on the boundary, and none is locally constructible.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The three examples contradict the stated all-boundary-vertex assertions in Benedetti under the incident-triangle definition. The paper credits the earlier balls and knot types. The reduced Bing-house comparison remains open and no broader historical priority is claimed.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The replays check the occurrence-class gluings, facet lists, collapse certificates and the finite spanning-edge controls.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Mogami constructions for three nontrivial nuclei.” Version 1.0, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Durhuus–Pavelka, §6",
+          "href": "https://arxiv.org/html/2611.16518v1#S6"
+        },
+        {
+          "label": "Benedetti, journal text",
+          "href": "https://inspirehep.net/files/bf1e2d33ddf531b358f02cc467f4b891"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "mogami-nuclei-constructions.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "mogami-nuclei-constructions-source.zip"
+        }
+      ]
+    },
+    {
       "id": "nonsmooth-ellipse-rigidity",
       "date": "2026-12-02",
       "status": "Preprint",
@@ -173,8 +206,21 @@
       "title": "Prime-power rows of the Carnevale–Voll signed binomial sum",
       "field": "Number theory",
       "subject": "Algebra & combinatorics",
-      "summary": "Gives a finite truncated-logarithm criterion for nonvanishing on every row n = pʳ for p ≥ 7, verified at eleven primes through 97. This edition also gives the stated base-five residue table modulo 125.",
-      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The near-diagonal congruences include a central binomial prefactor. The base-five table treats the stated two remaining second digits. Three exceptional prefixes give the printed lower valuation in the larger-exponent branch. The general nonvanishing conjecture remains open, and the priority of the digit refinements is provisional.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>Three exact programs check the row criterion and the modulo-25 and modulo-125 tables.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Prime-power rows of the Carnevale–Voll signed binomial sum.” Version 1.1, December 2, 2026.</p></section>",
+      "summary": "Gives a finite criterion for nonvanishing on every prime-power row at eleven primes through 97, and refines the stated base-five residue tables through modulus 625.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The new table concerns gaps beginning 321, 342 or 344 in base five. Nonzero cells give the exact valuation, and zero cells give the stated lower valuation. Habsieger’s small-gap nonvanishing includes gap 97. The added conclusion there is the valuation. Priority for the new precision is provisional and the unrestricted conjecture remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>Five exact controls check the retained criteria, the digit tables and selected original signed sums.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Prime-power rows of the Carnevale–Voll signed binomial sum.” Version 1.2, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Carnevale–Voll",
+          "href": "https://arxiv.org/abs/1607.01292"
+        },
+        {
+          "label": "Habsieger, Proposition 8",
+          "href": "https://cs.uwaterloo.ca/journals/JIS/VOL23/Habsieger/habs3.pdf#page=4"
+        }
+      ],
       "resources": [
         {
           "label": "Read PDF",
@@ -185,23 +231,7 @@
           "href": "carnevale-voll-prime-power-rows-source.zip"
         }
       ],
-      "kind": "Scoped result",
-      "settlements": [],
-      "posingSources": [],
-      "additionalLinks": [
-        {
-          "label": "Carnevale–Voll",
-          "href": "https://arxiv.org/abs/1607.01292"
-        },
-        {
-          "label": "Habsieger",
-          "href": "https://cs.uwaterloo.ca/journals/JIS/VOL23/Habsieger/habs3.pdf"
-        },
-        {
-          "label": "Mattarei–Tauraso",
-          "href": "https://arxiv.org/abs/1703.02322"
-        }
-      ]
+      "editionNote": "<p id=\"edition-history\"><strong>Version 1.2.</strong> The earlier <a href=\"https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-carnevale-voll-prime-power-rows-v1.1\">immutable version 1.1 release</a> remains available.</p>"
     },
     {
       "id": "white-cubic-binary-matroid-fibres",
