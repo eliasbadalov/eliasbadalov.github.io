@@ -18,6 +18,43 @@
   },
   "papers": [
     {
+      "id": "one-vacancy-triangular-disc-packing",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "A fourteen-centre lower bound for rearranging the triangular disc packing with one vacancy",
+      "field": "Discrete geometry",
+      "subject": "Geometry & convexity",
+      "summary": "Proves that a noncongruent finite rearrangement after one vacancy in the Euclidean triangular disc packing must place at least fourteen final centres off the lattice, allowing arbitrary displacements.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Goel’s structural reduction excludes at most eight off-lattice centres, and the paper excludes nine through thirteen. It credits Bezdek and Fejes Tóth for the earlier hyperbolic work and the Euclidean question. The unrestricted one-vacancy problem remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The portable certificate checks exact dyadic distance exclusions, including all 2,106 designated cases at thirteen centres.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A fourteen-centre lower bound for rearranging the triangular disc packing with one vacancy.” Version 1.1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Goel, expanded v1",
+          "href": "https://hexagonmath.org/pdf/2611.01143v1"
+        },
+        {
+          "label": "Bezdek, original article",
+          "href": "https://real-j.mtak.hu/5480/1/StudScientMath_14.pdf#page=209"
+        },
+        {
+          "label": "Fejes Tóth, Problem 1",
+          "href": "https://real-j.mtak.hu/5481/1/StudScientMath_15.pdf#page=306"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "one-vacancy-triangular-disc-packing.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "one-vacancy-triangular-disc-packing-source.zip"
+        }
+      ]
+    },
+    {
       "id": "equitable-cycle-decompositions-length-156",
       "date": "2026-12-02",
       "status": "Preprint",
