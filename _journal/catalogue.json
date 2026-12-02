@@ -18,6 +18,39 @@
   },
   "papers": [
     {
+      "id": "two-primitive-four-factor-exponent",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "The critical exponent for 2-primitive sets with at most four prime factors",
+      "field": "Number theory",
+      "subject": "Number theory",
+      "summary": "Proves that the critical exponent is 1/2 for 2-primitive sets in which each member has at most four prime factors, counted with multiplicity.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>For a finite set in this class, the sum of inverse square roots of its members is at most the corresponding sum over its support primes, with equality exactly for sets of primes. The paper credits Chan, Lichtman and Pomerance for the weighted lower obstruction. The unrestricted endpoint remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source package checks the prime budgets through 100,000 and the rational tail bound. These checks support the allocation argument in the paper.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The critical exponent for 2-primitive sets with at most four prime factors.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Chan, Lichtman and Pomerance, earlier upper bound",
+          "href": "https://math.dartmouth.edu/~carlp/2_primitive_arXiv.pdf"
+        },
+        {
+          "label": "Chan, Lichtman and Pomerance, weighted lower obstruction",
+          "href": "https://math.dartmouth.edu/~carlp/4695pomerance.pdf#page=3"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "two-primitive-four-factor-exponent.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "two-primitive-four-factor-exponent-source.zip"
+        }
+      ]
+    },
+    {
       "id": "fixed-group-sumset-intersection-spectra",
       "date": "2026-12-02",
       "status": "Preprint",
