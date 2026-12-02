@@ -18,6 +18,39 @@
   },
   "papers": [
     {
+      "id": "tilted-bernoulli-fibres",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Tilted Bernoulli fibres and the sparse equal-row approximation",
+      "field": "Probability",
+      "subject": "Probability & analysis",
+      "summary": "Derives explicit bounds for DeSalvo’s Bessel and hyper-Bessel approximations after a fibre-preserving tilt of independent Bernoulli row totals conditioned on prescribed differences.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The sparse equal-row limit is φ(1)p+o(p) for the Conway–Maxwell–Poisson parameter (cp)ʳ under p→0 and cp/r→∞, including varying r. A centred geometric example exhibits the failure of a variance-only increment bound for general log-concave differences. The paper credits DeSalvo’s comparison and coupling machinery.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The packaged replay checks the finite two- and three-row constants and selected numerical sparse-limit examples.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Tilted Bernoulli fibres and the sparse equal-row approximation.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "DeSalvo v2",
+          "href": "https://arxiv.org/html/2611.00263v2"
+        },
+        {
+          "label": "Daly–Gaunt",
+          "href": "https://alea.impa.br/articles/v13/13-25.pdf"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "tilted-bernoulli-fibres.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "tilted-bernoulli-fibres-source.zip"
+        }
+      ]
+    },
+    {
       "id": "prescribed-fivefold-tetrahedron-boundaries",
       "date": "2026-12-02",
       "status": "Preprint",
