@@ -18,6 +18,97 @@
   },
   "papers": [
     {
+      "id": "nonsmooth-ellipse-rigidity",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Ellipse rigidity for strictly convex boundaries with commuting conjugate chords",
+      "field": "Convex geometry",
+      "subject": "Geometry & topology",
+      "summary": "Proves ellipse rigidity for a compact strictly convex planar boundary when the two chord involutions commute for every conjugate pair, with no regularity assumed.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Transverse averaging gains regularity in the nonsymmetric case. The proof uses Goel’s corner-removal and central-symmetry results and his smooth rigidity theorem. The paper credits his question and graph composition.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The finite replay checks the sign identities for a singular continuous measure.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Ellipse rigidity for strictly convex boundaries with commuting conjugate chords.” Version 1.0, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Goel, focused v2",
+          "href": "https://hexagonmath.org/pdf/2611.01481v2"
+        },
+        {
+          "label": "Goel, expanded v2",
+          "href": "https://hexagonmath.org/pdf/2611.01480v2"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "nonsmooth-ellipse-rigidity.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "nonsmooth-ellipse-rigidity-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "lattice-hardy-heat-limit-dimension-nine",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "The heat limit at the sharp lattice Hardy coupling in dimension nine",
+      "field": "Analysis",
+      "subject": "Probability & analysis",
+      "summary": "For the nearest-neighbour lattice in dimension nine with a single centred Dirichlet puncture, the sampled sharp Hardy coupling selects the Krein extension in the continuum radial channel.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The heat operators converge strongly for compatible centred-cell data, uniformly over nonnegative times. The paper credits Lizama’s endpoint formulation and all-time argument and the prior half-line domain classification.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>An exact integer replay certifies the interior inequalities used with the exterior estimate.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The heat limit at the sharp lattice Hardy coupling in dimension nine.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Lizama, sharp-coupling endpoint",
+          "href": "https://arxiv.org/html/2611.35379v1#S4.SS5"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "lattice-hardy-heat-limit-dimension-nine.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "lattice-hardy-heat-limit-dimension-nine-source.zip"
+        }
+      ]
+    },
+    {
+      "id": "divisible-additive-code-length-spectra",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Two length spectra for divisible additive codes",
+      "field": "Coding theory",
+      "subject": "Computation & coding",
+      "summary": "Determines the complete minimal length generators for faithful binary-linear codes over alphabets of sizes 64 and 128 with weight divisors 256 and 512, respectively.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The two joint packings in Kurz’s construction supply lengths 1297 and 1299 over the 64-symbol alphabet and 2577 and 2579 over the 128-symbol alphabet. The cutoff applies to the binary packing criterion. Full projection onto each coordinate is required.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>Three exact replays reconstruct the packings and check coordinate ranks and weight counts.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Two length spectra for divisible additive codes.” Version 1, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [
+        {
+          "label": "Kurz, Proposition B.6",
+          "href": "https://arxiv.org/html/2611.41770v1"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "divisible-additive-code-length-spectra.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "divisible-additive-code-length-spectra-source.zip"
+        }
+      ]
+    },
+    {
       "id": "fixed-orbit-first-order-rigidity",
       "date": "2026-12-02",
       "status": "Preprint",
