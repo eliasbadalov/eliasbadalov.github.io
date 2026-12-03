@@ -22,6 +22,62 @@
   },
   "papers": [
     {
+      "id": "concave-phylogenetic-greedoid-linkages",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Linkages and field-size bounds for concave phylogenetic greedoids",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "Addresses Grinberg–Liber arXiv v1 Question 6.2 with a Gaussian-elimination representation over every field of size at least 2ⁿ and an explicit directed prefix network in Schrijver’s linking-system model.",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper credits Schrijver’s sufficiently-large-field representation theorem, Grinberg–Liber’s rational result, and the earlier Bhargava-setting results. The sharp field-size threshold and Question 6.1 in the book’s formalism are outside the stated result.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Linkages and field-size bounds for concave phylogenetic greedoids.” v1, December 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "concave-phylogenetic-greedoid-linkages.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "concave-phylogenetic-greedoid-linkages-source.zip"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-concave-phylogenetic-greedoid-linkages-v1"
+        }
+      ]
+    },
+    {
+      "id": "anisotropic-cheeger-attainment-disk",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Attainment for anisotropic Cheeger optimization and polygonal comparisons on the disk",
+      "field": "Analysis & spectral theory",
+      "subject": "Analysis & spectral theory",
+      "summary": "Proves attainment over origin-symmetric convex anisotropies on a fixed bounded open set. On the disk, the square is optimal among symmetric parallelograms, and every regular polygon with an even side count of at least six has a strictly better centrally symmetric competitor of the same side count.",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper credits Parini–Saracco for prior planar attainment and the regular-family comparison, and Kawohl–Novaga for the planar Cheeger formula. The unrestricted square question and exact-side minimizer existence and identity remain open.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Attainment for anisotropic Cheeger optimization and polygonal comparisons on the disk.” v1.1, December 2026.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "anisotropic-cheeger-attainment-disk.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "anisotropic-cheeger-attainment-disk-source.zip"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-anisotropic-cheeger-attainment-disk-v1.1"
+        }
+      ]
+    },
+    {
       "id": "connector-ramsey-two-two",
       "date": "2026-12-03",
       "status": "Preprint",
