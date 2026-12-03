@@ -7669,15 +7669,19 @@
       "resources": [
         {
           "label": "Read PDF",
-          "href": "https://ndownloader.figshare.com/files/72086179"
+          "href": "five-convex-cells-dimension.pdf"
         },
         {
-          "label": "Source and census ZIP",
-          "href": "https://ndownloader.figshare.com/files/72086182"
+          "label": "Source ZIP",
+          "href": "five-convex-cells-dimension-source.zip"
         },
         {
           "label": "Figshare preprint",
           "href": "https://doi.org/10.6084/m9.figshare.35169973.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-five-convex-cells-dimension-figshare-v1"
         }
       ],
       "settlements": [],
@@ -9399,16 +9403,20 @@
       "body": "<section aria-labelledby=\"result\">\n          <h2 id=\"result\">Result</h2>\n          <p>The paper answers Mansour, Skogman and Smith’s Question 5.2 with a finite binomial formula and an explicit generating function. It also determines the exponential growth rate and the leading constant.</p>\n        </section>\n        <section aria-labelledby=\"source\">\n          <h2 id=\"source\">Source and verification</h2>\n          <p>The source ZIP includes the LaTeX, three Python replay scripts and a README with commands. The scripts check the enumeration against the published data and certify a numerical interval for the asymptotic constant.</p>\n        </section>\n        <section aria-labelledby=\"citation\">\n          <h2 id=\"citation\">Citation</h2>\n          <p>Badalov, Elias. “Enumeration and asymptotics of pop-stack-sortable inversion sequences.” November 29, 2026.</p>\n        </section>",
       "resources": [
         {
-          "label": "PDF",
+          "label": "Read PDF",
           "href": "pop-stack.pdf"
         },
         {
-          "label": "Source and verifier",
+          "label": "Source ZIP",
           "href": "pop-stack-source.zip"
         },
         {
-          "label": "Figshare",
+          "label": "Figshare preprint",
           "href": "https://doi.org/10.6084/m9.figshare.35152969.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-pop-stack-figshare-v1"
         }
       ],
       "field": "Enumerative combinatorics",
