@@ -22,6 +22,902 @@
   },
   "papers": [
     {
+      "id": "connector-ramsey-two-two",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "The connector Ramsey number R₂³(2, 2) = 9",
+      "field": "Graphs & Ramsey theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Proves the connector Ramsey number R₂³(2,2)=9. The lower bound uses the credited Fano construction and the upper bound uses the exact order-nine searches with a written reduction to the seeded overlaps. The manuscript credits Keevash–Michaeli and Polcyn–Ruciński. Historical firstness remains unconfirmed.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves the connector Ramsey number R₂³(2,2)=9. The lower bound uses the credited Fano construction and the upper bound uses the exact order-nine searches with a written reduction to the seeded overlaps. The manuscript credits Keevash–Michaeli and Polcyn–Ruciński. Historical firstness remains unconfirmed.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The connector Ramsey number R₂³(2, 2) = 9.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "connector-ramsey-two-two.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "connector-ramsey-two-two-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35202307.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-connector-ramsey-two-two-v1"
+        }
+      ]
+    },
+    {
+      "id": "small-list-decoding-thresholds",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Exact small-list decoding thresholds for random linear codes",
+      "field": "Computation & coding",
+      "subject": "Computation & coding",
+      "summary": "Gives the stated exact Hamming list-decoding thresholds at fixed cap two over a fixed field and fixed cap three over the binary field for uniform random linear codes of prescribed dimension. For strictly smaller rates it rules out average-radius failure with high probability. For strictly larger rates it gives a witness for ordinary Hamming failure. The critical rates are outside the result. The previous binary three-word result and earlier below-threshold bounds retain their credit. Historical priority for the remaining directions is provisional.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives the stated exact Hamming list-decoding thresholds at fixed cap two over a fixed field and fixed cap three over the binary field for uniform random linear codes of prescribed dimension. For strictly smaller rates it rules out average-radius failure with high probability. For strictly larger rates it gives a witness for ordinary Hamming failure. The critical rates are outside the result. The previous binary three-word result and earlier below-threshold bounds retain their credit. Historical priority for the remaining directions is provisional.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Exact small-list decoding thresholds for random linear codes.” v1.0. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "small-list-decoding-thresholds.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "small-list-decoding-thresholds-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35202322.v1"
+        },
+        {
+          "label": "GitHub release v1.0",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-small-list-decoding-thresholds-v1.0"
+        }
+      ]
+    },
+    {
+      "id": "tree-odd-cycle-ramsey-diameter-five",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Odd-cycle Ramsey numbers for trees of diameter at most five",
+      "field": "Graphs & Ramsey theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "For a tree T of order n at least three and diameter at most five with smaller bipartition size s, proves R(T,Cₘ)=max(2n−1,m+s−1) for every odd m at least three. The paper credits Piguet–Stein and Lin–You. It identifies Lawrence’s preliminary report bibliographically. The statement of that report and historical star-case priority remain unresolved, as does the unrestricted finite threshold.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>For a tree T of order n at least three and diameter at most five with smaller bipartition size s, proves R(T,Cₘ)=max(2n−1,m+s−1) for every odd m at least three. The paper credits Piguet–Stein and Lin–You. It identifies Lawrence’s preliminary report bibliographically. The statement of that report and historical star-case priority remain unresolved, as does the unrestricted finite threshold.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Odd-cycle Ramsey numbers for trees of diameter at most five.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "tree-odd-cycle-ramsey-diameter-five.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "tree-odd-cycle-ramsey-diameter-five-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35202334.v2"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-tree-odd-cycle-ramsey-diameter-five-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "brownian-energy-process-weighted-blocks",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Spectrum and spectral gap of the Brownian energy process on weighted blocks",
+      "field": "Probability & analysis",
+      "subject": "Probability & analysis",
+      "summary": "Gives an exact-degree spectrum and a connected filtration-gap formula for the Brownian energy process on the stated weighted block graphs. The manuscript gives a direct proof in this setting, relates it to the earlier Casimir and positive-series machinery, and excludes a proper weighted module in a vertex-minimal counterexample. Degree-two equality for arbitrary graphs remains open. Historical coverage of earlier graph-gap results is incomplete.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives an exact-degree spectrum and a connected filtration-gap formula for the Brownian energy process on the stated weighted block graphs. The manuscript gives a direct proof in this setting, relates it to the earlier Casimir and positive-series machinery, and excludes a proper weighted module in a vertex-minimal counterexample. Degree-two equality for arbitrary graphs remains open. Historical coverage of earlier graph-gap results is incomplete.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Spectrum and spectral gap of the Brownian energy process on weighted blocks.” v1.0. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "brownian-energy-process-weighted-blocks.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "brownian-energy-process-weighted-blocks-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35202355.v1"
+        },
+        {
+          "label": "GitHub release v1.0",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-brownian-energy-process-weighted-blocks-v1.0"
+        }
+      ]
+    },
+    {
+      "id": "weak-k5-saturation-rigidity",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Weak K5-saturation and rigidity at every general-position placement in dimension three",
+      "field": "Graphs & Ramsey theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Gives the dimension-three converse for minimally 3-rigid graphs on at least four vertices at all real general-position placements, and the restricted closure identity on the fixed vertex set. This edition credits White–Whiteley for the generic pure condition and octahedral example, Dubin–Peled for the conjecture and separator sum, and Izmestiev for projective invariance. Historical firstness remains provisional.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives the dimension-three converse for minimally 3-rigid graphs on at least four vertices at all real general-position placements, and the restricted closure identity on the fixed vertex set. This edition credits White–Whiteley for the generic pure condition and octahedral example, Dubin–Peled for the conjecture and separator sum, and Izmestiev for projective invariance. Historical firstness remains provisional.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Weak K5-saturation and rigidity at every general-position placement in dimension three.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "weak-k5-saturation-rigidity.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "weak-k5-saturation-rigidity-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35202376.v2"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-weak-k5-saturation-rigidity-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "polya-perpendicular-segment-tetrahedral-rods",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "The Pólya product for perpendicular-segment tetrahedral rods",
+      "field": "Geometry & convexity",
+      "subject": "Geometry & convexity",
+      "summary": "For rods obtained by compressing tetrahedra with a fixed positive pair of perpendicular end-segment lengths, proves a strict limiting bound above π²/40 with sharp infimum π²/40. The paper gives the small-ratio correction and a separate sufficient sectional inradius criterion. Eventual strictness applies to each fixed pair with the stated margin. Historical priority remains provisional.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>For rods obtained by compressing tetrahedra with a fixed positive pair of perpendicular end-segment lengths, proves a strict limiting bound above π²/40 with sharp infimum π²/40. The paper gives the small-ratio correction and a separate sufficient sectional inradius criterion. Eventual strictness applies to each fixed pair with the stated margin. Historical priority remains provisional.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The Pólya product for perpendicular-segment tetrahedral rods.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "polya-perpendicular-segment-tetrahedral-rods.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "polya-perpendicular-segment-tetrahedral-rods-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35202391.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-polya-perpendicular-segment-tetrahedral-rods-v1"
+        }
+      ]
+    },
+    {
+      "id": "log-sobolev-rhombic-tori",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Sharp log-Sobolev equality for a range of rhombic tori",
+      "field": "Analysis & spectral theory",
+      "subject": "Analysis & spectral theory",
+      "summary": "Gives sharp equality for the stated range through shear 4/25, strictness for 1/√10",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives sharp equality for the stated range through shear 4/25, strictness for 1/√10</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Sharp log-Sobolev equality for a range of rhombic tori.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "log-sobolev-rhombic-tori.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "log-sobolev-rhombic-tori-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35202748.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-log-sobolev-rhombic-tori-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "rank-five-hyperplane-packing",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Sharp hyperplane packing in a rank-five one-point extension",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "A separate addendum giving the sharp hyperplane packing bound in the specified rank-five one-point extension class and positivity of the first determinant of the ordinary, unnormalized inverse Kazhdan–Lusztig polynomial in that class. The general representable rank-five first-index question remains open.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>A separate addendum giving the sharp hyperplane packing bound in the specified rank-five one-point extension class and positivity of the first determinant of the ordinary, unnormalized inverse Kazhdan–Lusztig polynomial in that class. The general representable rank-five first-index question remains open.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Sharp hyperplane packing in a rank-five one-point extension.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "rank-five-hyperplane-packing.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "rank-five-hyperplane-packing-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35202751.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-rank-five-hyperplane-packing-v1"
+        }
+      ]
+    },
+    {
+      "id": "large-interval-dirichlet-gaps",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Large-interval Dirichlet gaps for compact barriers and unequal power tails",
+      "field": "Analysis & spectral theory",
+      "subject": "Analysis & spectral theory",
+      "summary": "Gives the large-interval Dirichlet gap laws under the printed compact-barrier and unequal nonnegative power-tail hypotheses. The signed nonresonant extension assumes a nonnegative whole-line operator. The manuscript credits Klaus for the phase laws and derives the wall correction at its stated scope. Historical firstness remains provisional.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives the large-interval Dirichlet gap laws under the printed compact-barrier and unequal nonnegative power-tail hypotheses. The signed nonresonant extension assumes a nonnegative whole-line operator. The manuscript credits Klaus for the phase laws and derives the wall correction at its stated scope. Historical firstness remains provisional.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Large-interval Dirichlet gaps for compact barriers and unequal power tails.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "large-interval-dirichlet-gaps.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "large-interval-dirichlet-gaps-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35202757.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-large-interval-dirichlet-gaps-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "first-layer-wilf-offset-bounds",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Normalized offset bounds for first-layer Wilf inequalities",
+      "field": "Number theory",
+      "subject": "Number theory",
+      "summary": "Gives the stated normalized offset bounds for first-layer Wilf inequalities, a sufficient cutoff for the exact Apéry formula, and two sparse five-generator families. This edition makes explicit the distinction from the Yang–Zhang density criterion. The unrestricted question and historical firstness remain open.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives the stated normalized offset bounds for first-layer Wilf inequalities, a sufficient cutoff for the exact Apéry formula, and two sparse five-generator families. This edition makes explicit the distinction from the Yang–Zhang density criterion. The unrestricted question and historical firstness remain open.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Normalized offset bounds for first-layer Wilf inequalities.” v1.2. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "first-layer-wilf-offset-bounds.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "first-layer-wilf-offset-bounds-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203531.v1"
+        },
+        {
+          "label": "GitHub release v1.2",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-first-layer-wilf-offset-bounds-v1.2"
+        }
+      ]
+    },
+    {
+      "id": "l-shaped-mixed-eigenvalue-inequalities",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Two strict mixed eigenvalue inequalities on L-shaped domains",
+      "field": "Analysis & spectral theory",
+      "subject": "Analysis & spectral theory",
+      "summary": "Proves both strict mixed ground-eigenvalue inequalities posed in Hatcher’s Remark 6.2 for canonical L-shaped domains with all four side parameters positive. The manuscript credits Hatcher for the question, symmetric case, derivative signs and corner analysis. The comparison uses Hatcher’s arXiv v3. Historical priority remains provisional.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves both strict mixed ground-eigenvalue inequalities posed in Hatcher’s Remark 6.2 for canonical L-shaped domains with all four side parameters positive. The manuscript credits Hatcher for the question, symmetric case, derivative signs and corner analysis. The comparison uses Hatcher’s arXiv v3. Historical priority remains provisional.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Two strict mixed eigenvalue inequalities on L-shaped domains.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "l-shaped-mixed-eigenvalue-inequalities.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "l-shaped-mixed-eigenvalue-inequalities-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203741.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-l-shaped-mixed-eigenvalue-inequalities-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "cyclotomic-fekete-polynomial-factors",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Cyclotomic factors of principal Fekete polynomials",
+      "field": "Number theory",
+      "subject": "Number theory",
+      "summary": "Gives an active-conductor criterion for cyclotomic factors of principal Fekete polynomials and the stated consequences for odd squarefree moduli. Credits Girstmair’s character annihilator and conductor formulas. Historical priority remains provisional. Manuscript v1.1 and matching source archive.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives an active-conductor criterion for cyclotomic factors of principal Fekete polynomials and the stated consequences for odd squarefree moduli. Credits Girstmair’s character annihilator and conductor formulas. Historical priority remains provisional. Manuscript v1.1 and matching source archive.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Cyclotomic factors of principal Fekete polynomials.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "cyclotomic-fekete-polynomial-factors.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "cyclotomic-fekete-polynomial-factors-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203789.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-cyclotomic-fekete-polynomial-factors-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "fractional-sobolev-stability-quarter",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Fourier-tail and energy estimates for one-dimensional fractional Sobolev stability at one quarter",
+      "field": "Analysis & spectral theory",
+      "subject": "Analysis & spectral theory",
+      "summary": "Gives mixed and odd Fourier-tail estimates, a finite-amplitude ray cap, and explicit large-energy bounds for fractional Sobolev stability at one quarter. Credits König, Chen–Frank–Weth and Peteranderl–Wei–Wu. The unrestricted intermediate range and general sharpness remain open. Exact v1 manuscript and source archive.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives mixed and odd Fourier-tail estimates, a finite-amplitude ray cap, and explicit large-energy bounds for fractional Sobolev stability at one quarter. Credits König, Chen–Frank–Weth and Peteranderl–Wei–Wu. The unrestricted intermediate range and general sharpness remain open. Exact v1 manuscript and source archive.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Fourier-tail and energy estimates for one-dimensional fractional Sobolev stability at one quarter.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "fractional-sobolev-stability-quarter.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "fractional-sobolev-stability-quarter-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203807.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-fractional-sobolev-stability-quarter-v1"
+        }
+      ]
+    },
+    {
+      "id": "eleven-convex-points-unit-square",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Eleven convex-position points in the unit square",
+      "field": "Geometry & convexity",
+      "subject": "Geometry & convexity",
+      "summary": "Determines the exact largest minimum triangle area for eleven points in strictly convex position in the unit square and gives an attaining polygon. The proof uses exact certificates and credits Trela’s general bound and supplement. Exact v1.1 manuscript and source archive.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Determines the exact largest minimum triangle area for eleven points in strictly convex position in the unit square and gives an attaining polygon. The proof uses exact certificates and credits Trela’s general bound and supplement. Exact v1.1 manuscript and source archive.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Eleven convex-position points in the unit square.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "eleven-convex-points-unit-square.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "eleven-convex-points-unit-square-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203810.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-eleven-convex-points-unit-square-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "rational-unit-sphere-dual-cyclic-four-polytope",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Rational unit-sphere realizations of the dual cyclic four-polytope on seven vertices",
+      "field": "Geometry & convexity",
+      "subject": "Geometry & convexity",
+      "summary": "Constructs a rational unit-sphere realization of the dual of the cyclic four-polytope on seven vertices and a corresponding rational polar realization. The result is for this single combinatorial type and credits Graham’s real projective theorem. Exact v1 manuscript and source archive.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Constructs a rational unit-sphere realization of the dual of the cyclic four-polytope on seven vertices and a corresponding rational polar realization. The result is for this single combinatorial type and credits Graham’s real projective theorem. Exact v1 manuscript and source archive.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Rational unit-sphere realizations of the dual cyclic four-polytope on seven vertices.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "rational-unit-sphere-dual-cyclic-four-polytope.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "rational-unit-sphere-dual-cyclic-four-polytope-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203819.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-rational-unit-sphere-dual-cyclic-four-polytope-v1"
+        }
+      ]
+    },
+    {
+      "id": "markov-polynomial-coefficient-entropy",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Exact coefficient entropy for Markov polynomials",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "Establishes exact-coefficient entropy asymptotics for Markov polynomials at strict scaled Newton-interior targets with growing reduced denominators. The paper credits the prior Evans and EVW support, limsup, and Fibonacci results. Exact v1.2 manuscript and matching source.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Establishes exact-coefficient entropy asymptotics for Markov polynomials at strict scaled Newton-interior targets with growing reduced denominators. The paper credits the prior Evans and EVW support, limsup, and Fibonacci results. Exact v1.2 manuscript and matching source.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Exact coefficient entropy for Markov polynomials.” v1.2. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "markov-polynomial-coefficient-entropy.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "markov-polynomial-coefficient-entropy-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203825.v1"
+        },
+        {
+          "label": "GitHub release v1.2",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-markov-polynomial-coefficient-entropy-v1.2"
+        }
+      ]
+    },
+    {
+      "id": "markov-sail-coefficient-differences",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Interior coefficient differences on Markov sails",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "Gives a coefficient difference formula and two primitive-step identities for the stated indexed strict-interior Markov sail edges. The manuscript credits the Evans and EVW Pell and numerator-two antecedents. Exact v1.1 manuscript and matching source.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives a coefficient difference formula and two primitive-step identities for the stated indexed strict-interior Markov sail edges. The manuscript credits the Evans and EVW Pell and numerator-two antecedents. Exact v1.1 manuscript and matching source.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Interior coefficient differences on Markov sails.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "markov-sail-coefficient-differences.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "markov-sail-coefficient-differences-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203828.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-markov-sail-coefficient-differences-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "regular-pentagon-characteristic-polynomial-rigidity",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Characteristic-polynomial rigidity of regular pentagons",
+      "field": "Geometry & convexity",
+      "subject": "Geometry & convexity",
+      "summary": "Proves characteristic-polynomial rigidity for regular pentagons at the stated convex-pentagon scope and for equilateral convex odd-polygon competitors as specified. Credits Dryden and coauthors and the prior full-spectrum implication of Cheng and Zhang. Exact v1 manuscript and matching source.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves characteristic-polynomial rigidity for regular pentagons at the stated convex-pentagon scope and for equilateral convex odd-polygon competitors as specified. Credits Dryden and coauthors and the prior full-spectrum implication of Cheng and Zhang. Exact v1 manuscript and matching source.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Characteristic-polynomial rigidity of regular pentagons.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "regular-pentagon-characteristic-polynomial-rigidity.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "regular-pentagon-characteristic-polynomial-rigidity-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203831.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-regular-pentagon-characteristic-polynomial-rigidity-v1"
+        }
+      ]
+    },
+    {
+      "id": "quantum-transport-four-level-approximation",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Sharp four-level approximation of quantum transport costs",
+      "field": "Probability & information",
+      "subject": "Probability & information",
+      "summary": "Gives sharp attainment and uniqueness of the optimal cost operator in the four-equally-spaced-level model with arbitrary multiplicities and 1",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives sharp attainment and uniqueness of the optimal cost operator in the four-equally-spaced-level model with arbitrary multiplicities and 1</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Sharp four-level approximation of quantum transport costs.” v1.0. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "quantum-transport-four-level-approximation.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "quantum-transport-four-level-approximation-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203840.v1"
+        },
+        {
+          "label": "GitHub release v1.0",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-quantum-transport-four-level-approximation-v1.0"
+        }
+      ]
+    },
+    {
+      "id": "graph-endpoint-information-bottlenecks",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Approximation and connected-instance hardness for graph-endpoint information bottlenecks",
+      "field": "Computation & coding",
+      "subject": "Computation & coding",
+      "summary": "Proves a fixed-multiplier additive approximation scheme for rational edge priors in the stated range and inverse-power hardness for deterministic graph-endpoint instances with connected graphs and uniform edge inputs. Credits Bruno–Vaccaro’s prior endpoint construction and disconnected implication. Exact v1 manuscript and matching source.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves a fixed-multiplier additive approximation scheme for rational edge priors in the stated range and inverse-power hardness for deterministic graph-endpoint instances with connected graphs and uniform edge inputs. Credits Bruno–Vaccaro’s prior endpoint construction and disconnected implication. Exact v1 manuscript and matching source.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Approximation and connected-instance hardness for graph-endpoint information bottlenecks.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "graph-endpoint-information-bottlenecks.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "graph-endpoint-information-bottlenecks-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203843.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-graph-endpoint-information-bottlenecks-v1"
+        }
+      ]
+    },
+    {
+      "id": "makai-flag-equality-bipyramids",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Makai flag equality for genuine bipyramids",
+      "field": "Geometry & convexity",
+      "subject": "Geometry & convexity",
+      "summary": "Characterizes equality in Winter’s upper Makai flag bound for genuine bipyramids whose apex segment crosses the relative interior of a positive-dimensional base. Equality holds exactly when the crossing is the midpoint, the base is centrally symmetric there, and the base attains equality. Uses Theorem 1 of the separate exact C23 v1 edition, DOI 10.6084/m9.figshare.35185609.v1. The unrestricted classification remains open. Exact v1.1 manuscript and matching source.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Characterizes equality in Winter’s upper Makai flag bound for genuine bipyramids whose apex segment crosses the relative interior of a positive-dimensional base. Equality holds exactly when the crossing is the midpoint, the base is centrally symmetric there, and the base attains equality. Uses Theorem 1 of the separate exact C23 v1 edition, DOI 10.6084/m9.figshare.35185609.v1. The unrestricted classification remains open. Exact v1.1 manuscript and matching source.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Makai flag equality for genuine bipyramids.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "makai-flag-equality-bipyramids.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "makai-flag-equality-bipyramids-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203855.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-makai-flag-equality-bipyramids-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "outer-face-planar-percolation-relays",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "The sharp conditional error for outer-face planar percolation relays",
+      "field": "Probability & analysis",
+      "subject": "Probability & analysis",
+      "summary": "Determines the sharp conditional error for the signed class of finite outer-face planar percolation relays, with critical binary trees approaching the bound. Credits Flammant and classical Yaglom theory. The unrestricted finite-graph conjecture remains open.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Determines the sharp conditional error for the signed class of finite outer-face planar percolation relays, with critical binary trees approaching the bound. Credits Flammant and classical Yaglom theory. The unrestricted finite-graph conjecture remains open.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The sharp conditional error for outer-face planar percolation relays.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "outer-face-planar-percolation-relays.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "outer-face-planar-percolation-relays-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203975.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-outer-face-planar-percolation-relays-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "three-state-markov-oscillator-entropy-production",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "The sharp entropy-production infimum for three-state Markov oscillators",
+      "field": "Probability & analysis",
+      "subject": "Probability & analysis",
+      "summary": "Proves that the factor-free entropy-production quantity has unattained infimum four for the stated continuous-time three-state Markov oscillators. Credits the prior homogeneous limit and states the comparison with the Ma–Zhang–Gu disk factor.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves that the factor-free entropy-production quantity has unattained infimum four for the stated continuous-time three-state Markov oscillators. Credits the prior homogeneous limit and states the comparison with the Ma–Zhang–Gu disk factor.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The sharp entropy-production infimum for three-state Markov oscillators.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "three-state-markov-oscillator-entropy-production.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "three-state-markov-oscillator-entropy-production-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203987.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-three-state-markov-oscillator-entropy-production-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "flag-and-complete-building-set-lattice",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Ambient joins and meets of flag and complete building sets",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "Studies ambient meets and joins of flag and complete building sets at the stated nonempty scope, with the hypotheses on existing joins and matroid lattices of flats. Credits Backman–Danner and Coron–Ferroni–Li.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Studies ambient meets and joins of flag and complete building sets at the stated nonempty scope, with the hypotheses on existing joins and matroid lattices of flats. Credits Backman–Danner and Coron–Ferroni–Li.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Ambient joins and meets of flag and complete building sets.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "flag-and-complete-building-set-lattice.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "flag-and-complete-building-set-lattice-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203993.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-flag-and-complete-building-set-lattice-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "seventh-ladder-coefficient-probability-jump",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "An unrestricted iid probability jump at the seventh ladder coefficient",
+      "field": "Probability & analysis",
+      "subject": "Probability & analysis",
+      "summary": "Proves one positive right jump, greater than 3.21217 × 10⁻⁷, at the seventh ordinary Zaytsev–Bellec ladder coefficient for the supremum over all common nonnegative laws of the iid draws. The paper distinguishes Wu and Peng’s restricted one-scale result. It leaves the exact size, count and order of jumps open, and historical priority remains provisional.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves one positive right jump, greater than 3.21217 × 10⁻⁷, at the seventh ordinary Zaytsev–Bellec ladder coefficient for the supremum over all common nonnegative laws of the iid draws. The paper distinguishes Wu and Peng’s restricted one-scale result. It leaves the exact size, count and order of jumps open, and historical priority remains provisional.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “An unrestricted iid probability jump at the seventh ladder coefficient.” v1.2. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "seventh-ladder-coefficient-probability-jump.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "seventh-ladder-coefficient-probability-jump-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204002.v1"
+        },
+        {
+          "label": "GitHub release v1.2",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-seventh-ladder-coefficient-probability-jump-v1.2"
+        }
+      ]
+    },
+    {
+      "id": "average-radius-random-ternary-linear-codes",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Average-radius bad lists in random ternary linear codes at two radii",
+      "field": "Computation & coding",
+      "subject": "Computation & coding",
+      "summary": "Gives explicit unrestricted lower bounds and exact-size exclusions for bad lists in specified classes of random ternary linear codes. The full-line-class exclusions cover radii 1/9 and 1/10, and the affine-deficiency-at-most-one exclusion is at 1/9. The unrestricted leading coefficient is open.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives explicit unrestricted lower bounds and exact-size exclusions for bad lists in specified classes of random ternary linear codes. The full-line-class exclusions cover radii 1/9 and 1/10, and the affine-deficiency-at-most-one exclusion is at 1/9. The unrestricted leading coefficient is open.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Average-radius bad lists in random ternary linear codes at two radii.” v1.0. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "average-radius-random-ternary-linear-codes.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "average-radius-random-ternary-linear-codes-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204008.v1"
+        },
+        {
+          "label": "GitHub release v1.0",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-average-radius-random-ternary-linear-codes-v1.0"
+        }
+      ]
+    },
+    {
+      "id": "winter-flag-volume-matroid-polytope-equality",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Equality in Winter's flag-volume bound for matroid polytopes",
+      "field": "Geometry & convexity",
+      "subject": "Geometry & convexity",
+      "summary": "Gives an all-rank circuit criterion for equality for matroid independence polytopes, an exhaustive rank-two criterion for base polytopes, and three minor-minimal strict base examples. It cites the distinct C23 Figshare v1 proof and v2 census. The arbitrary-rank base classification remains open.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives an all-rank circuit criterion for equality for matroid independence polytopes, an exhaustive rank-two criterion for base polytopes, and three minor-minimal strict base examples. It cites the distinct C23 Figshare v1 proof and v2 census. The arbitrary-rank base classification remains open.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Equality in Winter&#x27;s flag-volume bound for matroid polytopes.” v1.2. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "winter-flag-volume-matroid-polytope-equality.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "winter-flag-volume-matroid-polytope-equality-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204014.v1"
+        },
+        {
+          "label": "GitHub release v1.2",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-winter-flag-volume-matroid-polytope-equality-v1.2"
+        }
+      ]
+    },
+    {
+      "id": "renyi-2-diagonal-pauli-repetition-inputs",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "A Rényi-2 bound for diagonal Pauli repetition inputs",
+      "field": "Probability & information",
+      "subject": "Probability & information",
+      "summary": "Proves the fixed-output sandwiched collision bound for every Pauli axis, diagonal weight, and repetition length under the stated squared-eigenvalue sphere condition for identical Pauli channels with tensor-product uses. The within-use bit and phase errors may be dependent. Credits Chen and coauthors for the one-use, balanced, and independent-noise CSS results.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves the fixed-output sandwiched collision bound for every Pauli axis, diagonal weight, and repetition length under the stated squared-eigenvalue sphere condition for identical Pauli channels with tensor-product uses. The within-use bit and phase errors may be dependent. Credits Chen and coauthors for the one-use, balanced, and independent-noise CSS results.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A Rényi-2 bound for diagonal Pauli repetition inputs.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "renyi-2-diagonal-pauli-repetition-inputs.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "renyi-2-diagonal-pauli-repetition-inputs-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204017.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-renyi-2-diagonal-pauli-repetition-inputs-v1"
+        }
+      ]
+    },
+    {
       "id": "lacunary-ornstein-uhlenbeck-poincare",
       "date": "2026-12-02",
       "status": "Preprint",
@@ -1514,8 +2410,8 @@
       "title": "Edit sensitivity of three-factor LZ77 strings",
       "field": "String algorithms",
       "subject": "Computation & coding",
-      "summary": "Gives exact worst-case output factor counts after two through eight edits of a three-factor LZ77 input, with bounds of 25 and 26 at nine edits.",
-      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The parser is self-referencing, with a longest copy followed by one symbol and no appended marker. Insertions, deletions and substitutions are allowed over any finite alphabet. The paper credits Inenaga’s general bound and the earlier single-edit result.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source package checks eight witnesses and independently parses the seven exact endpoints.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Edit sensitivity of three-factor LZ77 strings.” Version 1, December 2, 2026.</p></section>",
+      "summary": "Gives exact edited factor-count maxima 9, 11, 14, 16, 19, 21, 23 and 25 at budgets two through nine under the printed greedy parser convention. The bounds apply to original words with at most three factors and allow unit insertions, deletions and substitutions. This edition adds the nine-edit upper proof. The earlier Lean companion verifies the finite witnesses and parser semantics at its stated scope.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives exact edited factor-count maxima 9, 11, 14, 16, 19, 21, 23 and 25 at budgets two through nine under the printed greedy parser convention. The bounds apply to original words with at most three factors and allow unit insertions, deletions and substitutions. This edition adds the nine-edit upper proof. The earlier Lean companion verifies the finite witnesses and parser semantics at its stated scope.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The versioned downloads reproduce the PDF and source archive from Figshare. Any linked Lean supplement lists its scope and original paper edition.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The first edition credited assistance from AI tools provided by OpenAI, Anthropic, and Google. AI tools assisted with the additional nine-edit proof, independent checks and preparation of this revision.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Edit sensitivity of three-factor LZ77 strings.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
       "kind": "Scoped result",
       "settlements": [],
       "posingSources": [],
@@ -1540,14 +2436,22 @@
         },
         {
           "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35188393.v2"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-three-factor-lz77-v1.1"
+        },
+        {
+          "label": "Earlier preprint edition (Figshare)",
           "href": "https://doi.org/10.6084/m9.figshare.35188393.v1"
         },
         {
-          "label": "Lean verification (Figshare)",
+          "label": "Lean supplement for the earlier edition (Figshare)",
           "href": "https://doi.org/10.6084/m9.figshare.35188933.v1"
         },
         {
-          "label": "GitHub release v1",
+          "label": "Earlier edition · GitHub release v1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-three-factor-lz77-v1"
         }
       ],
@@ -1566,8 +2470,8 @@
       "title": "Sharp sum and product bounds for twelve positive integers with small doubling",
       "field": "Additive combinatorics",
       "subject": "Algebra & combinatorics",
-      "summary": "For twelve positive integers, at most 33 pair sums force at least 45 pair products, and at most 33 pair products force at least 55 pair sums. Both bounds are sharp.",
-      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The result concerns the two constrained minima and the exact product minimum of 50 for two disjoint arithmetic progressions with a common step. It uses the credited Freiman and Antis et al. inverse results. The unrestricted value SP(12) remains open.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The package replays the finite rational collision calculation and the exact witnesses.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Sharp sum and product bounds for twelve positive integers with small doubling.” Version 1, December 2, 2026.</p></section>",
+      "summary": "The cap-33 minima and two-row estimates retain their stated scopes. For twelve distinct positive rationals, at most 35 products implies at least 41 sums, and the credited Antis et al. example attains (41, 35). The classification at both counts at most 41 assumes a scaled copy of the nine-point seed. The remaining unseeded range stays open. The companion Lean package was deposited for the previous edition and has its own scope.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The cap-33 minima and two-row estimates retain their stated scopes. For twelve distinct positive rationals, at most 35 products implies at least 41 sums, and the credited Antis et al. example attains (41, 35). The classification at both counts at most 41 assumes a scaled copy of the nine-point seed. The remaining unseeded range stays open. The companion Lean package was deposited for the previous edition and has its own scope.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The versioned downloads reproduce the PDF and source archive from Figshare. Any linked Lean supplement lists its scope and original paper edition.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The first edition credited assistance from AI tools provided by OpenAI, Anthropic, and Google. AI tools assisted with the new proofs, exact computations and preparation of this revision.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Sharp sum and product bounds for twelve positive integers with small doubling.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
       "kind": "Scoped result",
       "settlements": [],
       "posingSources": [],
@@ -1592,14 +2496,22 @@
         },
         {
           "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35188402.v2"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-twelve-point-sum-product-v1.1"
+        },
+        {
+          "label": "Earlier preprint edition (Figshare)",
           "href": "https://doi.org/10.6084/m9.figshare.35188402.v1"
         },
         {
-          "label": "Lean verification (Figshare)",
+          "label": "Lean supplement for the earlier edition (Figshare)",
           "href": "https://doi.org/10.6084/m9.figshare.35189068.v1"
         },
         {
-          "label": "GitHub release v1",
+          "label": "Earlier edition · GitHub release v1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-twelve-point-sum-product-v1"
         }
       ],
@@ -2779,6 +3691,14 @@
         {
           "label": "Source ZIP",
           "href": "almost-avoiding-permutations-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201374.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-almost-avoiding-permutations-figshare-v1"
         }
       ],
       "field": "Enumerative combinatorics",
@@ -2863,6 +3783,198 @@
         }
       ],
       "editionNote": "<p id=\"priority-notice\" role=\"note\"><strong>Version 1.1, December 2, 2026.</strong> This edition credits Yang and Zhong for positivity with interval weights. The <a href=\"https://github.com/eliasbadalov/eliasbadalov.github.io/tree/88b98e697b2b558af415362e71f1bd0923760613\">original edition</a> is in the repository history.</p>"
+    },
+    {
+      "id": "finite-tree-odd-cycle-ramsey-ranges",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Finite Ramsey ranges for trees against odd cycles",
+      "field": "Graphs & Ramsey theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Gives two finite all-tree density ranges and exact uniform thresholds 3, 5, 6, 7 and 9 against cycles of lengths 5, 7, 9, 11 and 13, respectively. Every nine-vertex tree has Ramsey number 17 against the 13-cycle. The unrestricted threshold remains open. Historical priority is provisional.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives two finite all-tree density ranges and exact uniform thresholds 3, 5, 6, 7 and 9 against cycles of lengths 5, 7, 9, 11 and 13, respectively. Every nine-vertex tree has Ramsey number 17 against the 13-cycle. The unrestricted threshold remains open. Historical priority is provisional.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Finite Ramsey ranges for trees against odd cycles.” v1.1. Public Figshare edition, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "finite-tree-odd-cycle-ramsey-ranges.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "finite-tree-odd-cycle-ramsey-ranges-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35200945.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-finite-tree-odd-cycle-ramsey-ranges-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "proper-real-trees-gromov-hausdorff",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Proper real trees in compact Gromov–Hausdorff space",
+      "field": "Geometry & topology",
+      "subject": "Geometry & topology",
+      "summary": "Classifies unbounded proper real trees that embed isometrically into the Gromov–Hausdorff space of nonempty compact metric spaces by a rooted-ray condition. The construction uses Fukano’s diameter bound and credits Fukano for the compact case. The unrestricted unbounded problem remains open and historical priority for the proper case is provisional.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Classifies unbounded proper real trees that embed isometrically into the Gromov–Hausdorff space of nonempty compact metric spaces by a rooted-ray condition. The construction uses Fukano’s diameter bound and credits Fukano for the compact case. The unrestricted unbounded problem remains open and historical priority for the proper case is provisional.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Proper real trees in compact Gromov–Hausdorff space.” v1.0. Public Figshare edition, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "proper-real-trees-gromov-hausdorff.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "proper-real-trees-gromov-hausdorff-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35200951.v1"
+        },
+        {
+          "label": "GitHub release v1.0",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-proper-real-trees-gromov-hausdorff-v1.0"
+        }
+      ]
+    },
+    {
+      "id": "four-cycle-intersecting-graph-families",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Four-cycle-intersecting graph families on six through nine vertices",
+      "field": "Graphs & Ramsey theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Proves optimal density 1/16 and optimal cross-product density 1/256, with fixed-cycle equality families, for four-cycle intersection on labelled graphs of orders six through nine. The argument credits the Berger–Zhao cross-spectral method. The all-order and fixed-witness-edge extensions remain open. Historical priority is provisional.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves optimal density 1/16 and optimal cross-product density 1/256, with fixed-cycle equality families, for four-cycle intersection on labelled graphs of orders six through nine. The argument credits the Berger–Zhao cross-spectral method. The all-order and fixed-witness-edge extensions remain open. Historical priority is provisional.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Four-cycle-intersecting graph families on six through nine vertices.” v1.1. Public Figshare edition, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "four-cycle-intersecting-graph-families.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "four-cycle-intersecting-graph-families-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35200957.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-four-cycle-intersecting-graph-families-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "third-gaussian-coefficient-low-degree-positivity",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Low-degree positivity of the third Gaussian coefficient at inner size three",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "Proves low-degree positivity in the third Gaussian coefficient at inner size three for all depths in the stated degree range. The full-polynomial exact computation covers matched-baseline depths through 25. The source archive includes the corrected replay instructions. Historical priority remains provisional.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves low-degree positivity in the third Gaussian coefficient at inner size three for all depths in the stated degree range. The full-polynomial exact computation covers matched-baseline depths through 25. The source archive includes the corrected replay instructions. Historical priority remains provisional.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Low-degree positivity of the third Gaussian coefficient at inner size three.” v1.1. Public Figshare edition, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "third-gaussian-coefficient-low-degree-positivity.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "third-gaussian-coefficient-low-degree-positivity-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35200963.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-third-gaussian-coefficient-low-degree-positivity-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "orthogonal-array-cliques",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Maximum cliques of orthogonal arrays below the square threshold",
+      "field": "Combinatorics & designs",
+      "subject": "Combinatorics & designs",
+      "summary": "Gives the printed bounds for maximum cliques of orthogonal arrays below the square threshold, the additional endpoint for q at least five, and necessary structure for a hypothetical noncanonical maximum clique in OA(5,10). The ambient existence question remains open and below-square historical priority is provisional.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives the printed bounds for maximum cliques of orthogonal arrays below the square threshold, the additional endpoint for q at least five, and necessary structure for a hypothetical noncanonical maximum clique in OA(5,10). The ambient existence question remains open and below-square historical priority is provisional.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Maximum cliques of orthogonal arrays below the square threshold.” v1.2. Public Figshare edition, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "orthogonal-array-cliques.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "orthogonal-array-cliques-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35200969.v1"
+        },
+        {
+          "label": "GitHub release v1.2",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-orthogonal-array-cliques-v1.2"
+        }
+      ]
+    },
+    {
+      "id": "binary-variable-length-edit-codes",
+      "date": "2026-12-02",
+      "status": "Preprint",
+      "title": "Binary variable-length edit codes at high distance",
+      "field": "Computation & coding",
+      "subject": "Computation & coding",
+      "summary": "Proves that the largest binary variable-length code with maximum word length n and edit distance d has size three throughout the stated high-distance band, including the boundary 4d = 3n when it occurs. The paper credits Baker–Flack–Houghten for the diagonal and the applicable finite results through length 12. Historical priority for the infinite off-diagonal range is provisional.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves that the largest binary variable-length code with maximum word length n and edit distance d has size three throughout the stated high-distance band, including the boundary 4d = 3n when it occurs. The paper credits Baker–Flack–Houghten for the diagonal and the applicable finite results through length 12. Historical priority for the infinite off-diagonal range is provisional.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Binary variable-length edit codes at high distance.” v1. Public Figshare edition, December 2, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "binary-variable-length-edit-codes.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "binary-variable-length-edit-codes-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35200975.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-binary-variable-length-edit-codes-v1"
+        }
+      ]
     },
     {
       "id": "rational-dihedral-face-to-face-tilings",
@@ -3042,6 +4154,14 @@
         {
           "label": "Source ZIP",
           "href": "abstract-steiner-distance-coverage-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201377.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-abstract-steiner-distance-coverage-figshare-v1"
         }
       ],
       "field": "Metric geometry",
@@ -3792,6 +4912,14 @@
         {
           "label": "Source ZIP",
           "href": "twenty-one-root-equator-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201380.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-twenty-one-root-equator-figshare-v1"
         }
       ],
       "field": "Sphere packing",
@@ -3811,8 +4939,8 @@
       "title": "Equality in the flag bound for Makai volume",
       "date": "2026-12-01",
       "status": "Preprint",
-      "summary": "Characterizes equality in Winter’s flag bound for Makai volume using sections of the difference body in every dimension. For centrally symmetric polytopes, equality forces a two-level structure and yields the Hanner classification through dimension eight.",
-      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Winter’s earlier presentation already records the Hanner-only conclusion within the symmetric two-level census. This paper supplies the reduction from arbitrary centrally symmetric realizations.</p></section>\n<section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The source ZIP includes the LaTeX and the documented verification materials. Follow the archive instructions to reproduce the checks.</p></section>\n<section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section>\n<section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Equality in the flag bound for Makai volume.” December 1, 2026.</p></section>",
+      "summary": "Studies equality in Winter’s upper flag bound for Makai volume. The difference-body condition, symmetric reduction and classification through dimension eight retain the printed hypotheses and the prior census credit. This paper concerns the flag-bound equality results.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Studies equality in Winter’s upper flag bound for Makai volume. The difference-body condition, symmetric reduction and classification through dimension eight retain the printed hypotheses and the prior census credit. This paper concerns the flag-bound equality results.</p></section><section aria-labelledby=\"source\"><h2 id=\"source\">Source and verification</h2><p>The versioned downloads reproduce the PDF and source archive from Figshare. Any linked Lean supplement lists its scope and original paper edition.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Equality in the flag bound for Makai volume.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
       "resources": [
         {
           "label": "Read PDF",
@@ -3824,10 +4952,18 @@
         },
         {
           "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35185609.v2"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-makai-volume-flag-equality-v1.1"
+        },
+        {
+          "label": "Earlier preprint edition (Figshare)",
           "href": "https://doi.org/10.6084/m9.figshare.35185609.v1"
         },
         {
-          "label": "GitHub release v1",
+          "label": "Earlier edition · GitHub release v1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-makai-volume-flag-equality-v1"
         }
       ],
@@ -3935,6 +5071,14 @@
         {
           "label": "Source ZIP",
           "href": "non-inversion-stable-lissajous-cosets-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201383.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-non-inversion-stable-lissajous-cosets-figshare-v1"
         }
       ],
       "field": "Algebraic geometry",
@@ -4087,6 +5231,14 @@
         {
           "label": "Source ZIP",
           "href": "rainbow-matchings-refinements-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201386.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-rainbow-matchings-refinements-figshare-v1"
         }
       ],
       "field": "Extremal combinatorics",
@@ -4308,6 +5460,14 @@
         {
           "label": "Source ZIP",
           "href": "supersaturation-first-contact-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201389.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-supersaturation-first-contact-figshare-v1"
         }
       ],
       "field": "Extremal graph theory",
@@ -4492,6 +5652,14 @@
         {
           "label": "Source ZIP",
           "href": "hyperbolic-four-polytope-volume-gap-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201395.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-hyperbolic-four-polytope-volume-gap-figshare-v1"
         }
       ],
       "field": "Hyperbolic geometry",
@@ -4612,6 +5780,14 @@
         {
           "label": "Source ZIP",
           "href": "rank-three-egz-at-seven-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201398.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-rank-three-egz-at-seven-figshare-v1"
         }
       ],
       "field": "Zero-sum theory",
@@ -4790,6 +5966,14 @@
         {
           "label": "Source ZIP",
           "href": "bounded-width-pcp-routing-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201401.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-bounded-width-pcp-routing-figshare-v1"
         }
       ],
       "field": "Computational complexity",
@@ -5399,7 +6583,15 @@
           "href": "half-duplex-boolean-separation-source.zip"
         },
         {
-          "label": "Figshare edition and Lean package",
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35169958.v2"
+        },
+        {
+          "label": "GitHub release r2",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-half-duplex-boolean-separation-r2"
+        },
+        {
+          "label": "Earlier edition and original Lean package (Figshare v1)",
           "href": "https://doi.org/10.6084/m9.figshare.35169958.v1"
         }
       ],
@@ -5520,6 +6712,14 @@
         {
           "label": "Source ZIP",
           "href": "decagon-pfaffian-fold-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201404.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-decagon-pfaffian-fold-figshare-v1"
         }
       ],
       "field": "Rigidity and algebraic geometry",
@@ -5624,7 +6824,7 @@
     },
     {
       "id": "zhang-exact-information-attainment",
-      "title": "Exact finite-alphabet attainment in Zhang’s information problem",
+      "title": "Exact finite-alphabet attainment for Zhang’s approximate representation",
       "date": "2026-12-01",
       "status": "Preprint",
       "summary": "Determines the finite-alphabet entropy profiles where Zhang’s approximate-representation minimum equals mutual information. At positive information, this requires twice the mutual information to be strictly below both marginal entropies. The competing minimum also admits the deterministic boundary.",
@@ -5640,10 +6840,10 @@
         },
         {
           "label": "Figshare preprint",
-          "href": "https://doi.org/10.6084/m9.figshare.35184385.v1"
+          "href": "https://doi.org/10.6084/m9.figshare.35184385.v2"
         },
         {
-          "label": "GitHub release v1",
+          "label": "GitHub release figshare-v2",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-zhang-exact-information-attainment-v1"
         }
       ],
@@ -6746,12 +7946,20 @@
       "body": "<section aria-labelledby=\"results\">\n          <h2 id=\"results\">Results</h2>\n          <p>For an interior three-ray fan dividing a compact planar convex body into three equal-area convex pieces, a two-ray fan based at one of the original ray endpoints strictly increases the sum of perimeters while keeping all three areas equal.</p>\n          <p>This proves Nandakumar’s Conjecture 1a for convex three-ray fans, including straight sectors.</p>\n        </section>\n        <section aria-labelledby=\"source\">\n          <h2 id=\"source\">Source</h2>\n          <p>The archive contains the standalone LaTeX source.</p>\n        </section>\n        <section aria-labelledby=\"disclosure\">\n          <h2 id=\"disclosure\">AI disclosure</h2>\n          <p>The proofs in this paper were developed and checked with assistance from AI tools provided by OpenAI, Anthropic, and Google.</p>\n        </section>\n        <section aria-labelledby=\"citation\">\n          <h2 id=\"citation\">Citation</h2>\n          <p>Badalov, Elias. “Endpoint relocation in convex equal-area trisections.” November 30, 2026.</p>\n        </section>",
       "resources": [
         {
-          "label": "PDF",
+          "label": "Read PDF",
           "href": "nandakumar-endpoint-relocation.pdf"
         },
         {
           "label": "Source ZIP",
           "href": "nandakumar-endpoint-relocation-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201407.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-nandakumar-endpoint-relocation-figshare-v1"
         }
       ],
       "field": "Convex geometry",
@@ -6921,6 +8129,14 @@
           "href": "unavoidable-outerplanar-graphs-source.zip"
         },
         {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201413.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-unavoidable-outerplanar-graphs-figshare-v1"
+        },
+        {
           "label": "Verification files (Figshare)",
           "href": "https://doi.org/10.6084/m9.figshare.35165803.v1"
         }
@@ -6956,6 +8172,14 @@
         {
           "label": "Source ZIP",
           "href": "finite-gaussian-mmse-identification-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201416.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-finite-gaussian-mmse-identification-figshare-v1"
         }
       ],
       "field": "Information theory",
@@ -6981,6 +8205,14 @@
         {
           "label": "Source ZIP",
           "href": "triangular-and-directional-hulls-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201419.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-triangular-and-directional-hulls-figshare-v1"
         }
       ],
       "field": "Convexity",
@@ -7006,6 +8238,14 @@
         {
           "label": "Source ZIP",
           "href": "removable-four-edge-matchings-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201422.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-removable-four-edge-matchings-figshare-v1"
         },
         {
           "label": "Lean verification (Figshare)",
@@ -7253,6 +8493,14 @@
         {
           "label": "Source ZIP",
           "href": "extremal-permutations-ternary-depth-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201425.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-extremal-permutations-ternary-depth-figshare-v1"
         }
       ],
       "field": "Enumerative combinatorics",
@@ -7775,6 +9023,22 @@
       "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Result</h2><p>No positive integer multiple of the partition sequence counts the fixed points of the iterates of a single map. For every prime ℓ and every j ≥ 1, the paper finds an n for which p(ℓʲn) and p(n) differ modulo ℓ.</p></section>",
       "resources": [
         {
+          "label": "Read PDF",
+          "href": "partition-sequence-almost-realizability.pdf"
+        },
+        {
+          "label": "Source archive",
+          "href": "partition-sequence-almost-realizability-source.tar.gz"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201431.v1"
+        },
+        {
+          "label": "GitHub release arxiv-2611.40190v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-partition-sequence-almost-realizability-arxiv-2611.40190v1"
+        },
+        {
           "label": "arXiv",
           "href": "https://arxiv.org/abs/2611.40190"
         },
@@ -7897,6 +9161,14 @@
         {
           "label": "Source ZIP",
           "href": "skew-schur-ehrhart-three-row-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201434.v1"
+        },
+        {
+          "label": "GitHub release figshare-v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-skew-schur-ehrhart-three-row-figshare-v1"
         }
       ],
       "field": "Algebraic combinatorics",
@@ -8373,6 +9645,22 @@
       "summary": "Over every finite field, simple 3-connected matroids can realize any prescribed finite nonempty set of negative internal Turán determinants at indices two and above.",
       "body": "<section aria-labelledby=\"result\">\n          <h2 id=\"result\">Result</h2>\n          <p>The paper refutes Gao and Xie’s log-concavity conjecture for the ordinary, unnormalized inverse Kazhdan–Lusztig polynomial. Locality and composition formulas for projective-chart deletions give simple 3-connected matroids over every finite field with exactly the prescribed negative internal Turán determinants at any finite nonempty set of indices in {2, 3, …}.</p>\n          <p>The degree can be prescribed above the largest selected index, and all selected Turán ratios can tend to zero simultaneously. The original version posed the universal first-index question. Davis’s subsequent rank-five counterexample answers it negatively.</p>\n          <a href=\"https://itsdavis.com/solved-conjectures/results/caiolo-ferroni-hoster/first-index/\">Subsequent first-index result ↗</a>\n        </section>\n        <section aria-labelledby=\"reproduce\">\n          <h2 id=\"reproduce\">Reproducibility</h2>\n          <p>The supplement includes exact verification programs, certificates, a claim-to-file map, reproduction instructions, and Lean developments with their stated scope and axiom reports.</p>\n          <a href=\"https://doi.org/10.6084/m9.figshare.33472711\">Open the Figshare supplement ↗</a>\n        </section>\n        <section aria-labelledby=\"citation\">\n          <h2 id=\"citation\">Citation</h2>\n          <p>Badalov, Elias. “Prescribed Turán sign patterns for inverse Kazhdan–Lusztig polynomials of matroids.” 2026. <a href=\"https://arxiv.org/abs/2609.13417\">arXiv:2609.13417</a>. Reproducibility supplement <a href=\"https://doi.org/10.6084/m9.figshare.33472711\">10.6084/m9.figshare.33472711</a>.</p>\n        </section>",
       "resources": [
+        {
+          "label": "Read PDF",
+          "href": "prescribed-turan-sign-patterns.pdf"
+        },
+        {
+          "label": "Source archive",
+          "href": "prescribed-turan-sign-patterns-source.tar.gz"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35201437.v1"
+        },
+        {
+          "label": "GitHub release arxiv-2609.13417v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-prescribed-turan-sign-patterns-arxiv-2609.13417v1"
+        },
         {
           "label": "arXiv",
           "href": "https://arxiv.org/abs/2609.13417"
