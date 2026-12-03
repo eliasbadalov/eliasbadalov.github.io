@@ -918,6 +918,454 @@
       ]
     },
     {
+      "id": "non-hook-schur-cyclic-llt-four-labels",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "The non-hook Schur coefficient of four-label cyclic LLT polynomials",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "This paper determines the non-hook Schur coefficient for four-label cyclic LLT polynomials and gives the stated Schur positivity consequence for at most four labels. The source archive contains the LaTeX source and exact computational certificates.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This paper determines the non-hook Schur coefficient for four-label cyclic LLT polynomials and gives the stated Schur positivity consequence for at most four labels. The source archive contains the LaTeX source and exact computational certificates.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The non-hook Schur coefficient of four-label cyclic LLT polynomials.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "non-hook-schur-cyclic-llt-four-labels.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "non-hook-schur-cyclic-llt-four-labels-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204155.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-non-hook-schur-cyclic-llt-four-labels-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "spectral-moore-threshold-root-two",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "The spectral Moore threshold up to √2",
+      "field": "Graphs & Ramsey theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "The paper proves the stated range of Gupta’s Question 8.1. For degrees 11 and 12, it uses the official catalogue together with the cited switching-class completeness theorem. The companion archive contains the reproducibility materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper proves the stated range of Gupta’s Question 8.1. For degrees 11 and 12, it uses the official catalogue together with the cited switching-class completeness theorem. The companion archive contains the reproducibility materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The spectral Moore threshold up to √2.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "spectral-moore-threshold-root-two.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "spectral-moore-threshold-root-two-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204203.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-spectral-moore-threshold-root-two-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "froberg-four-variables-equal-degrees-ten-to-fifteen",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Fröberg's conjecture in four variables for equal degrees 10 through 15",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "This paper establishes six equal-degree cases of Fröberg’s conjecture for four variables in characteristic zero. The archive includes finite exact rank checks. The companion archive contains the reproducibility materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This paper establishes six equal-degree cases of Fröberg’s conjecture for four variables in characteristic zero. The archive includes finite exact rank checks. The companion archive contains the reproducibility materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Fröberg&#x27;s conjecture in four variables for equal degrees 10 through 15.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "froberg-four-variables-equal-degrees-ten-to-fifteen.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "froberg-four-variables-equal-degrees-ten-to-fifteen-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204161.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-froberg-four-variables-equal-degrees-ten-to-fifteen-v1"
+        }
+      ]
+    },
+    {
+      "id": "gonchar-polynomials-power-two-irreducibility",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Irreducibility of Gonchar polynomials in dimensions one plus a power of two",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "This paper proves rational irreducibility for the stated first-kind family of Gonchar polynomials. It credits Lamprecht’s earlier root-location results. The companion archive contains the reproducibility materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This paper proves rational irreducibility for the stated first-kind family of Gonchar polynomials. It credits Lamprecht’s earlier root-location results. The companion archive contains the reproducibility materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Irreducibility of Gonchar polynomials in dimensions one plus a power of two.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "gonchar-polynomials-power-two-irreducibility.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "gonchar-polynomials-power-two-irreducibility-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204164.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-gonchar-polynomials-power-two-irreducibility-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "two-pick-prophet-ratio-three-iid-draws",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "The exact two-pick prophet ratio for three i.i.d. draws",
+      "field": "Probability & analysis",
+      "subject": "Probability & analysis",
+      "summary": "This paper determines the exact two-pick prophet ratio for three independent identically distributed draws and proves nonattainment. The companion archive contains the reproducibility materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This paper determines the exact two-pick prophet ratio for three independent identically distributed draws and proves nonattainment. The companion archive contains the reproducibility materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The exact two-pick prophet ratio for three i.i.d. draws.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "two-pick-prophet-ratio-three-iid-draws.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "two-pick-prophet-ratio-three-iid-draws-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204173.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-two-pick-prophet-ratio-three-iid-draws-v1"
+        }
+      ]
+    },
+    {
+      "id": "loewner-counterexamples-crossed-heinz-sums",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Dimension-two Loewner counterexamples for exterior crossed-Heinz sums",
+      "field": "Analysis & spectral theory",
+      "subject": "Analysis & spectral theory",
+      "summary": "The paper gives real positive-definite counterexamples in dimension two for the stated exterior exponents and multiplicities. It credits the earlier Heinz inequality and comparison results. The companion archive contains the reproducibility materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper gives real positive-definite counterexamples in dimension two for the stated exterior exponents and multiplicities. It credits the earlier Heinz inequality and comparison results. The companion archive contains the reproducibility materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Dimension-two Loewner counterexamples for exterior crossed-Heinz sums.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "loewner-counterexamples-crossed-heinz-sums.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "loewner-counterexamples-crossed-heinz-sums-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204176.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-loewner-counterexamples-crossed-heinz-sums-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "separable-permutations-seven-mesh-patterns",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "The S7 mesh-pattern distribution on separable permutations",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "This paper proves two marginal distribution formulas for the S7 mesh pattern on separable permutations. The companion archive contains the reproducibility materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This paper proves two marginal distribution formulas for the S7 mesh pattern on separable permutations. The companion archive contains the reproducibility materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The S7 mesh-pattern distribution on separable permutations.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "separable-permutations-seven-mesh-patterns.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "separable-permutations-seven-mesh-patterns-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204179.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-separable-permutations-seven-mesh-patterns-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "tokushige-three-shift-hamming-bands-k-seven",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Tokushige's three-shift Hamming bands at k=7",
+      "field": "Combinatorics & designs",
+      "subject": "Combinatorics & designs",
+      "summary": "The paper proves the k = 7 case of Tokushige’s three-shift Hamming-band problem and gives a separate reflected fourth-loss bound. The companion archive contains the reproducibility materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper proves the k = 7 case of Tokushige’s three-shift Hamming-band problem and gives a separate reflected fourth-loss bound. The companion archive contains the reproducibility materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Tokushige&#x27;s three-shift Hamming bands at k=7.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "tokushige-three-shift-hamming-bands-k-seven.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "tokushige-three-shift-hamming-bands-k-seven-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204182.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-tokushige-three-shift-hamming-bands-k-seven-v1"
+        }
+      ]
+    },
+    {
+      "id": "six-variable-ingleton-conditional-copy-recurrence",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "A conditional-copy recurrence for the six-variable Ingleton inequality",
+      "field": "Probability & information",
+      "subject": "Probability & information",
+      "summary": "The paper establishes the stated all-integer six-variable conditional-copy recurrence and its normalized logarithmic bound, with the four- and six-variable antecedents credited. The companion archive contains the reproducibility materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper establishes the stated all-integer six-variable conditional-copy recurrence and its normalized logarithmic bound, with the four- and six-variable antecedents credited. The companion archive contains the reproducibility materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A conditional-copy recurrence for the six-variable Ingleton inequality.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "six-variable-ingleton-conditional-copy-recurrence.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "six-variable-ingleton-conditional-copy-recurrence-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204185.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-six-variable-ingleton-conditional-copy-recurrence-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "aharoni-rainbow-girth-ten-vertices",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Aharoni rainbow girth at ten vertices with three edges per colour",
+      "field": "Graphs & Ramsey theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "The paper proves that the sharp rainbow girth is four for ten vertices and ten colour classes of at least three edges. The cyclic construction and narrower antecedents are credited. The broader conjecture remains open. The companion archive contains the reproducibility materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper proves that the sharp rainbow girth is four for ten vertices and ten colour classes of at least three edges. The cyclic construction and narrower antecedents are credited. The broader conjecture remains open. The companion archive contains the reproducibility materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Aharoni rainbow girth at ten vertices with three edges per colour.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "aharoni-rainbow-girth-ten-vertices.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "aharoni-rainbow-girth-ten-vertices-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204188.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-aharoni-rainbow-girth-ten-vertices-v1"
+        }
+      ]
+    },
+    {
+      "id": "zero-sum-three-flows-abelian-steiner-systems",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Zero-sum three-flows on regular abelian Steiner triple systems",
+      "field": "Combinatorics & designs",
+      "subject": "Combinatorics & designs",
+      "summary": "This paper constructs zero-sum three-flows on Steiner triple systems of order greater than 21 with a specified regular abelian action. It credits the prior cyclic, periodic-weight and Fano constructions. The companion archive contains the reproducibility materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This paper constructs zero-sum three-flows on Steiner triple systems of order greater than 21 with a specified regular abelian action. It credits the prior cyclic, periodic-weight and Fano constructions. The companion archive contains the reproducibility materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Zero-sum three-flows on regular abelian Steiner triple systems.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "zero-sum-three-flows-abelian-steiner-systems.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "zero-sum-three-flows-abelian-steiner-systems-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204191.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-zero-sum-three-flows-abelian-steiner-systems-v1"
+        }
+      ]
+    },
+    {
+      "id": "removable-edges-short-cycles-cubic-graphs",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Removable edges on specified short cycles of cubic graphs",
+      "field": "Graphs & Ramsey theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "This paper proves the prescribed-cycle removable-edge result for cycle lengths 3 through 9 in finite cubic graphs admitting a nowhere-zero 4-flow. Length ten remains open. The companion archive contains the reproducibility materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This paper proves the prescribed-cycle removable-edge result for cycle lengths 3 through 9 in finite cubic graphs admitting a nowhere-zero 4-flow. Length ten remains open. The companion archive contains the reproducibility materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Removable edges on specified short cycles of cubic graphs.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "removable-edges-short-cycles-cubic-graphs.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "removable-edges-short-cycles-cubic-graphs-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204194.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-removable-edges-short-cycles-cubic-graphs-v1"
+        }
+      ]
+    },
+    {
+      "id": "finite-protection-induced-graph-reconfiguration",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Finite protection and many components in induced graph reconfiguration",
+      "field": "Graphs & Ramsey theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "This paper proves finite simultaneous protection and a lower bound on labelled components under the stated noncomplete induced 3-connected protector hypothesis. It credits prior one-sided hosts and symmetric families. The companion archive contains the reproducibility materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>This paper proves finite simultaneous protection and a lower bound on labelled components under the stated noncomplete induced 3-connected protector hypothesis. It credits prior one-sided hosts and symmetric families. The companion archive contains the reproducibility materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Finite protection and many components in induced graph reconfiguration.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "finite-protection-induced-graph-reconfiguration.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "finite-protection-induced-graph-reconfiguration-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204197.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-finite-protection-induced-graph-reconfiguration-v1"
+        }
+      ]
+    },
+    {
+      "id": "tripartite-squared-negativity-monogamy-equality",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Equality in tripartite squared-negativity monogamy",
+      "field": "Probability & information",
+      "subject": "Probability & information",
+      "summary": "The paper proves strict ordinary squared-negativity monogamy when both pairwise terms are positive for pure tripartite states in arbitrary finite local dimensions. It credits the earlier inequality, witness method and one-sided factorization. The companion archive contains the reproducibility materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The paper proves strict ordinary squared-negativity monogamy when both pairwise terms are positive for pure tripartite states in arbitrary finite local dimensions. It credits the earlier inequality, witness method and one-sided factorization. The companion archive contains the reproducibility materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Equality in tripartite squared-negativity monogamy.” v1.0. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "tripartite-squared-negativity-monogamy-equality.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "tripartite-squared-negativity-monogamy-equality-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204200.v1"
+        },
+        {
+          "label": "GitHub release v1.0",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-tripartite-squared-negativity-monogamy-equality-v1.0"
+        }
+      ]
+    },
+    {
       "id": "lacunary-ornstein-uhlenbeck-poincare",
       "date": "2026-12-02",
       "status": "Preprint",
