@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="math-drawing" viewBox="0 0 480 280" width="480" height="280"><title>Eight blocks, two ways to extend six points</title><desc>Each row is one seven-point block. A dot marks a point in the block and a dash marks its one omission. All eight rows are needed for the complete design.</desc><style>.math-drawing {
+  --paper:#f8f7f1; --pen:#264557; --active:#ac461e; --quiet:#718690;
+  --pale:#c7d4d4; --wash:#d7e6e4; --warm:#f4d5b9; --hair:#bdccc9;
+  font-family:system-ui,sans-serif; color:var(--pen); display:block; width:100%; height:auto;
+}
+.math-drawing :is(line,polyline,polygon,circle,rect){stroke-linecap:round;stroke-linejoin:round}
+.math-drawing .edge{stroke:var(--quiet);stroke-width:1.5}
+.math-drawing .guide,.math-drawing .dash{stroke:var(--hair);stroke-width:1}
+.math-drawing .dash{stroke:var(--quiet);stroke-dasharray:3 5}
+.math-drawing .accent,.math-drawing .curve,.math-drawing .ink{fill:none;stroke:var(--active);stroke-width:3}
+.math-drawing .curve{stroke:var(--pen);stroke-width:2.6}
+.math-drawing .point,.math-drawing .solid{fill:var(--pen)}
+.math-drawing .hot{fill:var(--active);stroke:var(--paper);stroke-width:1.5}
+.math-drawing .ghost,.math-drawing .soft{fill:var(--pale)}
+.math-drawing .ghost{stroke:var(--quiet);stroke-width:1}
+.math-drawing .area,.math-drawing .wash,.math-drawing .orb{fill:var(--wash);stroke:var(--pen);stroke-width:1.7}
+.math-drawing .sector{fill:var(--warm);stroke:var(--active);stroke-width:1.7}
+.math-drawing .graticule,.math-drawing .faint{stroke:var(--quiet);stroke-width:1.1;fill:none;opacity:.8}
+.math-drawing .faint{opacity:.45}
+.math-drawing .tile{fill:var(--wash);stroke:var(--hair);stroke-width:1}
+.math-drawing .outline{stroke:var(--quiet);stroke-width:1.6;fill:none}
+.math-drawing .ring,.math-drawing .marker{fill:var(--paper);stroke:var(--active);stroke-width:2.5}
+.math-drawing .marker{fill:none;stroke:var(--pen)}
+.math-drawing text{fill:var(--pen);font-size:16px;font-variant-numeric:tabular-nums}
+.math-drawing .edge-weight{font-size:13px;font-weight:650;paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.math-drawing .tick{font-size:14px}
+.math-drawing .node-text,.math-drawing .cell-text{dominant-baseline:central;font-size:14px;font-weight:600}
+.math-drawing .node-text{fill:var(--paper)}
+@media(prefers-color-scheme:dark){
+  .math-drawing{--paper:#1b2d36;--pen:#dae7e6;--active:#ffb181;--quiet:#8ca1aa;--pale:#5d7580;--wash:#2b464e;--warm:#674b3e;--hair:#526974}
+}
+@media(forced-colors:active){.math-drawing{forced-color-adjust:none}}
+
+.math-drawing .sum-mark{stroke:var(--pen);stroke-width:4;paint-order:stroke}
+
+.math-drawing .sphere-wire{fill:none;stroke:#e5f3ed;opacity:.48;stroke-width:.85}
+.math-drawing .latitude-front,.math-drawing .latitude-back{fill:none;stroke:#ffe0a4;stroke-width:2.7;stroke-linecap:round}
+.math-drawing .latitude-back{stroke-width:1.3;stroke-dasharray:3 5;opacity:.67}
+.math-drawing .latitude-dot{fill:#fff1cf;stroke:#804221;stroke-width:1.5}
+
+.math-drawing .bar-hit{fill:transparent;stroke:none}
+</style><text class="tick" x="64" y="32" text-anchor="middle">Block</text><text class="tick" x="306" y="18" text-anchor="middle">Point</text><text class="tick" x="178" y="42" text-anchor="middle">1</text><text class="tick" x="209" y="42" text-anchor="middle">2</text><text class="tick" x="240" y="42" text-anchor="middle">3</text><text class="tick" x="271" y="42" text-anchor="middle">4</text><text class="tick" x="302" y="42" text-anchor="middle">5</text><text class="tick" x="333" y="42" text-anchor="middle">6</text><text class="tick" x="364" y="42" text-anchor="middle">7</text><text class="tick" x="395" y="42" text-anchor="middle">8</text><g data-omits="1"><text class="tick" x="70" y="77" text-anchor="middle">omit 1</text><line class="edge" x1="174" y1="73" x2="182" y2="73"/><circle class="point" cx="209" cy="73" r="5"/><circle class="point" cx="240" cy="73" r="5"/><circle class="point" cx="271" cy="73" r="5"/><circle class="point" cx="302" cy="73" r="5"/><circle class="point" cx="333" cy="73" r="5"/><circle class="point" cx="364" cy="73" r="5"/><circle class="point" cx="395" cy="73" r="5"/></g><g data-omits="2"><text class="tick" x="70" y="102" text-anchor="middle">omit 2</text><circle class="point" cx="178" cy="98" r="5"/><line class="edge" x1="205" y1="98" x2="213" y2="98"/><circle class="point" cx="240" cy="98" r="5"/><circle class="point" cx="271" cy="98" r="5"/><circle class="point" cx="302" cy="98" r="5"/><circle class="point" cx="333" cy="98" r="5"/><circle class="point" cx="364" cy="98" r="5"/><circle class="point" cx="395" cy="98" r="5"/></g><g data-omits="3"><text class="tick" x="70" y="127" text-anchor="middle">omit 3</text><circle class="point" cx="178" cy="123" r="5"/><circle class="point" cx="209" cy="123" r="5"/><line class="edge" x1="236" y1="123" x2="244" y2="123"/><circle class="point" cx="271" cy="123" r="5"/><circle class="point" cx="302" cy="123" r="5"/><circle class="point" cx="333" cy="123" r="5"/><circle class="point" cx="364" cy="123" r="5"/><circle class="point" cx="395" cy="123" r="5"/></g><g data-omits="4"><text class="tick" x="70" y="152" text-anchor="middle">omit 4</text><circle class="point" cx="178" cy="148" r="5"/><circle class="point" cx="209" cy="148" r="5"/><circle class="point" cx="240" cy="148" r="5"/><line class="edge" x1="267" y1="148" x2="275" y2="148"/><circle class="point" cx="302" cy="148" r="5"/><circle class="point" cx="333" cy="148" r="5"/><circle class="point" cx="364" cy="148" r="5"/><circle class="point" cx="395" cy="148" r="5"/></g><g data-omits="5"><text class="tick" x="70" y="177" text-anchor="middle">omit 5</text><circle class="point" cx="178" cy="173" r="5"/><circle class="point" cx="209" cy="173" r="5"/><circle class="point" cx="240" cy="173" r="5"/><circle class="point" cx="271" cy="173" r="5"/><line class="edge" x1="298" y1="173" x2="306" y2="173"/><circle class="point" cx="333" cy="173" r="5"/><circle class="point" cx="364" cy="173" r="5"/><circle class="point" cx="395" cy="173" r="5"/></g><g data-omits="6"><text class="tick" x="70" y="202" text-anchor="middle">omit 6</text><circle class="point" cx="178" cy="198" r="5"/><circle class="point" cx="209" cy="198" r="5"/><circle class="point" cx="240" cy="198" r="5"/><circle class="point" cx="271" cy="198" r="5"/><circle class="point" cx="302" cy="198" r="5"/><line class="edge" x1="329" y1="198" x2="337" y2="198"/><circle class="point" cx="364" cy="198" r="5"/><circle class="point" cx="395" cy="198" r="5"/></g><g data-omits="7"><text class="tick" x="70" y="227" text-anchor="middle">omit 7</text><circle class="point" cx="178" cy="223" r="5"/><circle class="point" cx="209" cy="223" r="5"/><circle class="point" cx="240" cy="223" r="5"/><circle class="point" cx="271" cy="223" r="5"/><circle class="point" cx="302" cy="223" r="5"/><circle class="point" cx="333" cy="223" r="5"/><line class="edge" x1="360" y1="223" x2="368" y2="223"/><circle class="point" cx="395" cy="223" r="5"/></g><g data-omits="8"><text class="tick" x="70" y="252" text-anchor="middle">omit 8</text><circle class="point" cx="178" cy="248" r="5"/><circle class="point" cx="209" cy="248" r="5"/><circle class="point" cx="240" cy="248" r="5"/><circle class="point" cx="271" cy="248" r="5"/><circle class="point" cx="302" cy="248" r="5"/><circle class="point" cx="333" cy="248" r="5"/><circle class="point" cx="364" cy="248" r="5"/><line class="edge" x1="391" y1="248" x2="399" y2="248"/></g></svg>

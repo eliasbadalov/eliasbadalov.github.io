@@ -177,6 +177,69 @@ def finite():
           *(Frame(f'k = {k}',f'Columns give p = 1 through 5 and rows give k = 1 through 5 from the top. A check marks a polyhedral cone. At k = {k}, the highlighted cases in this window have p = '+', '.join(str(p) for p in range(1,6) if (p,k) in vals)+'.',matrix(rows,[(k-1,p-1) for p in range(1,6) if (p,k) in vals],cell=42)) for k in (1,2,3,4)))
 
 
+def six_design():
+    slug = 'block-transitive-six-designs-index-two'
+    points = set(range(1, 9))
+    blocks = [points - {j} for j in sorted(points)]
+    six_sets = list(combinations(sorted(points), 6))
+    assert all(sum(set(s) <= block for block in blocks) == 2 for s in six_sets)
+
+    def incidence(selected):
+        art = text(64, 32, 'Block', 'tick') + text(306, 18, 'Point', 'tick')
+        for j in sorted(points):
+            art += text(147 + j * 31, 42, j, 'tick')
+        for j, block in enumerate(blocks, 1):
+            y = 48 + j * 25
+            active = selected and set(selected) <= block
+            art += f'<g data-omits="{j}">'
+            art += text(70, y + 4, f'omit {j}', 'tick')
+            for k in sorted(points):
+                x = 147 + k * 31
+                if k != j:
+                    art += dot((x, y), 'hot' if active else 'point', 5)
+                else:
+                    art += line((x - 4, y), (x + 4, y), 'edge')
+            art += '</g>'
+        return art
+
+    plate(slug, 'Eight blocks, two ways to extend six points', 'Main theorem · the complete 6-(8, 7, 2) design',
+          Frame('The eight blocks', 'Each row is one seven-point block. A dot marks a point in the block and a dash marks its one omission. All eight rows are needed for the complete design.', incidence(None)),
+          Frame('Choose six points', 'Any six points leave two out. Omit either of those two to get a seven-point block containing all six. The two highlighted rows are precisely those blocks. The paper proves uniqueness under block-transitivity and 6 < k < v.', incidence(six_sets[0])))
+    experiments[slug] = {'type':'six-design', 'subsets':six_sets}
+
+
+def chow_thresholds():
+    # Proposition 2, flag vector and coefficient matrix for the three-coloop truncation.
+    def coefficients_at(q):
+        m, p = q*q + q + 1, q**4
+        lines, h = q**3 * (q**3 + m), q*q * (q*q + 1) * m
+        u, v = p*m + comb(m, 2), p*comb(m, 2) + comb(m, 3)
+        flags = (1, p+m, lines+u, q*lines+2*u, h+v, (q*q+1)*h+3*v,
+                 (2*q*q+q)*h+3*v, (q*(q*q+q)+2*q*q)*h+6*v)
+        rows = ((12,8,8,0,7,0,0,0), (23,41,48,19,29,19,12,0), (24,58,80,46,36,46,24,6))
+        return tuple(sum(w*f for w,f in zip(row,flags)) for row in rows)
+
+    def discriminant(q):
+        a,b,c = coefficients_at(q)
+        B,C = b-3,c-2*a
+        return a*a*B*B - 4*B**3 - 4*a**3*C - 27*C*C + 18*a*B*C
+
+    def minor(q):
+        a,b,c = coefficients_at(q)
+        return b*b-a*c
+
+    assert coefficients_at(89) == (14103339808227050,418296117949064749,3143252310605460280)
+    assert coefficients_at(479) == (9740439054221437556050,289354893920080265877149,8685259805896194766832320)
+    assert discriminant(88) > 0 > discriminant(89) and minor(473) > 0 > minor(474)
+    root_samples = [(q, discriminant(q)/(100*q**33)) for q in (73,79,81,83,89,97,101)]
+    minor_samples = [(q, minor(q)/q**17) for q in (449,457,461,463,467,479,487,491)]
+    plate('left-augmented-chow-rank-threshold', 'Two thresholds in one rank-six family', 'Proposition 2 · three-coloop truncation, prime-power parameters',
+          Frame('Nonreal roots', 'The cubic discriminant turns negative at q = 89. A negative value forces nonreal roots in the left augmented Chow polynomial. Bars show selected prime powers, divided by 100q³³ to make the change of sign visible.', bars(root_samples,89,unit='Δ / (100q³³)')),
+          Frame('Log-concavity', 'The coefficient minor b² − ac is already negative at the integer 474. The next admissible prime power is 479. Bars show selected prime powers and the minor divided by q¹⁷; its sign is unchanged.', bars(minor_samples,479,unit='(b² − ac) / q¹⁷')))
+
+
+six_design()
+chow_thresholds()
 coefficients()
 ordered_objects()
 finite()

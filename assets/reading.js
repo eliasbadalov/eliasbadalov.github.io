@@ -76,21 +76,56 @@
   if (back) {
     const restore = new URLSearchParams(location.search);
     const filters = new URLSearchParams();
-    for (const key of ['q','kind','subject']) if (restore.get(key)) filters.set(key,restore.get(key));
-    if (filters.size) {
-      back.href = 'results.html?' + filters;
-      back.textContent = 'Back to filtered papers';
+    for (const key of ['q','kind','subject','material','sort']) if (restore.get(key)) filters.set(key,restore.get(key));
+    if (restore.get('from') === 'figures') {
+      const target = new URL('figures.html', location.href);
+      if (restore.get('q')) target.searchParams.set('q',restore.get('q'));
+      back.href = target.href;
+      back.textContent = 'Back to figures';
+    } else if (filters.size) {
+      const slug = location.pathname.split('/').pop().replace(/\.html$/, '');
+      back.href = 'results.html?' + filters + '#paper-' + encodeURIComponent(slug);
+      back.textContent = 'Back to paper list';
     }
+  }
+  const citation = document.querySelector('section[aria-labelledby="citation"] p');
+  if (citation && navigator.clipboard && window.isSecureContext) {
+    const copy = document.createElement('button');
+    copy.type = 'button';
+    copy.className = 'copy-citation';
+    copy.textContent = 'Copy citation';
+    const status = document.createElement('span');
+    status.className = 'copy-status';
+    status.setAttribute('role','status');
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(citation.textContent.trim());
+        status.textContent = 'Copied';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(citation);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        status.textContent = 'Citation selected for copying';
+      }
+    });
+    citation.after(copy,status);
   }
   const form = document.querySelector('#result-search');
   if (!form) return;
   const list = document.querySelector('#results-list');
   const query = form.elements.q, subject = form.elements.subject, kind = form.elements.kind;
+  const material = form.elements.material, sort = form.elements.sort;
   const normalize = value => value.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
   const solved = new Set([...document.querySelectorAll('.statement-index h3 a')].map(a=>a.getAttribute('href')));
-  const rows = [...list.children].map(el => {
+  const rows = [...list.children].map((el,index) => {
     const href = el.querySelector('h2 a')?.getAttribute('href');
-    return {el, subject:el.dataset.subject || el.querySelector('.result-field')?.textContent.trim() || '',
+    const position = el.dataset.position;
+    return {el, index, date:el.dataset.date || '', title:el.querySelector('h2')?.textContent || '',
+      position:position == null || position === '' ? Infinity : Number(position),
+      features:(el.dataset.features || '').split(' '),
+      subject:el.dataset.subject || el.querySelector('.result-field')?.textContent.trim() || '',
       kind:el.dataset.kind || (solved.has(href) ? 'Conjecture settlement' : 'Other contribution'),
       text:normalize((el.dataset.search || '') + ' ' + el.textContent)};
   });
@@ -101,7 +136,41 @@
   const number = document.querySelector('#result-count');
   const empty = document.querySelector('#no-results');
   const view = document.querySelector('#show-summaries');
-  const controls = [query, subject, kind];
+  const controls = [query, subject, kind, material, sort].filter(Boolean);
+  const refine = form.querySelector('#refine');
+  const refinements = form.querySelector('#refinements');
+  const narrow = matchMedia('(max-width:740px)');
+  function syncRefinements() {
+    if (!refine) return;
+    const applied = [subject,kind,material].filter(control => control?.value).length;
+    refine.hidden = !narrow.matches;
+    refine.textContent = applied ? 'Filters ('+applied+')' : 'Filters';
+    refinements.hidden = narrow.matches && refine.getAttribute('aria-expanded') !== 'true';
+  }
+  refine?.addEventListener('click',() => {
+    refine.setAttribute('aria-expanded',String(refine.getAttribute('aria-expanded') !== 'true'));
+    syncRefinements();
+  });
+  narrow.addEventListener('change',syncRefinements);
+  const titles = new Intl.Collator('en',{numeric:true,sensitivity:'base'});
+  let lastOrder = '';
+  function reorder() {
+    const order = sort?.value || '';
+    if (order === lastOrder) return;
+    lastOrder = order;
+    const ordered = rows.slice().sort((a,b) => {
+      if (order === 'significance' && a.position !== b.position) return a.position - b.position;
+      if (order === 'title') return titles.compare(a.title,b.title) || a.index - b.index;
+      if (a.date && b.date && a.date !== b.date) return order === 'oldest' ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date);
+      return a.index - b.index;
+    });
+    const fragment = document.createDocumentFragment();
+    for (const row of ordered) fragment.append(row.el);
+    list.append(fragment);
+    list.classList.toggle('by-significance',order === 'significance');
+    const note = document.querySelector('#sort-explanation');
+    if (note) note.hidden = order !== 'significance';
+  }
   function restore() {
     const params = new URLSearchParams(location.search);
     for (const control of controls) {
@@ -115,13 +184,29 @@
     return search;
   }
   function filter(updateURL) {
+    reorder();
+    syncRefinements();
     const words = normalize(query.value.trim()).split(/\s+/).filter(Boolean);
     let total = 0;
+    let firstOther = null;
+    let selections = 0;
     for (const row of rows) {
       const match = (!subject.value || row.subject===subject.value) && (!kind.value || row.kind===kind.value)
+        && (!material?.value || row.features.includes(material.value))
         && words.every(word=>row.text.includes(word));
       if (row.el.hidden === match) row.el.hidden=!match;
-      if (match) total++;
+      if (match) {
+        total++;
+        if (Number.isFinite(row.position)) selections++;
+        else if (!firstOther) firstOther = row;
+      }
+    }
+    list.querySelector('.order-divider')?.remove();
+    if (sort?.value === 'significance' && selections && firstOther) {
+      const divider = document.createElement('p');
+      divider.className = 'order-divider';
+      divider.textContent = 'Other findings · newest first';
+      firstOther.el.prepend(divider);
     }
     number.textContent = total + (total===1 ? ' public paper' : ' public papers');
     empty.hidden = total!==0;
@@ -140,7 +225,13 @@
   for (const type of ['click','auxclick','contextmenu']) list.addEventListener(type,carry);
   form.addEventListener('input',()=>filter(true));
   form.addEventListener('submit',event=>event.preventDefault());
-  form.addEventListener('reset',()=>setTimeout(()=>{filter(true);query.focus();},0));
+  sort?.addEventListener('change',()=>filter(true));
+  form.addEventListener('reset',event=>{
+    event.preventDefault();
+    for (const control of controls) if (control !== sort) control.value = '';
+    filter(true);
+    query.focus();
+  });
   try {view.checked=localStorage.getItem('journal-show-summaries')!=='false';} catch {}
   const density = () => list.classList.toggle('compact',!view.checked);
   density();
@@ -155,4 +246,5 @@
   window.addEventListener('popstate',()=>{restore();filter(false);openFragment();});
   restore();filter(false);openFragment();
   form.hidden=false;view.closest('label').hidden=false;
+  if (sort) sort.closest('label').hidden=false;
 })();

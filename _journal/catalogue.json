@@ -9,10 +9,14 @@
     "homepage": {
       "feature": "gyarfas-steiner-triple-systems",
       "selected": [
-        "prescribed-turan-sign-patterns",
-        "all-target-outerplanar-unavoidability",
+        "gyarfas-steiner-triple-systems",
         "busemann-self-area",
-        "gaussian-mmse-finite-laws"
+        "prescribed-turan-sign-patterns",
+        "gaussian-mmse-finite-laws",
+        "partition-sequence-almost-realizability",
+        "all-target-outerplanar-unavoidability",
+        "left-augmented-chow-rank-threshold",
+        "block-transitive-six-designs-index-two"
       ]
     }
   },
@@ -244,7 +248,9 @@
           "label": "GitHub release v1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-left-augmented-chow-rank-threshold-v1"
         }
-      ]
+      ],
+      "selectionQuestion": "At what rank do the root and coefficient patterns break?",
+      "selectionNote": "For loopless matroids the left augmented Chow polynomial has simple negative roots through rank five. At every fixed rank from six onwards there are counterexamples even to log-concavity."
     },
     {
       "id": "rank-three-width-three-monotonicity",
@@ -656,7 +662,9 @@
           "label": "GitHub release v1.1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-block-transitive-six-designs-index-two-v1.1"
         }
-      ]
+      ],
+      "selectionQuestion": "Which block-transitive six-designs have index two?",
+      "selectionNote": "With 6 < k < v, only the seven-subsets of eight points survive. The paper closes the unbounded natural projective case."
     },
     {
       "id": "genus-six-lens-space-boundary-prongs",
@@ -6114,7 +6122,9 @@
         }
       ],
       "computation": "Source files are linked with the paper. The manuscript and archive describe any computational checks.",
-      "additionalLinks": []
+      "additionalLinks": [],
+      "selectionQuestion": "Which graphs must appear in large maximal outerplanar graphs?",
+      "selectionNote": "Three infinite graphs give a test for every finite target, including disconnected ones."
     },
     {
       "id": "busemann-self-area",
@@ -6172,7 +6182,9 @@
         }
       ],
       "computation": "Source files are linked with the paper. The manuscript and archive describe any computational checks.",
-      "additionalLinks": []
+      "additionalLinks": [],
+      "selectionQuestion": "Can a convex body have less self-area than a Euclidean ball?",
+      "selectionNote": "In three dimensions an explicit body beats 4π. The global minimum is still open."
     },
     {
       "id": "gyarfas-steiner-triple-systems",
@@ -6260,7 +6272,9 @@
           "href": "https://doi.org/10.6084/m9.figshare.35169919.v1",
           "description": "Lean 4.35.0 checks eight explicit seeds (six rainbow-free and two repair seeds) and two local fillings by kernel reduction with no axiom dependencies. The paper supplies the arbitrary-order composition and group-divisible design existence input."
         }
-      ]
+      ],
+      "selectionQuestion": "How large a hole can a triple system contain?",
+      "selectionNote": "The same construction gives sharp answers to two of Gyárfás’s conjectures at every admissible order."
     },
     {
       "id": "false-theta-positivity",
@@ -6384,7 +6398,9 @@
         "Both competitors are finitely supported real laws. The public paper does not claim the general identification conjecture for arbitrary input distributions."
       ],
       "computation": "The Node.js and Python replays check coefficient identities, contour diagnostics, and the reconstruction calculation.",
-      "additionalLinks": []
+      "additionalLinks": [],
+      "selectionQuestion": "How much does estimation error reveal about a distribution?",
+      "selectionNote": "For two finite real laws, the high-signal tail of the Gaussian-channel error curve determines one from the other up to translation and reflection."
     },
     {
       "id": "antunes-freitas-dirichlet-eigenvalue",
@@ -7791,7 +7807,9 @@
         }
       ],
       "additionalLinks": [],
-      "formal": "The author’s Lean 4 ancillary archive formalizes Theorem 1 on Zhang’s conjecture via prime-square dilation. The all-exponent result, explicit witness bound and extensions are proved in the text."
+      "formal": "The author’s Lean 4 ancillary archive formalizes Theorem 1 on Zhang’s conjecture via prime-square dilation. The all-exponent result, explicit witness bound and extensions are proved in the text.",
+      "selectionQuestion": "Can partition numbers count periodic points?",
+      "selectionNote": "Even multiplying every partition number by the same positive integer cannot make the sequence count fixed points of successive iterates. This settles Zhang’s Conjecture 23."
     },
     {
       "id": "skew-schur-ehrhart-all-rows",
@@ -8411,7 +8429,9 @@
           "href": "https://doi.org/10.6084/m9.figshare.33472711.v2",
           "description": "The supplement contains exact verification programs, certificates, a claim-to-file map and Lean developments. Its axiom reports identify the assumptions of the individual formal results."
         }
-      ]
+      ],
+      "selectionQuestion": "Where can log-concavity fail?",
+      "selectionNote": "Over every finite field the construction puts the failures at exactly the prescribed internal indices from two onwards. Davis answered the separate first-index question."
     }
   ],
   "standaloneArchives": [

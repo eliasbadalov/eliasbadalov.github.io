@@ -5,6 +5,7 @@ from html import escape, unescape
 import json
 from pathlib import Path
 import re
+from urllib.parse import urlencode
 from plates import FEATURED, figure, plates, thumbnail, write_art
 
 SOURCE = Path(__file__).resolve().parent
@@ -13,6 +14,7 @@ model = json.loads((SOURCE / "catalogue.json").read_text(encoding="utf-8"))
 site, papers = model["site"], model["papers"]
 by_id = {p["id"]: p for p in papers}
 FEATURE = site["homepage"]["feature"]
+SELECTION = site["homepage"]["selected"]
 
 
 def e(value):
@@ -82,23 +84,25 @@ def entry(p):
 
 def homepage():
     p = by_id[FEATURE]
-    selected = [by_id[k] for k in site["homepage"]["selected"] if k!=FEATURE]
+    selected = [by_id[k] for k in SELECTION if k != FEATURE][:3]
     figure = (SOURCE/"fano.html").read_text(encoding="utf-8") if FEATURE=="gyarfas-steiner-triple-systems" else ""
     paper_actions = link(paper_url(p),"Paper and files","button")
     if pdf_url(p): paper_actions += link(pdf_url(p),"Read PDF")
     featured_figures = "".join(thumbnail(by_id[k]) for k in FEATURED if k in by_id)
     month = date.fromisoformat(p["date"]).strftime("%B %Y")
-    selected_rows = "".join(f'<li><span class="entry-field">{e(item["field"])}</span><div><h3>{link(paper_url(item), item["title"])}</h3><p>{e(item["summary"])}</p></div></li>' for item in selected)
+    selected_rows = "".join(
+        f'<li><span class="entry-field">{e(item["field"])}</span><h3>{link(paper_url(item), item["selectionQuestion"])}</h3>'
+        f'<p>{e(item["selectionNote"])}</p></li>' for item in selected)
     body = f'''<main id="main" tabindex="-1">
 <section class="journal-intro"><div class="author-heading"><h1 id="page-title">{e(site["name"])}</h1><p>{e(site["bio"])}</p></div><p class="intro-line">{e(site["intro"])}</p>{link("results.html","All papers","button")}</section>
 <section class="journal-feature" aria-labelledby="featured"><div class="feature-heading"><p class="eyebrow">Featured paper <span>{e(month)}</span></p><h2 id="featured">{link(paper_url(p),p.get("homepageTitle",p["title"]))}</h2><p class="subtitle">{e(p.get("homepageSubtitle",p["field"]))}</p></div>
 {figure}<div class="feature-body"><p>{e(p.get("homepageDescription",p["summary"]))}</p><div class="feature-actions">{paper_actions}</div><p class="fine">{e(p.get("homepageEvidence",p["status"]))}</p></div></section>
+<section class="reading-selection"><div class="section-heading"><h2>Selected findings</h2>{link('results.html?sort=significance','See the selection')}</div><ul class="reading-columns">{selected_rows}</ul></section>
 <section class="featured-figures" aria-labelledby="featured-figures"><div class="section-heading"><h2 id="featured-figures">Figures</h2>{link('figures.html','Figure index')}</div><div class="figure-shelf">{featured_figures}</div></section>
 <section class="recent-section" id="papers" aria-labelledby="papers-title"><div class="section-heading"><h2 id="papers-title"><span class="recent-label">Recent papers</span><span class="all-label">Papers</span></h2>{link('results.html','Search all papers')}</div>
 <div class="entries">
 {chr(10).join(entry(paper) for paper in papers)}
 </div></section>
-<section class="selected-section"><div class="section-heading"><h2>Selected papers</h2></div><ul class="selected-list">{selected_rows}</ul></section>
 </main>'''
     return layout(site["name"]+" | Mathematics","",body,active="home")
 
@@ -107,13 +111,24 @@ def result_entry(p):
     searchable = " ".join([p["title"],p["summary"],p["field"],p["subject"],p["kind"]]+[l["label"] for l in p["posingSources"]]+[s["title"] for s in p["settlements"]])
     searchable += " " + " ".join(item["label"]+" "+item["href"] for item in p["resources"])
     searchable += " " + " ".join(item["title"] for item in p.get("verificationArchives",[]))
-    links = list(p['resources'])
+    pdf = pdf_url(p)
+    primary = [r for r in p["resources"] if r["href"] == pdf]
+    editions = [r for r in p["resources"] if r["href"] != pdf]
     if p['id'] in plates:
-        links.append({'href':paper_url(p)+'#figure','label':'View figure'})
-    return f'''<li class="result" data-paper="{e(p['id'])}" data-subject="{e(p['subject'])}" data-kind="{e(p['kind'])}" data-search="{e(searchable)}">
+        primary.append({'href':paper_url(p)+'#figure','label':'View figure'})
+    more = '<details class="file-menu"><summary>Files &amp; editions</summary>'+resources(editions)+'</details>' if editions else ''
+    features = []
+    if p["id"] in plates: features.append("figure")
+    if any("lean" in r["label"].lower() for r in p["resources"]): features.append("lean")
+    selection = ''
+    position = ''
+    if p["id"] in SELECTION:
+        position = str(SELECTION.index(p["id"]))
+        selection = '<aside class="selection-note"><strong>Why read it</strong> '+e(p["selectionNote"])+'</aside>'
+    return f'''<li class="result" id="paper-{e(p['id'])}" data-paper="{e(p['id'])}" data-date="{e(p['date'])}" data-position="{position}" data-features="{' '.join(features)}" data-subject="{e(p['subject'])}" data-kind="{e(p['kind'])}" data-search="{e(searchable)}">
 <p class="result-field">{e(p['field'])}<span>{date_label(p['date'])}</span></p>
 <article><div class="row-kind">{e(p['kind'])}</div><h2>{link(paper_url(p),p['title'])}</h2><p>{e(p['summary'])}</p>
-{resources(links)}</article></li>'''
+{selection}<div class="row-files">{resources(primary)}{more}</div></article></li>'''
 
 
 def verification_index():
@@ -139,10 +154,11 @@ def catalogue():
             target = statements if p["kind"]=="Conjecture settlement" else other_questions
             target.append(f'<li class="result"><span class="result-field">{e(s["outcome"])}</span><article><h3>{link(paper_url(p),s["title"])}</h3><p>{e(s["summary"])}</p>{resources(cited)}</article></li>')
     other_index=('<section class="statement-index"><details><summary>Other posed questions</summary><ol class="result-list" role="list">'+''.join(other_questions)+'</ol></details></section>') if other_questions else ''
-    body = f'''<main id="main" tabindex="-1" class="catalogue-page"><header class="page-intro"><h1 id="results-title">Papers</h1></header>
-<form id="result-search" class="filters" role="search" hidden><div><label for="result-query">Search papers or posed problems</label><input type="search" id="result-query" name="q" placeholder="Title, subject, or author" aria-controls="results-list"></div><div><label for="subject">Subject</label><select name="subject" id="subject"><option value="">All subjects</option>{options(subjects)}</select></div><div><label for="kind">Contribution</label><select name="kind" id="kind"><option value="">All contributions</option>{options(types)}</select></div><button type="reset">Clear filters</button></form>
-<div class="results-status"><p id="result-count" role="status">{len(papers)} public papers</p><label class="abstract-toggle" hidden><input type="checkbox" id="show-summaries" checked> Show summaries</label><a href="#solved-conjectures">Conjecture statements</a><a href="#verification-archives">Lean and verification archives</a></div>
-<p id="no-results" class="empty-state" hidden>No papers match these filters. Try fewer words or clear the filters.</p>
+    body = f'''<main id="main" tabindex="-1" class="catalogue-page"><header class="page-intro catalogue-heading"><div><h1 id="results-title">Papers</h1></div><nav class="index-jumps" aria-label="Research indexes"><a href="#solved-conjectures">Conjecture index</a><a href="#verification-archives">Verification archives</a></nav></header>
+<form id="result-search" class="filters" role="search" hidden><div class="search-field"><label for="result-query">Search papers or posed problems</label><input type="search" id="result-query" name="q" placeholder="Title, name, subject or DOI" aria-controls="results-list"></div><button type="button" id="refine" hidden aria-controls="refinements" aria-expanded="false">Filters</button><div id="refinements"><div><label for="subject">Subject</label><select name="subject" id="subject"><option value="">All subjects</option>{options(subjects)}</select></div><div><label for="kind">Contribution</label><select name="kind" id="kind"><option value="">All contributions</option>{options(types)}</select></div><div><label for="material">Material</label><select name="material" id="material"><option value="">All materials</option><option value="figure">With a figure</option><option value="lean">With Lean files</option></select></div><button type="reset">Clear filters</button></div></form>
+<div class="results-status"><p id="result-count" role="status">{len(papers)} public papers</p><label class="abstract-toggle" hidden><input type="checkbox" id="show-summaries" checked> Show summaries</label><label class="sort-control" hidden for="sort">Order <select form="result-search" name="sort" id="sort"><option value="">Newest first</option><option value="significance">Significance</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label></div>
+<p id="sort-explanation" hidden>Significance puts {len(SELECTION)} editorial selections first, each with a reading note. Other papers follow by date.</p>
+<p id="no-results" class="empty-state" hidden>No papers match this search. <button type="reset" form="result-search">Clear search and filters</button></p>
 <section aria-labelledby="all-results-title"><h2 class="sr-only" id="all-results-title">All public research</h2>
 <ol id="results-list" class="result-list" role="list">
 {chr(10).join(result_entry(p) for p in papers)}
@@ -190,15 +206,26 @@ def detail(p):
     archives=p.get("verificationArchives",[])
     if archives:
         extras.append('<section id="verification-files"><h2>Verification files</h2>'+''.join('<h3>'+link(a["href"],a["title"])+'</h3><p>'+e(a["description"])+'</p>' for a in archives)+'</section>')
+    if 'id="citation"' not in contents:
+        record_url = site['publicBase'].rstrip('/') + '/' + url
+        credits += (f'<section aria-labelledby="citation"><h2 id="citation">Cite this paper page</h2><p>{e(site["name"])}. '
+                    f'“{e(p["title"])}.” {date_label(p["date"])}. {link(record_url,record_url)}</p></section>')
     reading=exact+research+''.join(extras)+methods+review_block+credits
     art = figure(p['id'],pdf_url(p))
-    figure_jump = '<a href="#figure">Figure</a>' if art else ''
+    jumps = [('#figure','Figure')] if art else []
+    jumps.append(('#statement','Statement and context'))
+    if archives: jumps.append(('#verification-files','Verification files'))
+    jumps.append(('#evidence','Verification and review'))
+    jumps.append(('#citation','Citation'))
+    subject_url = 'results.html?' + urlencode({'subject':p['subject']})
+    paper_nav = ''.join(link(href,label) for href,label in jumps)
+    ordered_files = sorted(p['resources'], key=lambda r: r['href'] != pdf_url(p))
     # Keep the authored sections verbatim, including old fragment IDs, replay commands and citations.
     body = f'''<main id="main" tabindex="-1" class="detail-page">{link("results.html","All papers","back-link")}
 <header class="detail-intro"><p class="eyebrow">{e(p['field'])} <span>{e(p['kind'])}</span></p><h1>{e(p['title'])}</h1><p class="byline">{e(site['name'])} · <time datetime="{e(p['date'])}">{date_label(p['date'])}</time> · {e(p['status'])}</p>
-<p class="lead">{e(p['summary'])}</p>{resources(p['resources'])}{p.get('editionNote','')}</header>
-{art}<div class="detail-grid"><aside class="detail-aside"><nav aria-label="In this paper">{figure_jump}<a href="#statement">Statement and context</a><a href="#evidence">Verification and review</a>{link('results.html','All papers')}</nav></aside>
-<article class="detail-body" id="statement"><div class="details">{reading}</div></article></div></main>'''
+<p class="lead">{e(p['summary'])}</p>{resources(ordered_files)}{p.get('editionNote','')}<nav class="paper-jumps" aria-label="Jump to a section">{paper_nav}</nav></header>
+{art}<div class="detail-grid"><aside class="detail-aside"><nav aria-label="In this paper">{paper_nav}{link('results.html','All papers')}</nav></aside>
+<article class="detail-body" id="statement"><div class="details">{reading}</div><nav class="subject-return" aria-label="Continue reading">{link(subject_url,p['subject'])}{link('results.html','All papers')}</nav></article></div></main>'''
     author=site['name'].split()
     meta={'citation_title':p['title'],'citation_author':author[-1]+', '+' '.join(author[:-1]),'citation_publication_date':p['date'].replace('-','/')}
     pdf = pdf_url(p)
@@ -216,13 +243,14 @@ def detail(p):
 def gallery():
     groups = sorted({p['subject'] for p in papers if p['id'] in plates})
     anchor = lambda group: 'subject-' + re.sub(r'[^a-z0-9]+','-',group.lower()).strip('-')
-    contents = ''.join(link('#'+anchor(group),group) for group in groups)
+    contents = []
     sections = []
     for group in groups:
         entries = sorted((p for p in papers if p['subject']==group and p['id'] in plates),key=lambda p:plates[p['id']].title)
+        contents.append(f'<a href="#{anchor(group)}">{e(group)} <span class="subject-count">{len(entries)}</span></a>')
         thumbs = ''.join(thumbnail(p,with_title=True) for p in entries)
         sections.append(f'<section class="gallery-group" aria-labelledby="{anchor(group)}"><h2 id="{anchor(group)}">{e(group)}</h2><div class="figure-shelf">{thumbs}</div><a class="gallery-return" href="#subjects">Back to subjects</a></section>')
-    body = f'''<main id="main" tabindex="-1"><header class="figure-gallery-intro"><div><h1>Figures</h1><p>Examples, constructions and bounds from the papers.</p></div><a class="gallery-frontispiece" href="busemann-self-area.html#figure"><img src="assets/figures/busemann-self-area.svg" width="480" height="280" alt=""><span>The Busemann self-area construction <span aria-hidden="true">↗</span></span></a></header><form id="find-figure" class="figure-search" role="search" hidden><label for="figure-query">Find a figure or paper</label><div><input id="figure-query" type="search" name="q" autocomplete="off" aria-controls="figure-groups"><button type="reset">Clear</button></div><output id="figure-count"></output></form><nav class="figure-contents" id="subjects" aria-label="Figure subjects">{contents}</nav><p id="figure-empty" hidden>No figures match this search.</p><div id="figure-groups">{''.join(sections)}</div></main>'''
+    body = f'''<main id="main" tabindex="-1"><header class="figure-gallery-intro"><div><h1>Figures</h1><p>Examples, constructions and bounds from the papers.</p></div><a class="gallery-frontispiece" href="busemann-self-area.html#figure"><img src="assets/figures/busemann-self-area.svg" width="480" height="280" alt=""><span>The Busemann self-area construction <span aria-hidden="true">↗</span></span></a></header><form id="find-figure" class="figure-search" role="search" hidden><label for="figure-query">Find a figure or paper</label><div><input id="figure-query" type="search" name="q" autocomplete="off" aria-controls="figure-groups"><button type="reset">Clear</button></div><output id="figure-count"></output></form><nav class="figure-contents" id="subjects" aria-label="Figure subjects">{''.join(contents)}</nav><p id="figure-empty" hidden>No figures match this search.</p><div id="figure-groups">{''.join(sections)}</div></main>'''
     return layout('Figures | '+site['name'],'figures.html',body,active='figures',description='Interactive mathematical figures with worked examples and references to the papers.',extra_head='<script src="assets/figure-index.js" defer></script>')
 
 
@@ -233,6 +261,8 @@ def about():
 
 def build(destination):
     destination.mkdir(parents=True,exist_ok=True)
+    if len(set(SELECTION)) != len(SELECTION) or any(not by_id[k].get("selectionNote") or not by_id[k].get("selectionQuestion") for k in SELECTION):
+        raise ValueError("Each selected paper needs a unique ID, a question and an editorial note")
     if set(plates)-set(by_id):
         raise ValueError("Figure IDs must match public paper IDs")
     write_art(destination)

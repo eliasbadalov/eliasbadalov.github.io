@@ -25,15 +25,19 @@
       gl_Position = vec4(position, 0., 1.);
     }`;
   const fragment = `
+    #ifdef GL_FRAGMENT_PRECISION_HIGH
+    precision highp float;
+    #else
     precision mediump float;
+    #endif
     varying vec2 uv;
     uniform sampler2D surface;
     void main() { gl_FragColor = texture2D(surface, uv); }`;
 
-  let visible = true;
+  let visible = !('IntersectionObserver' in window);
   let frame = 0;
   let previous = 0;
-  let gl, program, phaseUniform, spanUniform, vertexCount, texture;
+  let gl, program, phaseUniform, spanUniform, indexCount, texture;
   let source = '';
   let failed = false;
   const active = () => visible && !document.hidden && !reduced.matches && !forced.matches && !saveData && !failed;
@@ -58,15 +62,20 @@
     if (!gl.getProgramParameter(program, gl.LINK_STATUS)) return false;
     gl.useProgram(program);
     const points = [];
+    const indices = [];
     const cols = 44, rows = 26;
-    for (let y = 0; y < rows; y++) {
-      const bottom = y / rows * 2 - 1, top = (y + 1) / rows * 2 - 1;
-      for (let x = 0; x < cols; x++) {
-        const left = x / cols * 2 - 1, right = (x + 1) / cols * 2 - 1;
-        points.push(left,bottom, right,bottom, left,top, left,top, right,bottom, right,top);
+    for (let y = 0; y <= rows; y++) {
+      for (let x = 0; x <= cols; x++) {
+        points.push(x / cols * 2 - 1,y / rows * 2 - 1);
+        if (x < cols && y < rows) {
+          const a = y * (cols + 1) + x, b = a + cols + 1;
+          indices.push(a,a+1,b,b,a+1,b+1);
+        }
       }
     }
-    vertexCount = points.length / 2;
+    indexCount = indices.length;
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(indices), gl.STATIC_DRAW);
     gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
     gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(points), gl.STATIC_DRAW);
     const attribute = gl.getAttribLocation(program, 'position');
@@ -86,8 +95,10 @@
     const { width, height } = host.getBoundingClientRect();
     if (!width || !height) return;
     const scale = Math.min(devicePixelRatio || 1, 1.25, Math.sqrt(1100000 / (width * height)));
-    canvas.width = Math.max(1, Math.round(width * scale));
-    canvas.height = Math.max(1, Math.round(height * scale));
+    const w = Math.max(1, Math.round(width * scale));
+    const h = Math.max(1, Math.round(height * scale));
+    if (canvas.width !== w) canvas.width = w;
+    if (canvas.height !== h) canvas.height = h;
     gl.viewport(0, 0, canvas.width, canvas.height);
     const aspect = width / height / (image.naturalWidth / image.naturalHeight);
     gl.uniform2f(spanUniform, Math.min(1,aspect), Math.min(1,1/aspect));
@@ -98,7 +109,7 @@
     if (!active()) return;
     if (now - previous >= 1000 / 30 - 1) {
       gl.uniform1f(phaseUniform, Date.now() % 72000 * (2 * Math.PI / 72000));
-      gl.drawArrays(gl.TRIANGLES, 0, vertexCount);
+      gl.drawElements(gl.TRIANGLES, indexCount, gl.UNSIGNED_SHORT, 0);
       previous = now;
       canvas.classList.add('flowing');
     }

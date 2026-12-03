@@ -31,6 +31,24 @@
     input.addEventListener('input',()=>update(Number(input.value)));
     update(initial);
   }
+  if (model.type==='six-design') {
+    const select = document.createElement('select');
+    for (const points of model.subsets) select.add(new Option(points.join(', '),points.join(',')));
+    field('Six points in the design',select);
+    function markBlocks() {
+      const chosen = new Set(select.value.split(',').map(Number));
+      const omissions = [];
+      for (const row of svg.querySelectorAll('[data-omits]')) {
+        const omitted = Number(row.dataset.omits);
+        const contains = !chosen.has(omitted);
+        if (contains) omissions.push(omitted);
+        for (const point of row.querySelectorAll('circle')) point.setAttribute('class',contains?'hot':'point');
+      }
+      out.value = 'Containing blocks: omit ' + omissions.join(' or omit ') + '.';
+    }
+    select.addEventListener('change',markBlocks);
+    markBlocks();
+  }
   if (model.type==='area') {
     const hull=svg.querySelector('polygon.area');
     svg.querySelectorAll('circle').forEach(el=>el.remove());
