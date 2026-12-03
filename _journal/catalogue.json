@@ -1366,6 +1366,390 @@
       ]
     },
     {
+      "id": "consecutive-dirichlet-eigenvalue-ratios-dimension-three",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Sharp consecutive Dirichlet eigenvalue ratios in three dimensions",
+      "field": "Analysis & spectral theory",
+      "subject": "Analysis & spectral theory",
+      "summary": "Sharp consecutive Dirichlet eigenvalue ratios in dimension three, with the radial multiplier and scalar energy precedents credited. The companion ZIP contains the LaTeX source and accompanying materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Sharp consecutive Dirichlet eigenvalue ratios in dimension three, with the radial multiplier and scalar energy precedents credited. The companion ZIP contains the LaTeX source and accompanying materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Sharp consecutive Dirichlet eigenvalue ratios in three dimensions.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "consecutive-dirichlet-eigenvalue-ratios-dimension-three.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "consecutive-dirichlet-eigenvalue-ratios-dimension-three-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204221.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-consecutive-dirichlet-eigenvalue-ratios-dimension-three-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "positive-error-folded-reed-solomon-list-recovery",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Positive-error folded Reed–Solomon list recovery with list sizes three and eight",
+      "field": "Computation & coding",
+      "subject": "Computation & coding",
+      "summary": "A positive-error average-radius benchmark for appropriately evaluated folded Reed–Solomon codes at fixed interior rate and positive slack, with input list size three and output list size eight. The companion ZIP contains the LaTeX source and accompanying materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>A positive-error average-radius benchmark for appropriately evaluated folded Reed–Solomon codes at fixed interior rate and positive slack, with input list size three and output list size eight. The companion ZIP contains the LaTeX source and accompanying materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Positive-error folded Reed–Solomon list recovery with list sizes three and eight.” v1.0. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "positive-error-folded-reed-solomon-list-recovery.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "positive-error-folded-reed-solomon-list-recovery-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204224.v1"
+        },
+        {
+          "label": "GitHub release v1.0",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-positive-error-folded-reed-solomon-list-recovery-v1.0"
+        }
+      ]
+    },
+    {
+      "id": "parity-bias-forbidden-part-size",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Uniform cutoffs for parity bias with a forbidden part size",
+      "field": "Number theory",
+      "subject": "Number theory",
+      "summary": "The two strict parity signs hold above a common finite cutoff for every forbidden part size k ≥ 3. The least joint cutoff is eventually seven. Earlier baseline and odd-deletion results are credited. The companion ZIP contains the LaTeX source and accompanying materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The two strict parity signs hold above a common finite cutoff for every forbidden part size k ≥ 3. The least joint cutoff is eventually seven. Earlier baseline and odd-deletion results are credited. The companion ZIP contains the LaTeX source and accompanying materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Uniform cutoffs for parity bias with a forbidden part size.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "parity-bias-forbidden-part-size.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "parity-bias-forbidden-part-size-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204227.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-parity-bias-forbidden-part-size-v1"
+        }
+      ]
+    },
+    {
+      "id": "kneser-nine-triples-scramble-number-gonality",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "The scramble number and gonality of the Kneser graph on triples of nine points",
+      "field": "Graphs & Ramsey theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "The Kneser graph on triples of nine points has scramble number and gonality 56. The exhibited scramble has hitting number 56 and egg-cut 72. The higher-order deductions retain their earlier credits. The companion ZIP contains the LaTeX source and accompanying materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The Kneser graph on triples of nine points has scramble number and gonality 56. The exhibited scramble has hitting number 56 and egg-cut 72. The higher-order deductions retain their earlier credits. The companion ZIP contains the LaTeX source and accompanying materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The scramble number and gonality of the Kneser graph on triples of nine points.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "kneser-nine-triples-scramble-number-gonality.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "kneser-nine-triples-scramble-number-gonality-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204230.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-kneser-nine-triples-scramble-number-gonality-v1"
+        }
+      ]
+    },
+    {
+      "id": "monotone-blackwell-catalyst-counterexample",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "A counterexample to monotone replacement of Blackwell catalysts",
+      "field": "Probability & information",
+      "subject": "Probability & information",
+      "summary": "A finite rational counterexample to the more-informative replacement remark and a phase test for a specified finite catalyst. The earlier existential result in Proposition 4 stands. The companion ZIP contains the LaTeX source and accompanying materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>A finite rational counterexample to the more-informative replacement remark and a phase test for a specified finite catalyst. The earlier existential result in Proposition 4 stands. The companion ZIP contains the LaTeX source and accompanying materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A counterexample to monotone replacement of Blackwell catalysts.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "monotone-blackwell-catalyst-counterexample.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "monotone-blackwell-catalyst-counterexample-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204233.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-monotone-blackwell-catalyst-counterexample-v1"
+        }
+      ]
+    },
+    {
+      "id": "negative-curvature-even-gaussian-moments",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Negative curvature of higher even Gaussian moments",
+      "field": "Probability & analysis",
+      "subject": "Probability & analysis",
+      "summary": "Negative curvature at correlation one for the stated diagonal Gaussian moments, at each even order p ≥ 4. The paper credits the earlier diagonal question and Price differentiation. The companion ZIP contains the LaTeX source and accompanying materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Negative curvature at correlation one for the stated diagonal Gaussian moments, at each even order p ≥ 4. The paper credits the earlier diagonal question and Price differentiation. The companion ZIP contains the LaTeX source and accompanying materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Negative curvature of higher even Gaussian moments.” v1.0. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "negative-curvature-even-gaussian-moments.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "negative-curvature-even-gaussian-moments-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204236.v1"
+        },
+        {
+          "label": "GitHub release v1.0",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-negative-curvature-even-gaussian-moments-v1.0"
+        }
+      ]
+    },
+    {
+      "id": "weighted-leaf-shrinkage-finite-label-budget",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Sharp logarithmic weighted-leaf shrinkage with a finite label budget",
+      "field": "Computation & coding",
+      "subject": "Computation & coding",
+      "summary": "The sharp logarithmic coefficient and finite-label rate in the stated fixed-base, syntactic path-read-once full binary tree model, with Kothari’s earlier sufficient equation and numerical optimum credited. The companion ZIP contains the LaTeX source and accompanying materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>The sharp logarithmic coefficient and finite-label rate in the stated fixed-base, syntactic path-read-once full binary tree model, with Kothari’s earlier sufficient equation and numerical optimum credited. The companion ZIP contains the LaTeX source and accompanying materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Sharp logarithmic weighted-leaf shrinkage with a finite label budget.” v1.0. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "weighted-leaf-shrinkage-finite-label-budget.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "weighted-leaf-shrinkage-finite-label-budget-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204239.v1"
+        },
+        {
+          "label": "GitHub release v1.0",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-weighted-leaf-shrinkage-finite-label-budget-v1.0"
+        }
+      ]
+    },
+    {
+      "id": "first-chaos-unequal-gaussian-noises",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "First-chaos positivity for two unequal Gaussian noises",
+      "field": "Probability & analysis",
+      "subject": "Probability & analysis",
+      "summary": "First-to-all-chaos matrix positivity and higher-degree strictness for two unequal Gaussian noises in the stated exponent and correlation ranges. The companion ZIP contains the LaTeX source and accompanying materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>First-to-all-chaos matrix positivity and higher-degree strictness for two unequal Gaussian noises in the stated exponent and correlation ranges. The companion ZIP contains the LaTeX source and accompanying materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “First-chaos positivity for two unequal Gaussian noises.” v1.0. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "first-chaos-unequal-gaussian-noises.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "first-chaos-unequal-gaussian-noises-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204242.v1"
+        },
+        {
+          "label": "GitHub release v1.0",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-first-chaos-unequal-gaussian-noises-v1.0"
+        }
+      ]
+    },
+    {
+      "id": "squared-negativity-three-recipients",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "A squared-negativity bound for three recipients",
+      "field": "Probability & information",
+      "subject": "Probability & information",
+      "summary": "For pure four-party states in arbitrary finite local dimensions, a bound for the sum of squared negativities to three recipients with coefficient 27/(14+4√10), with equality only on the product cut. The optimal universal coefficient remains open. The companion ZIP contains the LaTeX source and accompanying materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>For pure four-party states in arbitrary finite local dimensions, a bound for the sum of squared negativities to three recipients with coefficient 27/(14+4√10), with equality only on the product cut. The optimal universal coefficient remains open. The companion ZIP contains the LaTeX source and accompanying materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “A squared-negativity bound for three recipients.” v1.0. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "squared-negativity-three-recipients.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "squared-negativity-three-recipients-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204245.v1"
+        },
+        {
+          "label": "GitHub release v1.0",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-squared-negativity-three-recipients-v1.0"
+        }
+      ]
+    },
+    {
+      "id": "quadratic-affine-hosts-symmetric-forest-saturation",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Quadratic affine hosts for symmetric forest saturation",
+      "field": "Graphs & Ramsey theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Quadratic all-orders cutoff and marked affine-host guarantees for the stated unique maximum-degree forest class, with credit for the qualitative Hamming antecedent. Minimum host order remains open. The companion ZIP contains the LaTeX source and accompanying materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Quadratic all-orders cutoff and marked affine-host guarantees for the stated unique maximum-degree forest class, with credit for the qualitative Hamming antecedent. Minimum host order remains open. The companion ZIP contains the LaTeX source and accompanying materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Quadratic affine hosts for symmetric forest saturation.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "quadratic-affine-hosts-symmetric-forest-saturation.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "quadratic-affine-hosts-symmetric-forest-saturation-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204248.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-quadratic-affine-hosts-symmetric-forest-saturation-v1"
+        }
+      ]
+    },
+    {
+      "id": "sparse-shifted-skew-order-linear-coefficient",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "The linear coefficient of sparse shifted skew order polynomials",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "Positive linear coefficient and all-degree positivity in the specified sparse two-diagonal family, and ten-cell polynomial noncoincidence. The general shifted-skew conjecture remains open. The companion ZIP contains the LaTeX source and accompanying materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Positive linear coefficient and all-degree positivity in the specified sparse two-diagonal family, and ten-cell polynomial noncoincidence. The general shifted-skew conjecture remains open. The companion ZIP contains the LaTeX source and accompanying materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The linear coefficient of sparse shifted skew order polynomials.” v1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "sparse-shifted-skew-order-linear-coefficient.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "sparse-shifted-skew-order-linear-coefficient-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204254.v1"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-sparse-shifted-skew-order-linear-coefficient-v1"
+        }
+      ]
+    },
+    {
+      "id": "affine-type-d-descent-cancellation-compatible-lifts",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Descent cancellation for compatible lifts of affine type D bipartitions",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "Descent cancellation for compatible affine C lifts in the stated type D range, with a separate wallwise type B statement under the midpoint sign hypothesis. This edition cites the public affine A/C theorem. The companion ZIP contains the LaTeX source and accompanying materials.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Descent cancellation for compatible affine C lifts in the stated type D range, with a separate wallwise type B statement under the midpoint sign hypothesis. This edition cites the public affine A/C theorem. The companion ZIP contains the LaTeX source and accompanying materials.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Descent cancellation for compatible lifts of affine type D bipartitions.” v1.1. Public Figshare edition, December 3, 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "affine-type-d-descent-cancellation-compatible-lifts.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "affine-type-d-descent-cancellation-compatible-lifts-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35204257.v1"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-affine-type-d-descent-cancellation-compatible-lifts-v1.1"
+        }
+      ]
+    },
+    {
       "id": "lacunary-ornstein-uhlenbeck-poincare",
       "date": "2026-12-02",
       "status": "Preprint",
