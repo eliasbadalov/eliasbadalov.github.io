@@ -226,3 +226,5 @@ select{appearance:none;padding-right:2.3rem;background-image:linear-gradient(45d
   main{width:100%;min-height:0}.detail-grid{display:block;padding-top:1rem}.detail-body{max-width:none}.detail-intro h1{font-size:26pt}
   h1,h2,h3{break-after:avoid}p{orphans:3;widows:3}.fano-illustration{print-color-adjust:exact}.resource-links a{color:black!important;background:white!important}
 }
+
+.archive-list{list-style:none;padding:0;max-width:80ch}.archive-list>li{padding-block:.85rem;border-top:1px solid var(--rule)}.archive-list h3{margin:0;font-size:1.2rem}.archive-list p{margin:.45rem 0}

@@ -39,7 +39,7 @@ def paper_url(p):
 
 
 def pdf_url(p):
-    return next((r["href"] for r in p["resources"] if r["href"].endswith(".pdf") or "/pdf/" in r["href"]), None)
+    return next((r["href"] for r in p["resources"] if r["href"].endswith(".pdf") or "/pdf/" in r["href"] or r["label"]=="Read PDF"), None)
 
 
 def layout(title, path, body, *, active, description="", extra_head=""):
@@ -105,6 +105,8 @@ def homepage():
 
 def result_entry(p):
     searchable = " ".join([p["title"],p["summary"],p["field"],p["subject"],p["kind"]]+[l["label"] for l in p["posingSources"]]+[s["title"] for s in p["settlements"]])
+    searchable += " " + " ".join(item["label"]+" "+item["href"] for item in p["resources"])
+    searchable += " " + " ".join(item["title"] for item in p.get("verificationArchives",[]))
     links = list(p['resources'])
     if p['id'] in plates:
         links.append({'href':paper_url(p)+'#figure','label':'View figure'})
@@ -114,24 +116,38 @@ def result_entry(p):
 {resources(links)}</article></li>'''
 
 
+def verification_index():
+    rows=[]
+    for p in papers:
+        refs=[r for r in p["resources"] if "lean" in r["label"].lower() or "verification files (figshare)" in r["label"].lower()]
+        if refs:
+            rows.append('<li><h3>'+link(paper_url(p),p["title"])+'</h3>'+resources(refs)+'</li>')
+    for item in model.get("standaloneArchives",[]):
+        rows.append('<li><h3>'+link(item["href"],item["title"])+'</h3><p>'+e(item["description"])+'</p></li>')
+    return '<section class="statement-index" id="verification-archives"><h2>Lean and verification archives</h2><ul class="archive-list">'+''.join(rows)+'</ul></section>'
+
+
 def catalogue():
     options = lambda values: "".join(f'<option>{e(v)}</option>' for v in values)
     subjects = sorted({p["subject"] for p in papers})
     types = ["Conjecture settlement","Classification","Scoped result","Other contribution"]
     statements = []
+    other_questions = []
     for p in papers:
         for s in p["settlements"]:
             cited = [l for l in s["links"] if l["href"].startswith(("https://","http://"))]
-            statements.append(f'<li class="result"><span class="result-field">{e(s["outcome"])}</span><article><h3>{link(paper_url(p),s["title"])}</h3><p>{e(s["summary"])}</p>{resources(cited)}</article></li>')
+            target = statements if p["kind"]=="Conjecture settlement" else other_questions
+            target.append(f'<li class="result"><span class="result-field">{e(s["outcome"])}</span><article><h3>{link(paper_url(p),s["title"])}</h3><p>{e(s["summary"])}</p>{resources(cited)}</article></li>')
+    other_index=('<section class="statement-index"><details><summary>Other posed questions</summary><ol class="result-list" role="list">'+''.join(other_questions)+'</ol></details></section>') if other_questions else ''
     body = f'''<main id="main" tabindex="-1" class="catalogue-page"><header class="page-intro"><h1 id="results-title">Papers</h1></header>
 <form id="result-search" class="filters" role="search" hidden><div><label for="result-query">Search papers or posed problems</label><input type="search" id="result-query" name="q" placeholder="Title, subject, or author" aria-controls="results-list"></div><div><label for="subject">Subject</label><select name="subject" id="subject"><option value="">All subjects</option>{options(subjects)}</select></div><div><label for="kind">Contribution</label><select name="kind" id="kind"><option value="">All contributions</option>{options(types)}</select></div><button type="reset">Clear filters</button></form>
-<div class="results-status"><p id="result-count" role="status">{len(papers)} public papers</p><label class="abstract-toggle" hidden><input type="checkbox" id="show-summaries" checked> Show summaries</label><a href="#solved-conjectures">Conjecture statements</a></div>
+<div class="results-status"><p id="result-count" role="status">{len(papers)} public papers</p><label class="abstract-toggle" hidden><input type="checkbox" id="show-summaries" checked> Show summaries</label><a href="#solved-conjectures">Conjecture statements</a><a href="#verification-archives">Lean and verification archives</a></div>
 <p id="no-results" class="empty-state" hidden>No papers match these filters. Try fewer words or clear the filters.</p>
 <section aria-labelledby="all-results-title"><h2 class="sr-only" id="all-results-title">All public research</h2>
 <ol id="results-list" class="result-list" role="list">
 {chr(10).join(result_entry(p) for p in papers)}
 </ol></section>
-<section class="statement-index" aria-labelledby="solved-conjectures" id="conjecture-index"><details><summary id="solved-conjectures">Conjecture statements and posing sources</summary><ol class="result-list" role="list">{''.join(statements)}</ol></details></section></main>'''
+<section class="statement-index" aria-labelledby="solved-conjectures" id="conjecture-index"><details><summary id="solved-conjectures">Conjecture statements and posing sources</summary><ol class="result-list" role="list">{''.join(statements)}</ol></details></section>{other_index}{verification_index()}</main>'''
     return layout("Papers | "+site["name"],"results.html",body,active="papers")
 
 
@@ -142,7 +158,7 @@ def detail(p):
     if p.get("preciseStatement"):
         exact='<section class="exact-scope"><h2>Exact scope</h2>'+''.join('<p>'+e(t)+'</p>' for t in p["preciseStatement"])+'</section>'
     if p["settlements"]:
-        extras.append('<section><h2>Conjectures addressed</h2>'+''.join('<h3>'+e(s["title"])+'</h3><p>'+e(s["outcome"])+'. '+e(s["summary"])+'</p>'+resources([l for l in s['links'] if l['href'].startswith(('https://','http://'))]) for s in p["settlements"])+'</section>')
+        extras.append('<section><h2>'+('Conjectures addressed' if p['kind']=='Conjecture settlement' else 'Posed questions')+'</h2>'+''.join('<h3>'+e(s["title"])+'</h3><p>'+e(s["outcome"])+'. '+e(s["summary"])+'</p>'+resources([l for l in s['links'] if l['href'].startswith(('https://','http://'))]) for s in p["settlements"])+'</section>')
     existing_sources={l["href"] for s in p["settlements"] for l in s["links"]}
     posed=[l for l in p["posingSources"] if l["href"] not in existing_sources]
     if posed: extras.append('<section><h2>Posed source</h2>'+resources(posed)+'</section>')
@@ -171,6 +187,9 @@ def detail(p):
             if not re.search(r'<h2[^>]*>[^<]*</h2>\s*</section>',candidate):
                 research=candidate
             break
+    archives=p.get("verificationArchives",[])
+    if archives:
+        extras.append('<section id="verification-files"><h2>Verification files</h2>'+''.join('<h3>'+link(a["href"],a["title"])+'</h3><p>'+e(a["description"])+'</p>' for a in archives)+'</section>')
     reading=exact+research+''.join(extras)+methods+review_block+credits
     art = figure(p['id'],pdf_url(p))
     figure_jump = '<a href="#figure">Figure</a>' if art else ''
