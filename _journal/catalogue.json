@@ -44,6 +44,10 @@
           "href": "boolean-order-polytope-disjoint-square-interlacing-source.zip"
         },
         {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/Disjoint-square_interlacing_fails_for_Boolean_order_polytopes/35214370"
+        },
+        {
           "label": "GitHub release v1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-boolean-order-polytope-disjoint-square-interlacing-v1"
         }
@@ -70,6 +74,10 @@
         {
           "label": "Source ZIP",
           "href": "arboreal-gas-series-parallel-terminals-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/Coefficientwise_arboreal-gas_bunkbed_inequality_at_series-parallel_construction_terminals/35214373"
         },
         {
           "label": "GitHub release v1.0",
@@ -100,6 +108,10 @@
           "href": "weighted-shannon-deficit-line-total-variation-source.zip"
         },
         {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/Total_variation_stability_for_the_weighted_Shannon_deficit_on_the_line/35214376"
+        },
+        {
           "label": "GitHub release v1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-weighted-shannon-deficit-line-total-variation-v1"
         }
@@ -126,6 +138,10 @@
         {
           "label": "Source ZIP",
           "href": "random-cluster-small-order-covariance-certificates-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/Exact_small-order_covariance_certificates_for_the_random-cluster_model/35214379"
         },
         {
           "label": "GitHub release v1",
@@ -156,6 +172,10 @@
           "href": "planar-perfect-matching-four-degree-two-vertices-source.zip"
         },
         {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/The_first_perfect-matching_obstruction_for_planar_graphs_with_four_degree-two_vertices/35214382"
+        },
+        {
           "label": "GitHub release v1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-planar-perfect-matching-four-degree-two-vertices-v1"
         }
@@ -182,6 +202,10 @@
         {
           "label": "Source ZIP",
           "href": "shift-graphs-without-induced-full-four-sun-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/Four_colours_for_shift_graphs_without_an_induced_full_4-sun/35214385"
         },
         {
           "label": "GitHub release v1",
@@ -212,6 +236,10 @@
           "href": "tree-packed-cuts-inclusive-laminar-endpoint-source.zip"
         },
         {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/The_inclusive_laminar_endpoint_for_tree-packed_cuts/35214388"
+        },
+        {
           "label": "GitHub release v1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-tree-packed-cuts-inclusive-laminar-endpoint-v1"
         }
@@ -238,6 +266,10 @@
         {
           "label": "Source ZIP",
           "href": "spherical-neumann-counterexample-area-cutoff-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/An_explicit_area_cutoff_for_spherical_Neumann_counterexamples/35214391"
         },
         {
           "label": "GitHub release v1",
@@ -268,6 +300,10 @@
           "href": "negative-width-two-order-polynomial-linear-coefficients-source.zip"
         },
         {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/Negative_linear_coefficients_in_order_polynomials_of_width-two_posets/35214394"
+        },
+        {
           "label": "GitHub release v1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-negative-width-two-order-polynomial-linear-coefficients-v1"
         }
@@ -294,6 +330,10 @@
         {
           "label": "Source ZIP",
           "href": "even-bias-non-unitary-separated-parity-partitions-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/The_even_bias_for_non-unitary_partitions_with_parts_separated_by_parity/35214397"
         },
         {
           "label": "GitHub release v1",
@@ -324,6 +364,10 @@
           "href": "weighted-hypergraph-kmp-odd-degree-counterexamples-source.zip"
         },
         {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/Counterexamples_to_odd-degree_monotonicity_in_the_weighted_hypergraph_KMP_model/35214400"
+        },
+        {
           "label": "GitHub release v1.1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-weighted-hypergraph-kmp-odd-degree-counterexamples-v1.1"
         }
@@ -350,6 +394,10 @@
         {
           "label": "Source ZIP",
           "href": "first-lee-yang-zeros-wheel-graph-covers-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/First_Lee_Yang_zeros_in_finite_covers_of_wheel_graphs/35214406"
         },
         {
           "label": "GitHub release v1",
@@ -380,6 +428,10 @@
           "href": "lee-yang-coupling-regions-three-sheeted-k34-covers-source.zip"
         },
         {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/Coupling_regions_for_first_Lee_Yang_zeros_in_three-sheeted_covers_of_K_/35214409"
+        },
+        {
           "label": "GitHub release v1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-lee-yang-coupling-regions-three-sheeted-k34-covers-v1"
         }
@@ -406,6 +458,10 @@
         {
           "label": "Source ZIP",
           "href": "genus-four-systolic-torus-triples-binary-homology-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/Recognizing_systolic_torus_triples_in_genus_four_by_binary_homology/35214415"
         },
         {
           "label": "GitHub release v1",
@@ -436,6 +492,10 @@
           "href": "shifted-skew-order-positivity-at-most-two-diagonals-source.zip"
         },
         {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/Order-polynomial_positivity_for_shifted_skew_shapes_with_at_most_two_diagonal_cells/35214421"
+        },
+        {
           "label": "GitHub release v1.1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-shifted-skew-order-positivity-at-most-two-diagonals-v1.1"
         }
@@ -462,6 +522,10 @@
         {
           "label": "Source ZIP",
           "href": "sparse-shifted-skew-order-positivity-three-diagonals-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/Order-polynomial_positivity_for_sparse_shifted_skew_shapes_with_three_diagonal_cells/35214424"
         },
         {
           "label": "GitHub release v1.1",
@@ -492,6 +556,10 @@
           "href": "concave-phylogenetic-greedoid-linkages-source.zip"
         },
         {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/Linkages_and_field-size_bounds_for_concave_phylogenetic_greedoids/35214364"
+        },
+        {
           "label": "GitHub release v1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-concave-phylogenetic-greedoid-linkages-v1"
         }
@@ -518,6 +586,10 @@
         {
           "label": "Source ZIP",
           "href": "anisotropic-cheeger-attainment-disk-source.zip"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://figshare.com/articles/preprint/Attainment_for_anisotropic_Cheeger_optimization_and_polygonal_comparisons_on_the_disk/35214361"
         },
         {
           "label": "GitHub release v1.1",
