@@ -1266,6 +1266,10 @@
         {
           "label": "GitHub release v1.1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-makai-flag-equality-bipyramids-v1.1"
+        },
+        {
+          "label": "Current Figshare edition",
+          "href": "https://doi.org/10.6084/m9.figshare.35203855.v2"
         }
       ]
     },
@@ -1458,6 +1462,10 @@
         {
           "label": "GitHub release v1.2",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-winter-flag-volume-matroid-polytope-equality-v1.2"
+        },
+        {
+          "label": "Current Figshare edition",
+          "href": "https://doi.org/10.6084/m9.figshare.35204014.v2"
         }
       ]
     },
@@ -1938,6 +1946,10 @@
         {
           "label": "GitHub release v1.0",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-tripartite-squared-negativity-monogamy-equality-v1.0"
+        },
+        {
+          "label": "Current Figshare edition",
+          "href": "https://doi.org/10.6084/m9.figshare.35204200.v2"
         }
       ]
     },
@@ -2002,6 +2014,10 @@
         {
           "label": "GitHub release v1.0",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-positive-error-folded-reed-solomon-list-recovery-v1.0"
+        },
+        {
+          "label": "Current Figshare edition",
+          "href": "https://doi.org/10.6084/m9.figshare.35204224.v2"
         }
       ]
     },
@@ -2226,6 +2242,10 @@
         {
           "label": "GitHub release v1.0",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-squared-negativity-three-recipients-v1.0"
+        },
+        {
+          "label": "Current Figshare edition",
+          "href": "https://doi.org/10.6084/m9.figshare.35204245.v2"
         }
       ]
     },
@@ -2482,6 +2502,10 @@
         {
           "label": "GitHub release v1.0",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-entropy-sums-independent-four-symbol-variables-v1.0"
+        },
+        {
+          "label": "Current Figshare edition",
+          "href": "https://doi.org/10.6084/m9.figshare.35204350.v2"
         }
       ]
     },
@@ -3094,6 +3118,72 @@
       ]
     },
     {
+      "id": "sharp-genus-three-systole",
+      "title": "The sharp systole bound in genus three",
+      "date": "2026-12-03",
+      "summary": "The preprint gives 2 arcosh(2 + √3) as the maximum systole length among closed orientable hyperbolic surfaces of genus three.",
+      "field": "Geometry & topology",
+      "subject": "Geometry & topology",
+      "status": "Preprint",
+      "kind": "Scoped result",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Scope</h2><p>Schmutz established attainment in 1993. The contribution claimed here is the universal upper bound, using a marked census and exact certificates. Uniqueness remains open and the manuscript describes priority for the bound as provisional.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "https://ndownloader.figshare.com/files/72184456"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "https://ndownloader.figshare.com/files/72184459"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35206927.v1"
+        }
+      ],
+      "settlements": [],
+      "posingSources": [
+        {
+          "label": "Parlier’s account of Schmutz Schaller’s conjecture, p. 12",
+          "href": "https://arxiv.org/abs/0912.1540"
+        }
+      ],
+      "additionalLinks": []
+    },
+    {
+      "id": "second-largest-beta-node",
+      "title": "The Second-Largest Beta Node in the Normalized Generalized Prouhet–Tarry–Escott Problem",
+      "date": "2026-12-03",
+      "summary": "With the largest beta node fixed at a feasible b < 1, the attainable second-largest nodes on an admissible closed cutoff form a closed interval with upper endpoint b. A bounded-density moment problem determines its lower endpoint.",
+      "field": "Number theory",
+      "subject": "Number theory",
+      "status": "Preprint",
+      "kind": "Scoped result",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Scope</h2><p>The result allows distinct real exponents at positive cutoff and distinct positive exponents at zero cutoff. For unrestricted strictly positive nodes the lower endpoint is an unattained limit. The paper also gives a reduction when both products vanish and the remaining exponents are positive.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "https://ndownloader.figshare.com/files/72209470"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "https://ndownloader.figshare.com/files/72209473"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35216041.v1"
+        }
+      ],
+      "settlements": [],
+      "posingSources": [
+        {
+          "label": "Chen, Conjecture 3, §5.2.2",
+          "href": "https://arxiv.org/abs/2506.11429v1"
+        }
+      ],
+      "additionalLinks": []
+    },
+    {
       "id": "lacunary-ornstein-uhlenbeck-poincare",
       "date": "2026-12-02",
       "status": "Preprint",
@@ -3587,6 +3677,10 @@
         {
           "label": "GitHub release v1.0",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-weighted-path-trap-collisions-v1.0"
+        },
+        {
+          "label": "Current Figshare edition",
+          "href": "https://doi.org/10.6084/m9.figshare.35188669.v2"
         }
       ]
     },
@@ -6021,6 +6115,10 @@
         {
           "label": "GitHub release v1.0",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-proper-real-trees-gromov-hausdorff-v1.0"
+        },
+        {
+          "label": "Current Figshare edition",
+          "href": "https://doi.org/10.6084/m9.figshare.35200951.v2"
         }
       ]
     },
@@ -6151,6 +6249,72 @@
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-binary-variable-length-edit-codes-v1"
         }
       ]
+    },
+    {
+      "id": "affine-descent-additivity",
+      "title": "Descent additivity in affine types A and C",
+      "date": "2026-12-02",
+      "summary": "For a disjoint bipartition of left inversion sets in affine type A or C, the two right-descent counts add to the right-descent count of the original element.",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "status": "Preprint",
+      "kind": "Scoped result",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Scope</h2><p>The affine D argument gives a variable-base compatibility criterion. Unconditional descent additivity in that type remains open.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "https://ndownloader.figshare.com/files/72236104"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "https://ndownloader.figshare.com/files/72236101"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203846.v2"
+        }
+      ],
+      "settlements": [],
+      "posingSources": [
+        {
+          "label": "Hohlweg and Pons, Conjecture 1.2",
+          "href": "https://alco.centre-mersenne.org/articles/10.5802/alco.501/"
+        }
+      ],
+      "additionalLinks": []
+    },
+    {
+      "id": "polya-one-short-axis",
+      "title": "A sharp one-short-axis bound for the Pólya functional",
+      "date": "2026-12-02",
+      "summary": "For bounded open convex domains in dimension d ≥ 2, let η be the shortest John semiaxis divided by the next shortest. When η is sufficiently small, the normalized eigenvalue–torsion product exceeds π²/[2(d+1)(d+2)] by at least a dimension-dependent multiple of η^(2/3).",
+      "field": "Analysis & spectral theory",
+      "subject": "Analysis & spectral theory",
+      "status": "Preprint",
+      "kind": "Scoped result",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Scope</h2><p>A family of compressed tents attains the order of the correction. The unrestricted three-dimensional lower endpoint remains open.</p></section>",
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "https://ndownloader.figshare.com/files/72236077"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "https://ndownloader.figshare.com/files/72236080"
+        },
+        {
+          "label": "Figshare preprint",
+          "href": "https://doi.org/10.6084/m9.figshare.35203852.v2"
+        }
+      ],
+      "settlements": [],
+      "posingSources": [
+        {
+          "label": "Van den Berg, Buttazzo and Pratelli, Conjecture 4.2",
+          "href": "https://research-information.bris.ac.uk/ws/portalfiles/portal/244809827/Publication122.pdf#page=9"
+        }
+      ],
+      "additionalLinks": []
     },
     {
       "id": "rational-dihedral-face-to-face-tilings",
@@ -7141,6 +7305,10 @@
         {
           "label": "Earlier edition · GitHub release v1",
           "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-makai-volume-flag-equality-v1"
+        },
+        {
+          "label": "Current Figshare edition",
+          "href": "https://doi.org/10.6084/m9.figshare.35185609.v3"
         }
       ],
       "field": "Convex geometry",
