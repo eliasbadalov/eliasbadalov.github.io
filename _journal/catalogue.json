@@ -22,6 +22,454 @@
   },
   "papers": [
     {
+      "id": "boolean-order-polytope-disjoint-square-interlacing",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Disjoint-square interlacing fails for Boolean order polytopes",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "For sufficiently large even base rank, two Boolean order-polytope polynomials in the stated product construction fail ordinary disjoint-square weak interlacing.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>For sufficiently large even base rank, two Boolean order-polytope polynomials in the stated product construction fail ordinary disjoint-square weak interlacing.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI Codex assisted with proof development, independent proof checking, exact computation, and manuscript preparation.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Disjoint-square interlacing fails for Boolean order polytopes.” v1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "boolean-order-polytope-disjoint-square-interlacing.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "boolean-order-polytope-disjoint-square-interlacing-source.zip"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-boolean-order-polytope-disjoint-square-interlacing-v1"
+        }
+      ]
+    },
+    {
+      "id": "arboreal-gas-series-parallel-terminals",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Coefficientwise arboreal-gas bunkbed inequality at series-parallel construction terminals",
+      "field": "Probability & analysis",
+      "subject": "Probability & analysis",
+      "summary": "Proves the coefficientwise arboreal-gas bunkbed inequality for the construction terminals of two-terminal series-parallel graphs, with the stated activity and strictness conditions.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves the coefficientwise arboreal-gas bunkbed inequality for the construction terminals of two-terminal series-parallel graphs, with the stated activity and strictness conditions.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI Codex assisted with developing and checking the proofs and preparing the manuscript.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Coefficientwise arboreal-gas bunkbed inequality at series-parallel construction terminals.” v1.0, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "arboreal-gas-series-parallel-terminals.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "arboreal-gas-series-parallel-terminals-source.zip"
+        },
+        {
+          "label": "GitHub release v1.0",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-arboreal-gas-series-parallel-terminals-v1.0"
+        }
+      ]
+    },
+    {
+      "id": "weighted-shannon-deficit-line-total-variation",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Total variation stability for the weighted Shannon deficit on the line",
+      "field": "Probability & information",
+      "subject": "Probability & information",
+      "summary": "Bounds total variation distance to the affine one-sided exponential family using the normalized weighted Shannon deficit for independent copies of a log-concave law on the line, with exponent 1/50.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Bounds total variation distance to the affine one-sided exponential family using the normalized weighted Shannon deficit for independent copies of a log-concave law on the line, with exponent 1/50.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI Codex assisted with proof development, independent proof checking, and manuscript preparation.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Total variation stability for the weighted Shannon deficit on the line.” v1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "weighted-shannon-deficit-line-total-variation.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "weighted-shannon-deficit-line-total-variation-source.zip"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-weighted-shannon-deficit-line-total-variation-v1"
+        }
+      ]
+    },
+    {
+      "id": "random-cluster-small-order-covariance-certificates",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Exact small-order covariance certificates for the random-cluster model",
+      "field": "Probability & analysis",
+      "subject": "Probability & analysis",
+      "summary": "Provides exact small-order covariance certificates for the random-cluster model on multigraphs through order six at the specified parameters.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Provides exact small-order covariance certificates for the random-cluster model on multigraphs through order six at the specified parameters.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI Codex assisted with proof reconstruction, checking, computational replay, and manuscript preparation.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Exact small-order covariance certificates for the random-cluster model.” v1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "random-cluster-small-order-covariance-certificates.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "random-cluster-small-order-covariance-certificates-source.zip"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-random-cluster-small-order-covariance-certificates-v1"
+        }
+      ]
+    },
+    {
+      "id": "planar-perfect-matching-four-degree-two-vertices",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "The first perfect-matching obstruction for planar graphs with four degree-two vertices",
+      "field": "Graphs & Ramsey theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Gives the first perfect-matching obstruction at order 40 in the specified class of connected simple planar graphs of girth at least five with four degree-two vertices.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives the first perfect-matching obstruction at order 40 in the specified class of connected simple planar graphs of girth at least five with four degree-two vertices.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI Codex assisted with proof reconstruction, checking, computational replay, and manuscript preparation.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The first perfect-matching obstruction for planar graphs with four degree-two vertices.” v1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "planar-perfect-matching-four-degree-two-vertices.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "planar-perfect-matching-four-degree-two-vertices-source.zip"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-planar-perfect-matching-four-degree-two-vertices-v1"
+        }
+      ]
+    },
+    {
+      "id": "shift-graphs-without-induced-full-four-sun",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Four colours for shift graphs without an induced full 4-sun",
+      "field": "Graphs & Ramsey theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "Proves four-colourability for induced subgraphs of ordinary shift graphs without an induced full 4-sun.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves four-colourability for induced subgraphs of ordinary shift graphs without an induced full 4-sun.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI Codex assisted with proof reconstruction, checking, computational replay, and manuscript preparation.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Four colours for shift graphs without an induced full 4-sun.” v1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "shift-graphs-without-induced-full-four-sun.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "shift-graphs-without-induced-full-four-sun-source.zip"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-shift-graphs-without-induced-full-four-sun-v1"
+        }
+      ]
+    },
+    {
+      "id": "tree-packed-cuts-inclusive-laminar-endpoint",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "The inclusive laminar endpoint for tree-packed cuts",
+      "field": "Graphs & Ramsey theory",
+      "subject": "Graphs & Ramsey theory",
+      "summary": "For t edge-disjoint spanning trees, partitions the cuts of size at most 3t/2 into at most two laminar families at the signed scope.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>For t edge-disjoint spanning trees, partitions the cuts of size at most 3t/2 into at most two laminar families at the signed scope.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI Codex assisted with proof reconstruction, checking, computational replay, and manuscript preparation.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The inclusive laminar endpoint for tree-packed cuts.” v1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "tree-packed-cuts-inclusive-laminar-endpoint.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "tree-packed-cuts-inclusive-laminar-endpoint-source.zip"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-tree-packed-cuts-inclusive-laminar-endpoint-v1"
+        }
+      ]
+    },
+    {
+      "id": "spherical-neumann-counterexample-area-cutoff",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "An explicit area cutoff for spherical Neumann counterexamples",
+      "field": "Analysis & spectral theory",
+      "subject": "Analysis & spectral theory",
+      "summary": "Gives the stated spherical Neumann counterexamples for area fractions from 87/125 inclusive to below full area.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives the stated spherical Neumann counterexamples for area fractions from 87/125 inclusive to below full area.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI Codex assisted with proof reconstruction, checking, computational replay, and manuscript preparation.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “An explicit area cutoff for spherical Neumann counterexamples.” v1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "spherical-neumann-counterexample-area-cutoff.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "spherical-neumann-counterexample-area-cutoff-source.zip"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-spherical-neumann-counterexample-area-cutoff-v1"
+        }
+      ]
+    },
+    {
+      "id": "negative-width-two-order-polynomial-linear-coefficients",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Negative linear coefficients in order polynomials of width-two posets",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "Exhibits a 61-element width-two poset with a negative linear coefficient in its weak order polynomial.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Exhibits a 61-element width-two poset with a negative linear coefficient in its weak order polynomial.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI&#x27;s Codex assisted with proof development, independent checks and manuscript preparation.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Negative linear coefficients in order polynomials of width-two posets.” v1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "negative-width-two-order-polynomial-linear-coefficients.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "negative-width-two-order-polynomial-linear-coefficients-source.zip"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-negative-width-two-order-polynomial-linear-coefficients-v1"
+        }
+      ]
+    },
+    {
+      "id": "even-bias-non-unitary-separated-parity-partitions",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "The even bias for non-unitary partitions with parts separated by parity",
+      "field": "Number theory",
+      "subject": "Number theory",
+      "summary": "Proves the stated strict even bias in the Ballantine–Welch setting for non-unitary partitions with parts separated by parity.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves the stated strict even bias in the Ballantine–Welch setting for non-unitary partitions with parts separated by parity.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI Codex assisted with proof development, independent proof checking, computational verification, and manuscript preparation.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “The even bias for non-unitary partitions with parts separated by parity.” v1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "even-bias-non-unitary-separated-parity-partitions.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "even-bias-non-unitary-separated-parity-partitions-source.zip"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-even-bias-non-unitary-separated-parity-partitions-v1"
+        }
+      ]
+    },
+    {
+      "id": "weighted-hypergraph-kmp-odd-degree-counterexamples",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Counterexamples to odd-degree monotonicity in the weighted hypergraph KMP model",
+      "field": "Combinatorics & designs",
+      "subject": "Combinatorics & designs",
+      "summary": "Gives counterexamples to odd-degree monotonicity in the weighted hypergraph KMP model at the scoped rate and parity.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives counterexamples to odd-degree monotonicity in the weighted hypergraph KMP model at the scoped rate and parity.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI Codex assisted with developing and checking the proofs and preparing the manuscript.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Counterexamples to odd-degree monotonicity in the weighted hypergraph KMP model.” v1.1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "weighted-hypergraph-kmp-odd-degree-counterexamples.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "weighted-hypergraph-kmp-odd-degree-counterexamples-source.zip"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-weighted-hypergraph-kmp-odd-degree-counterexamples-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "first-lee-yang-zeros-wheel-graph-covers",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "First Lee–Yang zeros in finite covers of wheel graphs",
+      "field": "Probability & analysis",
+      "subject": "Probability & analysis",
+      "summary": "Proves a strict first-zero comparison at positive couplings for the stated finite covers of wheel graphs.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves a strict first-zero comparison at positive couplings for the stated finite covers of wheel graphs.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI Codex assisted with proof reconstruction and checking, computational replay, and manuscript preparation.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “First Lee–Yang zeros in finite covers of wheel graphs.” v1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "first-lee-yang-zeros-wheel-graph-covers.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "first-lee-yang-zeros-wheel-graph-covers-source.zip"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-first-lee-yang-zeros-wheel-graph-covers-v1"
+        }
+      ]
+    },
+    {
+      "id": "lee-yang-coupling-regions-three-sheeted-k34-covers",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Coupling regions for first Lee–Yang zeros in three-sheeted covers of K₃,₄",
+      "field": "Probability & analysis",
+      "subject": "Probability & analysis",
+      "summary": "Determines first Lee–Yang zero comparisons for both transitive topology types in the certified coupling regions of three-sheeted covers of K₃,₄.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Determines first Lee–Yang zero comparisons for both transitive topology types in the certified coupling regions of three-sheeted covers of K₃,₄.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI Codex assisted with proof reconstruction and checking, computational replay, and manuscript preparation.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Coupling regions for first Lee–Yang zeros in three-sheeted covers of K₃,₄.” v1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "lee-yang-coupling-regions-three-sheeted-k34-covers.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "lee-yang-coupling-regions-three-sheeted-k34-covers-source.zip"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-lee-yang-coupling-regions-three-sheeted-k34-covers-v1"
+        }
+      ]
+    },
+    {
+      "id": "genus-four-systolic-torus-triples-binary-homology",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Recognizing systolic torus triples in genus four by binary homology",
+      "field": "Geometry & topology",
+      "subject": "Geometry & topology",
+      "summary": "Gives a binary-homology recognition criterion for systolic torus triples on genus-four hyperbolic surfaces under the stated hypotheses.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Gives a binary-homology recognition criterion for systolic torus triples on genus-four hyperbolic surfaces under the stated hypotheses.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI Codex assisted with proof development, independent checking, computational controls and manuscript preparation.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Recognizing systolic torus triples in genus four by binary homology.” v1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "genus-four-systolic-torus-triples-binary-homology.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "genus-four-systolic-torus-triples-binary-homology-source.zip"
+        },
+        {
+          "label": "GitHub release v1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-genus-four-systolic-torus-triples-binary-homology-v1"
+        }
+      ]
+    },
+    {
+      "id": "shifted-skew-order-positivity-at-most-two-diagonals",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Order-polynomial positivity for shifted skew shapes with at most two diagonal cells",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "Proves weak coefficient nonnegativity for the stated shifted skew order polynomials with at most two diagonal cells.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves weak coefficient nonnegativity for the stated shifted skew order polynomials with at most two diagonal cells.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI&#x27;s Codex assisted with proof development, independent verification, computational checks and manuscript preparation.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Order-polynomial positivity for shifted skew shapes with at most two diagonal cells.” v1.1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "shifted-skew-order-positivity-at-most-two-diagonals.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "shifted-skew-order-positivity-at-most-two-diagonals-source.zip"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-shifted-skew-order-positivity-at-most-two-diagonals-v1.1"
+        }
+      ]
+    },
+    {
+      "id": "sparse-shifted-skew-order-positivity-three-diagonals",
+      "date": "2026-12-03",
+      "status": "Preprint",
+      "title": "Order-polynomial positivity for sparse shifted skew shapes with three diagonal cells",
+      "field": "Algebra & combinatorics",
+      "subject": "Algebra & combinatorics",
+      "summary": "Proves all-degree positivity for the specified sparse shifted skew shapes with three diagonal cells and gives the signed identities.",
+      "body": "<section aria-labelledby=\"results\"><h2 id=\"results\">Results</h2><p>Proves all-degree positivity for the specified sparse shifted skew shapes with three diagonal cells and gives the signed identities.</p></section><section aria-labelledby=\"disclosure\"><h2 id=\"disclosure\">AI disclosure</h2><p>OpenAI&#x27;s Codex assisted with proof development, independent verification, computational checks and manuscript preparation.</p></section><section aria-labelledby=\"citation\"><h2 id=\"citation\">Citation</h2><p>Badalov, Elias. “Order-polynomial positivity for sparse shifted skew shapes with three diagonal cells.” v1.1, December 2026.</p></section>",
+      "kind": "Scoped result",
+      "settlements": [],
+      "posingSources": [],
+      "additionalLinks": [],
+      "resources": [
+        {
+          "label": "Read PDF",
+          "href": "sparse-shifted-skew-order-positivity-three-diagonals.pdf"
+        },
+        {
+          "label": "Source ZIP",
+          "href": "sparse-shifted-skew-order-positivity-three-diagonals-source.zip"
+        },
+        {
+          "label": "GitHub release v1.1",
+          "href": "https://github.com/eliasbadalov/eliasbadalov.github.io/releases/tag/preprint-sparse-shifted-skew-order-positivity-three-diagonals-v1.1"
+        }
+      ]
+    },
+    {
       "id": "concave-phylogenetic-greedoid-linkages",
       "date": "2026-12-03",
       "status": "Preprint",
